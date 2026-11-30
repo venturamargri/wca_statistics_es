@@ -1,11 +1,11 @@
 ## Número de personas que alcanzaron hitos de competiciones
 
 *Nota: Solo incluye competidores españoles.*
-*Actualizado el 28 de noviembre de 2026*
+*Actualizado el 30 de noviembre de 2026*
 
 | Competiciones | Personas |
 | :--- | ---: |
-| >= 1 | 5604 |
+| >= 1 | 5603 |
 | >= 50 | 96 |
 | >= 100 | 23 |
 | >= 150 | 2 |

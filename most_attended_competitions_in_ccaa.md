@@ -1,7 +1,7 @@
 ## Competiciones disputadas por comunidad autónoma
 
 *Nota: Comunidad o ciudad autónoma calculada a partir de las coordenadas de la competición (17 comunidades autónomas y 2 ciudades autónomas).*
-*Actualizado el 28 de noviembre de 2026*
+*Actualizado el 30 de noviembre de 2026*
 
 
 ### Comunidad de Madrid
@@ -97,17 +97,17 @@ _Total de competiciones: 73_
 | [Pau Carbonell](https://www.worldcubeassociation.org/persons/2021CARB01) | 34 |
 | [Sergi Sabat](https://www.worldcubeassociation.org/persons/2010SABA01) | 33 |
 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 33 |
-| [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | 32 |
 | [Erik Subirats](https://www.worldcubeassociation.org/persons/2016SUBI01) | 32 |
+| [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | 32 |
 | [Leny De Pablo Hosty](https://www.worldcubeassociation.org/persons/2023HOST01) | 32 |
 | [Josep Pedragosa Feliu](https://www.worldcubeassociation.org/persons/2022FELI06) | 30 |
 | [Ivan Ros Godia](https://www.worldcubeassociation.org/persons/2018GODI01) | 30 |
 | [Arabel•la Puig Villacorta](https://www.worldcubeassociation.org/persons/2023VILL48) | 29 |
 | [Ot Caminals Aleu](https://www.worldcubeassociation.org/persons/2022ALEU01) | 29 |
-| [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | 26 |
-| [Alejandro Riveiro Rodríguez](https://www.worldcubeassociation.org/persons/2008RODR01) | 26 |
-| [Carla Domingo Buisán](https://www.worldcubeassociation.org/persons/2022BUIS01) | 26 |
 | [Jose Granados Jiménez](https://www.worldcubeassociation.org/persons/2022JIME05) | 26 |
+| [Carla Domingo Buisán](https://www.worldcubeassociation.org/persons/2022BUIS01) | 26 |
+| [Alejandro Riveiro Rodríguez](https://www.worldcubeassociation.org/persons/2008RODR01) | 26 |
+| [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | 26 |
 | [Nur Navarro Figueras](https://www.worldcubeassociation.org/persons/2024FIGU06) | 25 |
 | [Aleix Foguet](https://www.worldcubeassociation.org/persons/2023FOGU01) | 25 |
 | [Alberto Pisa Ibarz](https://www.worldcubeassociation.org/persons/2022IBAR02) | 24 |

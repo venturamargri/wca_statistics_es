@@ -1,7 +1,7 @@
 ## Más personas distintas conocidas en competiciones
 
 *Nota: Dos personas cuentan como conocidas si ambas registraron al menos un resultado en la misma competición.*
-*Actualizado el 28 de noviembre de 2026*
+*Actualizado el 30 de noviembre de 2026*
 
 | Personas conocidas | Competiciones | Persona |
 | ---: | ---: | :--- |
@@ -13,25 +13,25 @@
 | 6404 | 158 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) |
 | 6247 | 83 | [Jaime Calzado Gomez](https://www.worldcubeassociation.org/persons/2018GOME06) |
 | 6069 | 140 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) |
+| 6027 | 180 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
 | 6020 | 96 | [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) |
-| 6004 | 179 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
 | 5691 | 140 | [Rafael Rodriguez Santana](https://www.worldcubeassociation.org/persons/2012SANT12) |
 | 5549 | 83 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) |
 | 5527 | 137 | [Jesús Masanet García](https://www.worldcubeassociation.org/persons/2004MASA01) |
-| 5398 | 123 | [Pau Vela García](https://www.worldcubeassociation.org/persons/2009GARC04) |
+| 5397 | 123 | [Pau Vela García](https://www.worldcubeassociation.org/persons/2009GARC04) |
 | 5151 | 113 | [Mar Gallego Vicente](https://www.worldcubeassociation.org/persons/2013VICE01) |
 | 5132 | 111 | [Laura Freitas Martín](https://www.worldcubeassociation.org/persons/2018MART18) |
 | 5129 | 104 | [Rocío Fernández Usero](https://www.worldcubeassociation.org/persons/2014USER01) |
 | 5106 | 92 | [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) |
 | 5021 | 90 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) |
-| 5002 | 124 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) |
+| 5001 | 124 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) |
 | 4975 | 74 | [Pi Sevilla Hernández](https://www.worldcubeassociation.org/persons/2013HENA01) |
-| 4959 | 126 | [Marcos Ameijeiras Moreno](https://www.worldcubeassociation.org/persons/2008MORE01) |
+| 4958 | 126 | [Marcos Ameijeiras Moreno](https://www.worldcubeassociation.org/persons/2008MORE01) |
 | 4941 | 77 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) |
-| 4931 | 96 | [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) |
+| 4930 | 96 | [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) |
 | 4841 | 139 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) |
 | 4794 | 125 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |
-| 4776 | 75 | [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) |
+| 4775 | 75 | [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) |
 | 4768 | 100 | [Laura Tarrés Gimeno](https://www.worldcubeassociation.org/persons/2015GIME02) |
 | 4741 | 98 | [Sofía Guerrero Neto](https://www.worldcubeassociation.org/persons/2017NETO02) |
 | 4700 | 105 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) |
@@ -43,7 +43,7 @@
 | 4280 | 51 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) |
 | 4278 | 44 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) |
 | 4222 | 79 | [Sergi Sabat](https://www.worldcubeassociation.org/persons/2010SABA01) |
-| 4145 | 81 | [Javier Cabezuelo Sánchez](https://www.worldcubeassociation.org/persons/2007SANC01) |
+| 4182 | 82 | [Javier Cabezuelo Sánchez](https://www.worldcubeassociation.org/persons/2007SANC01) |
 | 4118 | 120 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) |
 | 4089 | 71 | [Pablo Aguilar Dominguez](https://www.worldcubeassociation.org/persons/2010AGUI04) |
 | 4037 | 122 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) |
@@ -62,7 +62,7 @@
 | 3674 | 59 | [Héctor Haro Guerrero](https://www.worldcubeassociation.org/persons/2018GUER09) |
 | 3667 | 89 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) |
 | 3662 | 50 | [Asier Cardoso Sánchez](https://www.worldcubeassociation.org/persons/2009SANC06) |
-| 3638 | 50 | [Leny De Pablo Hosty](https://www.worldcubeassociation.org/persons/2023HOST01) |
+| 3637 | 50 | [Leny De Pablo Hosty](https://www.worldcubeassociation.org/persons/2023HOST01) |
 | 3626 | 36 | [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) |
 | 3576 | 28 | [Miguel Martínez Montañes](https://www.worldcubeassociation.org/persons/2023MONT04) |
 | 3456 | 84 | [Mikel Pérez Iniesto](https://www.worldcubeassociation.org/persons/2017INIE02) |

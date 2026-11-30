@@ -1,14 +1,14 @@
 ## Carreras más longevas
 
 *Nota: Mayor tiempo transcurrido entre la primera y la última competición oficial disputada por competidores españoles.*
-*Actualizado el 28 de noviembre de 2026*
+*Actualizado el 30 de noviembre de 2026*
 
 | Años | Días | Persona | Primera comp. | Última comp. | Competiciones |
 | ---: | ---: | :--- | :--- | :--- | ---: |
 | 21.98 | 8029 | [Pedro Luis Muñoz Yañez](https://www.worldcubeassociation.org/persons/2004LUIS03) | 13&nbsp;nov&nbsp;2004 | 7&nbsp;nov&nbsp;2026 | 91 |
 | 21.72 | 7932 | [Antonio Gallego Zambrano](https://www.worldcubeassociation.org/persons/2004GALL01) | 7&nbsp;ago&nbsp;2004 | 26&nbsp;abr&nbsp;2026 | 15 |
 | 21.22 | 7749 | [Jesús Masanet García](https://www.worldcubeassociation.org/persons/2004MASA01) | 13&nbsp;nov&nbsp;2004 | 31&nbsp;ene&nbsp;2026 | 137 |
-| 18.90 | 6902 | [Javier Cabezuelo Sánchez](https://www.worldcubeassociation.org/persons/2007SANC01) | 24&nbsp;nov&nbsp;2007 | 17&nbsp;oct&nbsp;2026 | 81 |
+| 19.01 | 6944 | [Javier Cabezuelo Sánchez](https://www.worldcubeassociation.org/persons/2007SANC01) | 24&nbsp;nov&nbsp;2007 | 28&nbsp;nov&nbsp;2026 | 82 |
 | 18.84 | 6881 | [Manuel López Sheriff](https://www.worldcubeassociation.org/persons/2007LOPE01) | 5&nbsp;may&nbsp;2007 | 7&nbsp;mar&nbsp;2026 | 31 |
 | 18.74 | 6846 | [Alejandro Riveiro Rodríguez](https://www.worldcubeassociation.org/persons/2008RODR01) | 16&nbsp;feb&nbsp;2008 | 14&nbsp;nov&nbsp;2026 | 57 |
 | 18.61 | 6797 | [Marcos Ameijeiras Moreno](https://www.worldcubeassociation.org/persons/2008MORE01) | 5&nbsp;abr&nbsp;2008 | 14&nbsp;nov&nbsp;2026 | 126 |
@@ -93,11 +93,11 @@
 | 11.16 | 4075 | [Ángela Augustín Sáez de Tejada](https://www.worldcubeassociation.org/persons/2014TEJA07) | 15&nbsp;nov&nbsp;2014 | 11&nbsp;ene&nbsp;2026 | 13 |
 | 11.12 | 4062 | [Pablo Jiménez Jaén](https://www.worldcubeassociation.org/persons/2015JAEN01) | 9&nbsp;oct&nbsp;2015 | 22&nbsp;nov&nbsp;2026 | 8 |
 | 11.08 | 4047 | [Santiago Osorio Cristóbal](https://www.worldcubeassociation.org/persons/2015CRIS01) | 11&nbsp;abr&nbsp;2015 | 10&nbsp;may&nbsp;2026 | 15 |
+| 11.04 | 4032 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 14&nbsp;nov&nbsp;2015 | 28&nbsp;nov&nbsp;2026 | 180 |
 | 11.02 | 4025 | [Núria Pérez Casas](https://www.worldcubeassociation.org/persons/2015CASA01) | 28&nbsp;feb&nbsp;2015 | 7&nbsp;mar&nbsp;2026 | 25 |
 | 11.00 | 4019 | [Jose Maria Moreno Pueyo](https://www.worldcubeassociation.org/persons/2005MARI01) | 3&nbsp;dic&nbsp;2005 | 4&nbsp;dic&nbsp;2016 | 12 |
 | 11.00 | 4019 | [Lorenzo Moreno Pueyo](https://www.worldcubeassociation.org/persons/2005MORE01) | 3&nbsp;dic&nbsp;2005 | 4&nbsp;dic&nbsp;2016 | 11 |
 | 11.00 | 4018 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 22&nbsp;nov&nbsp;2015 | 22&nbsp;nov&nbsp;2026 | 139 |
-| 10.98 | 4012 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 14&nbsp;nov&nbsp;2015 | 8&nbsp;nov&nbsp;2026 | 179 |
 | 10.98 | 4011 | [Víctor Manuel Cortés Enrique](https://www.worldcubeassociation.org/persons/2015ENRI01) | 14&nbsp;nov&nbsp;2015 | 7&nbsp;nov&nbsp;2026 | 12 |
 | 10.96 | 4004 | [Sergi Forrellat](https://www.worldcubeassociation.org/persons/2015FORR03) | 28&nbsp;nov&nbsp;2015 | 14&nbsp;nov&nbsp;2026 | 2 |
 | 10.93 | 3991 | [Roberto Carmona Goikoetxea](https://www.worldcubeassociation.org/persons/2015GOIK01) | 3&nbsp;oct&nbsp;2015 | 6&nbsp;sep&nbsp;2026 | 35 |

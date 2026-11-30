@@ -1,12 +1,12 @@
 ## Mayor porcentaje de DNF en toda la carrera
 
 *Nota: Porcentaje de intentos DNF sobre el total de intentos disputados (excluyendo DNS). Mínimo 100 intentos oficiales.*
-*Actualizado el 28 de noviembre de 2026*
+*Actualizado el 30 de noviembre de 2026*
 
 | % DNF | DNFs | Intentos | Persona |
 | ---: | ---: | ---: | :--- |
 | 63.19% | 91 | 144 | [Diego Millán Otón](https://www.worldcubeassociation.org/persons/2012OTAN01) |
-| 36.53% | 99 | 271 | [Javier Cabezuelo Sánchez](https://www.worldcubeassociation.org/persons/2007SANC01) |
+| 37.18% | 103 | 277 | [Javier Cabezuelo Sánchez](https://www.worldcubeassociation.org/persons/2007SANC01) |
 | 31.28% | 112 | 358 | [Gladys Garcés](https://www.worldcubeassociation.org/persons/2018NAYL01) |
 | 25.47% | 27 | 106 | [Mikel Bustamante Bedmar](https://www.worldcubeassociation.org/persons/2012BEDM01) |
 | 23.19% | 48 | 207 | [Mauro Caffaratto Grandes](https://www.worldcubeassociation.org/persons/2007CAFF01) |

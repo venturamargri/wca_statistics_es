@@ -1,7 +1,7 @@
 ## Más competiciones cada año
 
 *Nota: Muestra los 25 competidores españoles con más competiciones cada año.*
-*Actualizado el 28 de noviembre de 2026*
+*Actualizado el 30 de noviembre de 2026*
 
 
 ### 2026
@@ -15,10 +15,10 @@
 | 25 | [Sergio Chaparro Díaz-Cano](https://www.worldcubeassociation.org/persons/2023DIAZ45) |
 | 25 | [Víctor Tretyakov Timofeyeva](https://www.worldcubeassociation.org/persons/2023TIMO01) |
 | 24 | [Francisco Montañés Barbudo](https://www.worldcubeassociation.org/persons/2014BARB07) |
+| 24 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
 | 24 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) |
 | 24 | [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) |
 | 23 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) |
-| 23 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
 | 23 | [Francisco Huertas Molina](https://www.worldcubeassociation.org/persons/2018MOLI03) |
 | 22 | [Rocío Fernández Usero](https://www.worldcubeassociation.org/persons/2014USER01) |
 | 22 | [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) |

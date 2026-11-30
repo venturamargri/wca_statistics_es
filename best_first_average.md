@@ -1,7 +1,7 @@
 ## Mejor primer average
 
 *Nota: Mejor average conseguido la primera vez que se participa oficialmente en cada categoría.*
-*Actualizado el 28 de noviembre de 2026*
+*Actualizado el 30 de noviembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -29,8 +29,8 @@
 | 4.39 | [Ot Caminals Aleu](https://www.worldcubeassociation.org/persons/2022ALEU01) |
 | 4.40 | [Iván González](https://www.worldcubeassociation.org/persons/2025GONZ45) |
 | 4.41 | [Néstor Garrido](https://www.worldcubeassociation.org/persons/2019GARR09) |
-| 4.42 | [Jorge Darias Rodríguez](https://www.worldcubeassociation.org/persons/2025RODR70) |
 | 4.42 | [Diego Garcia](https://www.worldcubeassociation.org/persons/2024GARC15) |
+| 4.42 | [Jorge Darias Rodríguez](https://www.worldcubeassociation.org/persons/2025RODR70) |
 | 4.46 | [Hugo Peña Pavón](https://www.worldcubeassociation.org/persons/2023PAVO01) |
 | 4.47 | [Álex Méndez Rodríguez](https://www.worldcubeassociation.org/persons/2017RODR17) |
 
@@ -153,8 +153,8 @@
 | ---: | :--- |
 | 4.52 | [Andrés Arenas Sánchez](https://www.worldcubeassociation.org/persons/2022SANC04) |
 | 5.66 | [Héctor Sanchis Miedes](https://www.worldcubeassociation.org/persons/2022MIED01) |
-| 5.74 | [Marcos Saborido Rey](https://www.worldcubeassociation.org/persons/2016REYM01) |
 | 5.74 | [Asier Martín Poves](https://www.worldcubeassociation.org/persons/2023POVE01) |
+| 5.74 | [Marcos Saborido Rey](https://www.worldcubeassociation.org/persons/2016REYM01) |
 | 5.97 | [Nicolas Cano Bolado](https://www.worldcubeassociation.org/persons/2022BOLA03) |
 | 6.07 | [Ángel González Benedicto](https://www.worldcubeassociation.org/persons/2023BENE02) |
 | 6.19 | [Darío Ramírez Pino](https://www.worldcubeassociation.org/persons/2024PINO01) |
@@ -172,8 +172,8 @@
 | 10.28 | [Adrián López Rojo](https://www.worldcubeassociation.org/persons/2024ROJO01) |
 | 10.30 | [Vidal Perea Cívico](https://www.worldcubeassociation.org/persons/2024CIVI01) |
 | 10.68 | [Adriano Pallares](https://www.worldcubeassociation.org/persons/2018PALL03) |
-| 10.76 | [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) |
 | 10.76 | [Álvaro Jiménez Peña](https://www.worldcubeassociation.org/persons/2024PENA02) |
+| 10.76 | [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) |
 | 10.79 | [Federico Alfaro](https://www.worldcubeassociation.org/persons/2024ALFA08) |
 | 10.87 | [Alejandro Martín López](https://www.worldcubeassociation.org/persons/2019LOPE30) |
 

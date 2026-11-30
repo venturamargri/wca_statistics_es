@@ -1,13 +1,13 @@
 ## Más competiciones delegadas
 
 *Nota: Desglose según el rango del delegado en el primer día de cada competición (Trainee, Junior, Full o Desconocido antes de 2024).*
-*Actualizado el 28 de noviembre de 2026*
+*Actualizado el 30 de noviembre de 2026*
 
 | Delegadas | Persona | Trainee | Junior | Full | Sin registro | Lista en WCA |
 | ---: | :--- | ---: | ---: | ---: | ---: | :--: |
 | 99 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 0 | 0 | 99 | 0 | [List](https://www.worldcubeassociation.org/competitions?year=all+years&state=past&delegate=25588) |
 | 91 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 0 | 0 | 91 | 0 | [List](https://www.worldcubeassociation.org/competitions?year=all+years&state=past&delegate=7399) |
-| 86 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 0 | 39 | 47 | 0 | [List](https://www.worldcubeassociation.org/competitions?year=all+years&state=past&delegate=6113) |
+| 87 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 0 | 39 | 48 | 0 | [List](https://www.worldcubeassociation.org/competitions?year=all+years&state=past&delegate=6113) |
 | 71 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | 0 | 0 | 71 | 0 | [List](https://www.worldcubeassociation.org/competitions?year=all+years&state=past&delegate=285) |
 | 65 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 7 | 25 | 33 | 0 | [List](https://www.worldcubeassociation.org/competitions?year=all+years&state=past&delegate=90178) |
 | 58 | [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) | 0 | 31 | 27 | 0 | [List](https://www.worldcubeassociation.org/competitions?year=all+years&state=past&delegate=135764) |

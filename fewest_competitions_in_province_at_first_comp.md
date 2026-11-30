@@ -1,7 +1,7 @@
 ## Menor % de competiciones disputadas en la provincia de la primera competición
 
 *Nota: Provincia o ciudad autónoma calculada a partir de las coordenadas de la competición (50 provincias y 2 ciudades autónomas). Porcentaje de competiciones disputadas en la provincia del debut respecto al total de competiciones (incluyendo extranjero). Mínimo 10 competiciones.The ratio is computed against all competitions attended, including those abroad. Requires at least 10 total competitions.*
-*Actualizado el 28 de noviembre de 2026*
+*Actualizado el 30 de noviembre de 2026*
 
 | Persona | Primera competición | Provincia | En la provincia | Total | Porcentaje |
 | :--- | :--- | :--- | ---: | ---: | ---: |
@@ -32,7 +32,7 @@
 | [Carlos Cascos González](https://www.worldcubeassociation.org/persons/2022GONZ04) | [Iruña Open 2022](https://www.worldcubeassociation.org/competitions/IrunaOpen2022) | Navarra | 2 | 53 | 3.8% |
 | [Alberto Pisa Ibarz](https://www.worldcubeassociation.org/persons/2022IBAR02) | [Bilbao Open 2022](https://www.worldcubeassociation.org/competitions/BilbaoOpen2022) | Bizkaia/Vizcaya | 1 | 26 | 3.8% |
 | [David Calvo Vivas](https://www.worldcubeassociation.org/persons/2005CALV02) | [Spanish Championship 2005](https://www.worldcubeassociation.org/competitions/Spain2005) | Valencia | 1 | 26 | 3.8% |
-| [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | [Valencia Open 2015](https://www.worldcubeassociation.org/competitions/ValenciaOpen2015) | Valencia | 7 | 179 | 3.9% |
+| [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | [Valencia Open 2015](https://www.worldcubeassociation.org/competitions/ValenciaOpen2015) | Valencia | 7 | 180 | 3.9% |
 | [Pi Sevilla Hernández](https://www.worldcubeassociation.org/persons/2013HENA01) | [Basauri Open 2013](https://www.worldcubeassociation.org/competitions/BasauriOpen2013) | Bizkaia/Vizcaya | 3 | 74 | 4.1% |
 | [Manolo Ortega Martín](https://www.worldcubeassociation.org/persons/2018ORTE08) | [Spanish Championship 2018](https://www.worldcubeassociation.org/competitions/Spain2018) | Navarra | 1 | 23 | 4.3% |
 | [Darío Montalvo Ureña](https://www.worldcubeassociation.org/persons/2015UREN01) | [Spanish Championship 2015](https://www.worldcubeassociation.org/competitions/SpanishChampionship2015) | Granada | 1 | 22 | 4.5% |
@@ -100,7 +100,7 @@
 | [Miquel Montañés Alegria](https://www.worldcubeassociation.org/persons/2024ALEG01) | [Lleida Open 2024](https://www.worldcubeassociation.org/competitions/LleidaOpen2024) | Lleida | 1 | 12 | 8.3% |
 | [Álex Pineño Sánchez](https://www.worldcubeassociation.org/persons/2018SANC29) | [Tembleque Open 2018](https://www.worldcubeassociation.org/competitions/TemblequeOpen2018) | Toledo | 1 | 12 | 8.3% |
 | [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) | [Spanish Championship 2014](https://www.worldcubeassociation.org/competitions/SpanishChampionship2014) | Madrid | 8 | 96 | 8.3% |
-| [Javier Cabezuelo Sánchez](https://www.worldcubeassociation.org/persons/2007SANC01) | [Spanish Championship 2007](https://www.worldcubeassociation.org/competitions/Spain2007) | Barcelona | 7 | 81 | 8.6% |
+| [Javier Cabezuelo Sánchez](https://www.worldcubeassociation.org/persons/2007SANC01) | [Spanish Championship 2007](https://www.worldcubeassociation.org/competitions/Spain2007) | Barcelona | 7 | 82 | 8.5% |
 | [Pedro Luis Muñoz Yañez](https://www.worldcubeassociation.org/persons/2004LUIS03) | [Spanish Championship 2004](https://www.worldcubeassociation.org/competitions/Spain2004) | Madrid | 8 | 91 | 8.8% |
 | [César Rojas Contreras](https://www.worldcubeassociation.org/persons/2007CONT01) | [Spanish Championship 2007](https://www.worldcubeassociation.org/competitions/Spain2007) | Barcelona | 1 | 11 | 9.1% |
 | [Ismael Bastida López](https://www.worldcubeassociation.org/persons/2017LOPE03) | [Alcalá la Real 2017](https://www.worldcubeassociation.org/competitions/AlcalalaReal2017) | Jaén | 1 | 11 | 9.1% |

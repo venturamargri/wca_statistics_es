@@ -1,7 +1,7 @@
 ## Más semanas ganadas
 
 *Nota: Número de semanas (de lunes a domingo) en las que el competidor logró el mejor single de todos los competidores españoles en esa categoría.*
-*Actualizado el 28 de noviembre de 2026*
+*Actualizado el 30 de noviembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -185,7 +185,7 @@
 | :--- | ---: |
 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) | 59 |
 | [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) | 41 |
-| [Javier Cabezuelo Sánchez](https://www.worldcubeassociation.org/persons/2007SANC01) | 32 |
+| [Javier Cabezuelo Sánchez](https://www.worldcubeassociation.org/persons/2007SANC01) | 33 |
 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | 19 |
 | [Rafael Rodriguez Santana](https://www.worldcubeassociation.org/persons/2012SANT12) | 14 |
 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 11 |

@@ -1,7 +1,7 @@
 ## Mayor media de personas nuevas conocidas por competición
 
 *Nota: Divide el total de competidores únicos con los que se ha coincidido a lo largo de la carrera entre el número de competiciones disputadas. Mínimo 20 competiciones.*
-*Actualizado el 28 de noviembre de 2026*
+*Actualizado el 30 de noviembre de 2026*
 
 | Media nuevas personas | Personas únicas | Competiciones | Persona |
 | ---: | ---: | ---: | :--- |
@@ -45,8 +45,8 @@
 | 73.74 | 2507 | 34 | [Mikel Manterola Zarraga](https://www.worldcubeassociation.org/persons/2024ZARR01) |
 | 73.24 | 3662 | 50 | [Asier Cardoso Sánchez](https://www.worldcubeassociation.org/persons/2009SANC06) |
 | 73.13 | 6947 | 95 | [Daniel Ortega Pastor](https://www.worldcubeassociation.org/persons/2014PAST03) |
-| 72.76 | 3638 | 50 | [Leny De Pablo Hosty](https://www.worldcubeassociation.org/persons/2023HOST01) |
-| 72.18 | 1588 | 22 | [Martí Esquerda Amézcua](https://www.worldcubeassociation.org/persons/2022AMEZ01) |
+| 72.74 | 3637 | 50 | [Leny De Pablo Hosty](https://www.worldcubeassociation.org/persons/2023HOST01) |
+| 72.14 | 1587 | 22 | [Martí Esquerda Amézcua](https://www.worldcubeassociation.org/persons/2022AMEZ01) |
 | 71.90 | 1438 | 20 | [Hodei Ugarte Esparza](https://www.worldcubeassociation.org/persons/2023ESPA04) |
 | 71.83 | 2586 | 36 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) |
 | 71.83 | 1724 | 24 | [Marc Robert Serrano](https://www.worldcubeassociation.org/persons/2023SERR10) |
@@ -56,7 +56,7 @@
 | 70.59 | 2047 | 29 | [Samuel María Liñares](https://www.worldcubeassociation.org/persons/2022LINA04) |
 | 70.07 | 1962 | 28 | [Carlos Tapp](https://www.worldcubeassociation.org/persons/2013TAPP01) |
 | 69.37 | 1873 | 27 | [Javier Hernandez Requena](https://www.worldcubeassociation.org/persons/2012REQU01) |
-| 68.46 | 1780 | 26 | [Gil Mateu Casadesús](https://www.worldcubeassociation.org/persons/2023CASA01) |
+| 68.42 | 1779 | 26 | [Gil Mateu Casadesús](https://www.worldcubeassociation.org/persons/2023CASA01) |
 | 67.50 | 2025 | 30 | [Claudia Insua Conesa](https://www.worldcubeassociation.org/persons/2024CONE01) |
 | 67.34 | 1953 | 29 | [José Miguel Romero Castellón](https://www.worldcubeassociation.org/persons/2018CAST55) |
 | 67.23 | 4975 | 74 | [Pi Sevilla Hernández](https://www.worldcubeassociation.org/persons/2013HENA01) |
@@ -69,7 +69,7 @@
 | 64.17 | 4941 | 77 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) |
 | 64.15 | 1732 | 27 | [Jose Granados Jiménez](https://www.worldcubeassociation.org/persons/2022JIME05) |
 | 63.86 | 2235 | 35 | [Raúl Morales Hidalgo](https://www.worldcubeassociation.org/persons/2013MORA02) |
-| 63.68 | 4776 | 75 | [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) |
+| 63.67 | 4775 | 75 | [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) |
 | 63.39 | 1458 | 23 | [Diego Arche Andradas](https://www.worldcubeassociation.org/persons/2015ANDR06) |
 | 63.34 | 2217 | 35 | [Rodrigo Pueblas Núñez](https://www.worldcubeassociation.org/persons/2014NUNE05) |
 | 63.19 | 3728 | 59 | [Miguel Ángel González-Herrero García](https://www.worldcubeassociation.org/persons/2016GARC47) |

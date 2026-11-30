@@ -1,6 +1,6 @@
 ## Más resoluciones completadas
 
-*Actualizado el 28 de noviembre de 2026*
+*Actualizado el 30 de noviembre de 2026*
 
 
 ### Competición
@@ -32,7 +32,7 @@
 
 |  | Válidas | Intentos |
 | :--- | ---: | ---: |
-| [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | **11239** | 11892 |
+| [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | **11243** | 11898 |
 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | **10245** | 10723 |
 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | **10125** | 10428 |
 | [Rafael Rodriguez Santana](https://www.worldcubeassociation.org/persons/2012SANT12) | **9395** | 9903 |
@@ -59,7 +59,7 @@
 | :--- | ---: | ---: |
 | 2025 | **161951** | 169318 |
 | 2024 | **155035** | 162144 |
-| 2026 | **152691** | 160469 |
+| 2026 | **152697** | 160481 |
 | 2023 | **125898** | 131367 |
 | 2018 | **70707** | 73621 |
 | 2017 | **68956** | 72164 |
@@ -95,7 +95,7 @@
 | 3x3x3 Blindfolded | **7804** | 23074 |
 | 6x6x6 Cube | **6421** | 6655 |
 | 7x7x7 Cube | **4964** | 5251 |
-| 3x3x3 Fewest Moves | **4023** | 5768 |
+| 3x3x3 Fewest Moves | **4029** | 5780 |
 | Magic | **2408** | 2668 |
 | 3x3x3 With Feet | **1274** | 1382 |
 | 3x3x3 Multi-Blind | **1091** | 1926 |

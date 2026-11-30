@@ -1,12 +1,12 @@
 ## Más competidores españoles distintos delegados
 
 *Nota: Delegados españoles que han oficiado competiciones (en cualquier país) en las que ha participado el mayor número de competidores españoles distintos (excluyéndose a sí mismos).*
-*Actualizado el 28 de noviembre de 2026*
+*Actualizado el 30 de noviembre de 2026*
 
 | Persona | Españoles distintos | Competiciones |
 | :--- | ---: | ---: |
 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | 1584 | 71 |
-| [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 1435 | 85 |
+| [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 1435 | 86 |
 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 1357 | 96 |
 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 1235 | 89 |
 | [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) | 1069 | 58 |

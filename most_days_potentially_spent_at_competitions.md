@@ -1,10 +1,10 @@
 ## Más días potencialmente pasados en competiciones
 
-*Actualizado el 28 de noviembre de 2026*
+*Actualizado el 30 de noviembre de 2026*
 
 | Días | Persona | Competiciones |
 | ---: | :--- | ---: |
-| 342 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 179 |
+| 343 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 180 |
 | 298 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 158 |
 | 283 | [Jesús Masanet García](https://www.worldcubeassociation.org/persons/2004MASA01) | 137 |
 | 281 | [Rafael Rodriguez Santana](https://www.worldcubeassociation.org/persons/2012SANT12) | 140 |

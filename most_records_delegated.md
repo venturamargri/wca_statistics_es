@@ -1,14 +1,14 @@
 ## Más récords delegados
 
 *Nota: Récords oficiales batidos en competiciones donde figuraba como delegado un delegado español.*
-*Actualizado el 28 de noviembre de 2026*
+*Actualizado el 30 de noviembre de 2026*
 
 | Récords | WR | CR | NR | Delegado |
 | ---: | ---: | ---: | ---: | :--- |
 | 586 | 3 | 38 | 545 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
 | 543 | 8 | 39 | 496 | [Luis J. Iáñez](https://www.worldcubeassociation.org/persons/2009PARE02) |
 | 375 | 4 | 15 | 356 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) |
-| 301 | 2 | 11 | 288 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
+| 304 | 2 | 11 | 291 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
 | 282 | 0 | 3 | 279 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) |
 | 279 | 3 | 9 | 267 | [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) |
 | 264 | 2 | 7 | 255 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) |

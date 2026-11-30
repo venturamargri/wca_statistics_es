@@ -1,7 +1,7 @@
 ## Mayor porcentaje medio de intentos disponibles utilizados
 
 *Nota: Para cada competición, los intentos disponibles son la suma de resoluciones esperadas de todas sus rondas, independientemente de en qué categorías se inscribiera el competidor. Cuentan los intentos iniciados (incluidos DNF, excluidos DNS y cortes no superados). Mínimo 20 competiciones.*
-*Actualizado el 28 de noviembre de 2026*
+*Actualizado el 30 de noviembre de 2026*
 
 | % | Persona | Intentados | Disponibles | Competiciones |
 | ---: | :--- | ---: | ---: | ---: |
@@ -21,7 +21,7 @@
 | 81.32% | [Samuel María Liñares](https://www.worldcubeassociation.org/persons/2022LINA04) | 2263 | 3005 | 29 |
 | 80.47% | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | 8108 | 10578 | 121 |
 | 80.46% | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | 6399 | 8284 | 90 |
-| 80.11% | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 11892 | 15733 | 179 |
+| 80.22% | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 11898 | 15739 | 180 |
 | 79.80% | [Rafael Rodriguez Santana](https://www.worldcubeassociation.org/persons/2012SANT12) | 9903 | 13114 | 140 |
 | 78.83% | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | 3473 | 4867 | 48 |
 | 78.46% | [Artur Miralles Hernàndez](https://www.worldcubeassociation.org/persons/2015HERN17) | 3431 | 4552 | 55 |

@@ -1,7 +1,7 @@
 ## Menor % de competiciones disputadas en la comunidad autónoma de la primera competición
 
 *Nota: Comunidad o ciudad autónoma calculada a partir de las coordenadas de la competición (17 comunidades autónomas y 2 ciudades autónomas). Porcentaje de competiciones disputadas en la comunidad autónoma del debut respecto al total de competiciones (incluyendo extranjero). Mínimo 10 competiciones.The ratio is computed against all competitions attended, including those abroad. Requires at least 10 total competitions.*
-*Actualizado el 28 de noviembre de 2026*
+*Actualizado el 30 de noviembre de 2026*
 
 | Persona | Primera competición | Comunidad autónoma | En la comunidad autónoma | Total | Porcentaje |
 | :--- | :--- | :--- | ---: | ---: | ---: |
@@ -64,7 +64,7 @@
 | [Jairo Nieva Dominguez](https://www.worldcubeassociation.org/persons/2017DOMI07) | [Iruña Open 2017](https://www.worldcubeassociation.org/competitions/IrunaOpen2017) | Comunidad Foral de Navarra | 1 | 12 | 8.3% |
 | [Javier Casaus Rodríguez](https://www.worldcubeassociation.org/persons/2023RODR68) | [Begastri Open 2023](https://www.worldcubeassociation.org/competitions/BegastriOpen2023) | Región de Murcia | 1 | 12 | 8.3% |
 | [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) | [Spanish Championship 2014](https://www.worldcubeassociation.org/competitions/SpanishChampionship2014) | Comunidad de Madrid | 8 | 96 | 8.3% |
-| [Javier Cabezuelo Sánchez](https://www.worldcubeassociation.org/persons/2007SANC01) | [Spanish Championship 2007](https://www.worldcubeassociation.org/competitions/Spain2007) | Cataluña | 7 | 81 | 8.6% |
+| [Javier Cabezuelo Sánchez](https://www.worldcubeassociation.org/persons/2007SANC01) | [Spanish Championship 2007](https://www.worldcubeassociation.org/competitions/Spain2007) | Cataluña | 7 | 82 | 8.5% |
 | [Pedro Luis Muñoz Yañez](https://www.worldcubeassociation.org/persons/2004LUIS03) | [Spanish Championship 2004](https://www.worldcubeassociation.org/competitions/Spain2004) | Comunidad de Madrid | 8 | 91 | 8.8% |
 | [César Rojas Contreras](https://www.worldcubeassociation.org/persons/2007CONT01) | [Spanish Championship 2007](https://www.worldcubeassociation.org/competitions/Spain2007) | Cataluña | 1 | 11 | 9.1% |
 | [Santiago Arias Ferreiro](https://www.worldcubeassociation.org/persons/2024FERR09) | [Costa de la Luz Open 2024](https://www.worldcubeassociation.org/competitions/CostadelaLuzOpen2024) | Andalucía | 1 | 11 | 9.1% |
@@ -77,7 +77,7 @@
 | [Luar Soler Gómez](https://www.worldcubeassociation.org/persons/2024GOME59) | [Zaragoza Open 2024](https://www.worldcubeassociation.org/competitions/ZaragozaOpen2024) | Aragón | 1 | 10 | 10.0% |
 | [Miguel Ángel Martínez Gallego](https://www.worldcubeassociation.org/persons/2023GALL21) | [Ciu Open 2023](https://www.worldcubeassociation.org/competitions/CiuOpen2023) | Castilla-La Mancha | 1 | 10 | 10.0% |
 | [Agustín Díaz Morón](https://www.worldcubeassociation.org/persons/2007DIAZ01) | [Spanish Open 2007](https://www.worldcubeassociation.org/competitions/SpanishOpen2007) | Región de Murcia | 4 | 40 | 10.0% |
-| [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | [Valencia Open 2015](https://www.worldcubeassociation.org/competitions/ValenciaOpen2015) | Comunitat Valenciana | 18 | 179 | 10.1% |
+| [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | [Valencia Open 2015](https://www.worldcubeassociation.org/competitions/ValenciaOpen2015) | Comunitat Valenciana | 18 | 180 | 10.0% |
 | [Carlos Angosto Hernández](https://www.worldcubeassociation.org/persons/2005ANGO01) | [Spanish Championship 2005](https://www.worldcubeassociation.org/competitions/Spain2005) | Comunitat Valenciana | 4 | 38 | 10.5% |
 | [Jesús Cuenca Martínez](https://www.worldcubeassociation.org/persons/2015CUEN01) | [Archena Open 2015](https://www.worldcubeassociation.org/competitions/ArchenaOpen2015) | Región de Murcia | 2 | 18 | 11.1% |
 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | [Murcia Open 2009](https://www.worldcubeassociation.org/competitions/MurciaOpen2009) | Región de Murcia | 14 | 124 | 11.3% |

@@ -1,7 +1,7 @@
 ## Más resoluciones en una categoría
 
 *Nota: Cuenta resoluciones completadas (sin DNF). Los intentos incluyen válidas y DNF (DNS excluidos).*
-*Actualizado el 28 de noviembre de 2026*
+*Actualizado el 30 de noviembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -186,7 +186,7 @@
 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) | **173** | 211 |
 | [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) | **166** | 170 |
 | [Rafael Rodriguez Santana](https://www.worldcubeassociation.org/persons/2012SANT12) | **108** | 113 |
-| [Javier Cabezuelo Sánchez](https://www.worldcubeassociation.org/persons/2007SANC01) | **101** | 197 |
+| [Javier Cabezuelo Sánchez](https://www.worldcubeassociation.org/persons/2007SANC01) | **103** | 203 |
 | [Jorge Martín Espinosa](https://www.worldcubeassociation.org/persons/2012ESPI02) | **93** | 98 |
 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | **93** | 106 |
 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | **86** | 93 |
@@ -194,9 +194,9 @@
 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | **78** | 87 |
 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | **77** | 81 |
 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | **76** | 80 |
+| [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | **76** | 88 |
 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | **75** | 80 |
 | [Oscar Sánchez Najarro](https://www.worldcubeassociation.org/persons/2017NAJA02) | **75** | 93 |
-| [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | **72** | 82 |
 | [Marcos Ameijeiras Moreno](https://www.worldcubeassociation.org/persons/2008MORE01) | **72** | 107 |
 | [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) | **67** | 72 |
 | [Pablo Aguilar Dominguez](https://www.worldcubeassociation.org/persons/2010AGUI04) | **67** | 89 |

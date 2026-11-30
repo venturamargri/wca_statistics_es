@@ -1,7 +1,7 @@
 ## Mayor porcentaje de competiciones con al menos una medalla
 
 *Nota: Una medalla equivale a quedar entre los 3 primeros en una final. Solo competidores españoles con al menos 10 competiciones.*
-*Actualizado el 28 de noviembre de 2026*
+*Actualizado el 30 de noviembre de 2026*
 
 | Porcentaje | Con medalla | Competiciones | Persona |
 | ---: | ---: | ---: | :--- |
@@ -20,9 +20,9 @@
 | 85.7% | 12 | 14 | [Jorge Morata Carrasco](https://www.worldcubeassociation.org/persons/2008MORA02) |
 | 83.3% | 80 | 96 | [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) |
 | 83.3% | 45 | 54 | [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) |
-| 83.2% | 149 | 179 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
 | 83.1% | 64 | 77 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) |
 | 82.8% | 101 | 122 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) |
+| 82.8% | 149 | 180 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
 | 82.5% | 99 | 120 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) |
 | 82.4% | 14 | 17 | [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) |
 | 81.8% | 27 | 33 | [Ernesto Fernández Regueira](https://www.worldcubeassociation.org/persons/2004FERN01) |

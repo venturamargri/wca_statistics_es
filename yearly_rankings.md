@@ -1,7 +1,7 @@
 ## Rankings anuales
 
 *Nota: Incluye únicamente resultados del año en curso.*
-*Actualizado el 28 de noviembre de 2026*
+*Actualizado el 30 de noviembre de 2026*
 
 
 ### 3x3x3 Cube - Single
@@ -329,7 +329,7 @@
 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | **1.91** | [Granada Open 2026](https://www.worldcubeassociation.org/competitions/GranadaOpen2026) | 2.19, 1.64, 3.27, 1.79, 1.76 |
 | [Oriol Mas Alarcón](https://www.worldcubeassociation.org/persons/2023ALAR04) | **2.03** | [Santpedor Open 2026](https://www.worldcubeassociation.org/competitions/SantpedorOpen2026) | 1.65, 2.46, 1.68, 4.48, 1.96 |
 | [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) | **2.03** | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026) | 1.16, 1.61, 2.11, 2.37, 2.82 |
-| [Darío Ramírez Pino](https://www.worldcubeassociation.org/persons/2024PINO01) | **2.28** | [Bormujos Open 2026](https://www.worldcubeassociation.org/competitions/BormujosOpen2026) | 1.76, 1.82, 2.12, 2.89, 5.16 |
+| [Darío Ramírez Pino](https://www.worldcubeassociation.org/persons/2024PINO01) | **2.28** | [Chiclana Open 2026](https://www.worldcubeassociation.org/competitions/ChiclanaOpen2026) | 2.26, 2.62, 1.97, 3.45, 1.78 |
 | [Aleix Foguet](https://www.worldcubeassociation.org/persons/2023FOGU01) | **2.30** | [GAN CubingVic 2026](https://www.worldcubeassociation.org/competitions/GANCubingVic2026) | 4.48, 2.22, 2.11, 2.24, 2.44 |
 | [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) | **2.31** | [Bilbao Open 2026](https://www.worldcubeassociation.org/competitions/BilbaoOpen2026) | 3.12, 1.60, 2.21, 1.55, 5.45 |
 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | **2.33** | [Granada Open 2026](https://www.worldcubeassociation.org/competitions/GranadaOpen2026) | 2.09, 2.42, 1.79, 3.05, 2.49 |

@@ -1,7 +1,7 @@
 ## Proporción de medallas por competición
 
 *Nota: Solo se incluyen competidores españoles con una media superior a 2 medallas por competición.*
-*Actualizado el 28 de noviembre de 2026*
+*Actualizado el 30 de noviembre de 2026*
 
 | Persona | Medallas | Competiciones | Media |
 | :--- | ---: | ---: | ---: |
@@ -18,8 +18,8 @@
 | [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) | 235 | 75 | 3.13 |
 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | 257 | 83 | 3.10 |
 | [Marcos Saborido Rey](https://www.worldcubeassociation.org/persons/2016REYM01) | 3 | 1 | 3.00 |
-| [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 532 | 179 | 2.97 |
 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 311 | 105 | 2.96 |
+| [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 532 | 180 | 2.96 |
 | [Rodrigo Septién Rodríguez](https://www.worldcubeassociation.org/persons/2008SEPT01) | 59 | 21 | 2.81 |
 | [Gonzalo Orellana Barrasa](https://www.worldcubeassociation.org/persons/2010OREL02) | 109 | 39 | 2.79 |
 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 387 | 139 | 2.78 |

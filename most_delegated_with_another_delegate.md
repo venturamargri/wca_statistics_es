@@ -1,7 +1,7 @@
 ## Más competiciones delegadas junto a otro delegado
 
 *Nota: Muestra cuántas veces ha co-delegado cada delegado español con otros compañeros.*
-*Actualizado el 28 de noviembre de 2026*
+*Actualizado el 30 de noviembre de 2026*
 
 
 ### [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01)
@@ -167,7 +167,7 @@ _Total de competiciones delegadas: 91 (0 en España)_
 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | 2 |
 
 ### [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18)
-_Total de competiciones delegadas: 86 (0 en España)_
+_Total de competiciones delegadas: 87 (0 en España)_
 
 | Co-delegado | Competiciones |
 | :--- | ---: |

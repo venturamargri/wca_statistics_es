@@ -1,7 +1,7 @@
 ## Más competidores españoles distintos organizados
 
 *Nota: Organizadores españoles de competiciones (en cualquier país) en las que ha participado el mayor número de competidores españoles distintos (excluyéndose a sí mismos).*
-*Actualizado el 28 de noviembre de 2026*
+*Actualizado el 30 de noviembre de 2026*
 
 | Persona | Españoles distintos | Competiciones |
 | :--- | ---: | ---: |
@@ -11,7 +11,7 @@
 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 682 | 22 |
 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 668 | 21 |
 | [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) | 665 | 31 |
-| [Marcos Ameijeiras Moreno](https://www.worldcubeassociation.org/persons/2008MORE01) | 642 | 28 |
+| [Marcos Ameijeiras Moreno](https://www.worldcubeassociation.org/persons/2008MORE01) | 641 | 28 |
 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 637 | 22 |
 | [Mar Gallego Vicente](https://www.worldcubeassociation.org/persons/2013VICE01) | 577 | 12 |
 | [Raúl Morales Hidalgo](https://www.worldcubeassociation.org/persons/2013MORA02) | 554 | 13 |

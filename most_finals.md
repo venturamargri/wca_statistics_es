@@ -1,10 +1,10 @@
 ## Más finales disputadas
 
-*Actualizado el 28 de noviembre de 2026*
+*Actualizado el 30 de noviembre de 2026*
 
 | Finales | Persona |
 | ---: | :--- |
-| 1311 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
+| 1312 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
 | 1104 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |
 | 997 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) |
 | 989 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) |

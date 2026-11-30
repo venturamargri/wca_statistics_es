@@ -1,7 +1,7 @@
 ## Más resoluciones por año
 
 *Nota: Muestra los 25 competidores españoles con más resoluciones válidas cada año.*
-*Actualizado el 28 de noviembre de 2026*
+*Actualizado el 30 de noviembre de 2026*
 
 
 ### 2026
@@ -18,7 +18,7 @@
 | **1239** | 1319 | [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) |
 | **1227** | 1247 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) |
 | **1214** | 1236 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) |
-| **1199** | 1270 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
+| **1203** | 1276 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
 | **1196** | 1243 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |
 | **1117** | 1155 | [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) |
 | **1043** | 1068 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) |

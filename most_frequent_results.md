@@ -1,6 +1,6 @@
 ## Resultados más frecuentes
 
-*Actualizado el 28 de noviembre de 2026*
+*Actualizado el 30 de noviembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -114,9 +114,9 @@
 | ---: | ---: |
 | 194 | 37 |
 | 167 | 39 |
-| 161 | 32 |
+| 163 | 35 |
+| 162 | 32 |
 | 160 | 38 |
-| 160 | 35 |
 | 159 | 33 |
 | 156 | 34 |
 | 154 | 40 |

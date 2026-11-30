@@ -1,7 +1,7 @@
 ## Mejor primer single
 
 *Nota: Mejor primer intento oficial conseguido al participar por primera vez en cada categoría (si el primer intento absoluto fue DNF/DNS, no cuenta).*
-*Actualizado el 28 de noviembre de 2026*
+*Actualizado el 30 de noviembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -32,7 +32,7 @@
 | 2.84 | [Giol Capdevila Pérez](https://www.worldcubeassociation.org/persons/2024PERE44) |
 | 2.86 | [Miguel Martínez Montañes](https://www.worldcubeassociation.org/persons/2023MONT04) |
 | 2.91 | [Hanzhan Zhao](https://www.worldcubeassociation.org/persons/2025ZHAO07) |
-| 3.01 | [Óscar Pérez Mengual](https://www.worldcubeassociation.org/persons/2022MENG02) |
+| 3.01 | [Jorge Darias Rodríguez](https://www.worldcubeassociation.org/persons/2025RODR70) |
 
 ### 4x4x4 Cube
 

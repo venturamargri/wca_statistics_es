@@ -1,7 +1,7 @@
 ## Media de resoluciones válidas por competición
 
 *Nota: Cuenta intentos individuales válidos (valor > 0). Se excluyen DNS e intentos vacíos. Mínimo 20 competiciones.*
-*Actualizado el 28 de noviembre de 2026*
+*Actualizado el 30 de noviembre de 2026*
 
 | Persona | Media válidas | Total válidas | Competiciones |
 | :--- | ---: | ---: | ---: |
@@ -43,7 +43,7 @@
 | [Adrián Martínez Macías](https://www.worldcubeassociation.org/persons/2013MACI01) | 64.08 | 3845 | 60 |
 | [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) | 63.06 | 4162 | 66 |
 | [Oscar Sánchez Najarro](https://www.worldcubeassociation.org/persons/2017NAJA02) | 62.95 | 4973 | 79 |
-| [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 62.79 | 11239 | 179 |
+| [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 62.46 | 11243 | 180 |
 | [Marcos Plaza Nocito](https://www.worldcubeassociation.org/persons/2018NOCI01) | 62.42 | 1498 | 24 |
 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | 62.31 | 7539 | 121 |
 | [Eki Gartzia González](https://www.worldcubeassociation.org/persons/2013GONZ05) | 62.14 | 2175 | 35 |
