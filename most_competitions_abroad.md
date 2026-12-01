@@ -1,6 +1,6 @@
 ## Más competiciones en el extranjero
 
-*Actualizado el 30 de noviembre de 2026*
+*Actualizado el 1 de diciembre de 2026*
 
 | Competiciones | Persona |
 | ---: | :--- |
@@ -46,24 +46,24 @@
 | 9 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) |
 | 8 | [Eduardo Paez Rubio](https://www.worldcubeassociation.org/persons/2022RUBI05) |
 | 8 | [Javier París](https://www.worldcubeassociation.org/persons/2005PARI01) |
+| 8 | [Antonio Bóveda Pleitéz](https://www.worldcubeassociation.org/persons/2019PLEI02) |
 | 8 | [Guillermo Conde Gil](https://www.worldcubeassociation.org/persons/2008COND01) |
 | 8 | [Oscar Sánchez Najarro](https://www.worldcubeassociation.org/persons/2017NAJA02) |
 | 8 | [Leny De Pablo Hosty](https://www.worldcubeassociation.org/persons/2023HOST01) |
-| 8 | [Daniel Rodriguez Peinado](https://www.worldcubeassociation.org/persons/2023PEIN01) |
 | 8 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) |
-| 7 | [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) |
-| 7 | [Antonio Gallego Zambrano](https://www.worldcubeassociation.org/persons/2004GALL01) |
-| 7 | [Alejandro Aguado Barahona](https://www.worldcubeassociation.org/persons/2007AGUA01) |
-| 7 | [Antonio Bóveda Pleitéz](https://www.worldcubeassociation.org/persons/2019PLEI02) |
-| 7 | [Mikel Manterola Zarraga](https://www.worldcubeassociation.org/persons/2024ZARR01) |
-| 7 | [Pedro Rodriguez de Andres](https://www.worldcubeassociation.org/persons/2023ANDR06) |
+| 8 | [Daniel Rodriguez Peinado](https://www.worldcubeassociation.org/persons/2023PEIN01) |
 | 7 | [Luis J. Iáñez](https://www.worldcubeassociation.org/persons/2009PARE02) |
-| 7 | [Pedro Collado Palma](https://www.worldcubeassociation.org/persons/2022PALM06) |
 | 7 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) |
 | 7 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) |
-| 6 | [Lucas Haahr Almenar](https://www.worldcubeassociation.org/persons/2023ALME18) |
-| 6 | [Enzo Perez De Sousa](https://www.worldcubeassociation.org/persons/2023SOUS01) |
+| 7 | [Pedro Collado Palma](https://www.worldcubeassociation.org/persons/2022PALM06) |
+| 7 | [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) |
+| 7 | [Mikel Manterola Zarraga](https://www.worldcubeassociation.org/persons/2024ZARR01) |
+| 7 | [Pedro Rodriguez de Andres](https://www.worldcubeassociation.org/persons/2023ANDR06) |
+| 7 | [Alejandro Aguado Barahona](https://www.worldcubeassociation.org/persons/2007AGUA01) |
+| 7 | [Antonio Gallego Zambrano](https://www.worldcubeassociation.org/persons/2004GALL01) |
 | 6 | [Muxi Yan](https://www.worldcubeassociation.org/persons/2022YANM02) |
+| 6 | [Enzo Perez De Sousa](https://www.worldcubeassociation.org/persons/2023SOUS01) |
+| 6 | [Lucas Haahr Almenar](https://www.worldcubeassociation.org/persons/2023ALME18) |
 | 6 | [Alexandra Gross Leal](https://www.worldcubeassociation.org/persons/2025LEAL07) |
 | 6 | [Agustín Díaz Morón](https://www.worldcubeassociation.org/persons/2007DIAZ01) |
 | 6 | [Nico Kupfer](https://www.worldcubeassociation.org/persons/2007KUPF01) |

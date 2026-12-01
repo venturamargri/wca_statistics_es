@@ -1,6 +1,6 @@
 ## Más días potencialmente pasados en competiciones
 
-*Actualizado el 30 de noviembre de 2026*
+*Actualizado el 1 de diciembre de 2026*
 
 | Días | Persona | Competiciones |
 | ---: | :--- | ---: |

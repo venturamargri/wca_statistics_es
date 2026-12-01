@@ -1,6 +1,6 @@
 ## Más podios en una misma competición
 
-*Actualizado el 30 de noviembre de 2026*
+*Actualizado el 1 de diciembre de 2026*
 
 | Podios | Persona |
 | ---: | :--- |

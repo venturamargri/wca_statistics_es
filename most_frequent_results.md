@@ -1,6 +1,6 @@
 ## Resultados más frecuentes
 
-*Actualizado el 30 de noviembre de 2026*
+*Actualizado el 1 de diciembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -9,8 +9,8 @@
 | ---: | ---: |
 | 211 | 12.36 |
 | 204 | 11.91 |
+| 200 | 12.30 |
 | 200 | 13.40 |
-| 199 | 12.30 |
 | 197 | 12.72 |
 | 195 | 11.83 |
 | 195 | 13.94 |
