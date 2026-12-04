@@ -1,7 +1,7 @@
 ## Más competiciones disputadas en una misma serie
 
 *Nota: Solo competiciones celebradas en España con resultados publicados.*
-*Actualizado el 1 de diciembre de 2026*
+*Actualizado el 4 de diciembre de 2026*
 
 
 ### Campeonato de España

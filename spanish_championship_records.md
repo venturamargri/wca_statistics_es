@@ -1,7 +1,7 @@
 ## Récords del Campeonato de España
 
 *Nota: Mejores marcas conseguidas en cualquier edición del Campeonato de España.*
-*Actualizado el 1 de diciembre de 2026*
+*Actualizado el 4 de diciembre de 2026*
 
 
 ### Single

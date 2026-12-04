@@ -1,6 +1,6 @@
 ## Competiciones más largas
 
-*Actualizado el 1 de diciembre de 2026*
+*Actualizado el 4 de diciembre de 2026*
 
 | Días | Competición |
 | ---: | :--- |

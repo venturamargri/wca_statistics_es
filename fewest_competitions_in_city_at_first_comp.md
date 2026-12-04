@@ -1,7 +1,7 @@
 ## Menor % de competiciones disputadas en la misma ciudad que la primera competición
 
 *Nota: Calcula qué porcentaje del total de competiciones de un competidor español (incluyendo el extranjero) tuvo lugar en la ciudad de su debut. Mínimo 10 competiciones.*
-*Actualizado el 1 de diciembre de 2026*
+*Actualizado el 4 de diciembre de 2026*
 
 | Persona | Primera competición | Ciudad | En la ciudad | Total | Porcentaje |
 | :--- | :--- | :--- | ---: | ---: | ---: |

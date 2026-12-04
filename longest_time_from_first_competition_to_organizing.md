@@ -1,6 +1,6 @@
 ## Mayor tiempo desde la primera competición hasta organizar una
 
-*Actualizado el 1 de diciembre de 2026*
+*Actualizado el 4 de diciembre de 2026*
 
 | Días | Persona | Primera competición | Primera organizada |
 | ---: | :--- | :--- | :--- |

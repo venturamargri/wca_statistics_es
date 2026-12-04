@@ -1,6 +1,6 @@
 ## Tiempo medio de envío de resultados por delegados cada año
 
-*Actualizado el 1 de diciembre de 2026*
+*Actualizado el 4 de diciembre de 2026*
 
 
 ### 2026

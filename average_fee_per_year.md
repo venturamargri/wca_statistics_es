@@ -1,7 +1,7 @@
 ## Cuota media de inscripción por año
 
 *Nota: Solo se incluyen competiciones celebradas en España con cuota base en EUR.*
-*Actualizado el 1 de diciembre de 2026*
+*Actualizado el 4 de diciembre de 2026*
 
 | Año | Cuota media | Competiciones |
 | :--- | ---: | ---: |
