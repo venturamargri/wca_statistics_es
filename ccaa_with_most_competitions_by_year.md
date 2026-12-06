@@ -10,7 +10,7 @@
 | ---: | :--- |
 | 20 | Comunidad de Madrid |
 | 16 | Andalucía |
-| 11 | País Vasco |
+| 12 | País Vasco |
 | 8 | Cataluña |
 | 7 | Castilla-La Mancha |
 | 7 | Comunitat Valenciana |

@@ -4,14 +4,14 @@
 
 | Organizadas | Persona |
 | ---: | :--- |
-| 254 | Asociación Española de Speedcubing |
+| 255 | Asociación Española de Speedcubing |
 | 56 | Asociación Madrileña de Speedcubing |
-| 55 | EuskalCubing |
-| 54 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
+| 56 | EuskalCubing |
+| 55 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
 | 49 | [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) |
 | 41 | [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) |
 | 38 | Associació Catalana de Speedcubing |
-| 31 | [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) |
+| 32 | [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) |
 | 28 | [Marcos Ameijeiras Moreno](https://www.worldcubeassociation.org/persons/2008MORE01) |
 | 26 | [Rafael Rodriguez Santana](https://www.worldcubeassociation.org/persons/2012SANT12) |
 | 22 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
@@ -36,13 +36,13 @@
 | 12 | [Rocío Fernández Usero](https://www.worldcubeassociation.org/persons/2014USER01) |
 | 12 | [Gladys Garcés](https://www.worldcubeassociation.org/persons/2018NAYL01) |
 | 11 | [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) |
+| 11 | [Agus Wals](https://www.worldcubeassociation.org/persons/2016WALS01) |
 | 11 | [Sofía Guerrero Neto](https://www.worldcubeassociation.org/persons/2017NETO02) |
 | 11 | [María Ángeles García Franco](https://www.worldcubeassociation.org/persons/2018FRAN17) |
 | 11 | [Héctor Sanchis Miedes](https://www.worldcubeassociation.org/persons/2022MIED01) |
 | 10 | [Alberto Romero Fernández](https://www.worldcubeassociation.org/persons/2015ROME03) |
 | 10 | [Pi Sevilla Hernández](https://www.worldcubeassociation.org/persons/2013HENA01) |
 | 10 | [Santiago Borrego Verde](https://www.worldcubeassociation.org/persons/2016VERD05) |
-| 10 | [Agus Wals](https://www.worldcubeassociation.org/persons/2016WALS01) |
 | 10 | Asociación Almeriense de Speedcubing |
 | 9 | [Francisco Montañés Barbudo](https://www.worldcubeassociation.org/persons/2014BARB07) |
 | 9 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) |
@@ -54,21 +54,21 @@
 | 8 | [Oscar Sánchez Najarro](https://www.worldcubeassociation.org/persons/2017NAJA02) |
 | 8 | [Mikel Sánchez Zaragüeta](https://www.worldcubeassociation.org/persons/2020ZARA02) |
 | 8 | [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01) |
+| 7 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) |
+| 7 | [Roberto Carmona Goikoetxea](https://www.worldcubeassociation.org/persons/2015GOIK01) |
 | 7 | [Jorge Orrite De Alba](https://www.worldcubeassociation.org/persons/2015ORRI01) |
 | 7 | [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) |
 | 7 | [Asier González Santocildes](https://www.worldcubeassociation.org/persons/2017GONZ24) |
+| 7 | [Astrid Gómez Martin](https://www.worldcubeassociation.org/persons/2022MART26) |
 | 7 | [Brais Suárez](https://www.worldcubeassociation.org/persons/2023SUAR07) |
 | 7 | [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) |
 | 7 | [Daniel Cabezudo Fernández](https://www.worldcubeassociation.org/persons/2023FERN62) |
 | 7 | [Juan Suárez](https://www.worldcubeassociation.org/persons/2024SUAR05) |
-| 6 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) |
 | 6 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) |
-| 6 | [Roberto Carmona Goikoetxea](https://www.worldcubeassociation.org/persons/2015GOIK01) |
 | 6 | [Daniel Ortega Pastor](https://www.worldcubeassociation.org/persons/2014PAST03) |
 | 6 | [Álvaro Iturbe Jabaloyes](https://www.worldcubeassociation.org/persons/2016JABA02) |
 | 6 | [Nadia Ghadban Gimeno](https://www.worldcubeassociation.org/persons/2017GIME01) |
 | 6 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) |
-| 6 | [Astrid Gómez Martin](https://www.worldcubeassociation.org/persons/2022MART26) |
 | 6 | [Nuria Soria García](https://www.worldcubeassociation.org/persons/2022GARC12) |
 | 6 | [Ana Iglesias Arias](https://www.worldcubeassociation.org/persons/2022ARIA03) |
 | 6 | [Teo Cabezudo Fernández](https://www.worldcubeassociation.org/persons/2023FERN63) |
@@ -79,12 +79,14 @@
 | 5 | [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) |
 | 5 | [Ainara Aldako Arratxe](https://www.worldcubeassociation.org/persons/2017ARRA04) |
 | 5 | [Miguel Ángel Galdeano Medina](https://www.worldcubeassociation.org/persons/2019MEDI04) |
+| 5 | [Peio Calonge Aurtenetxe](https://www.worldcubeassociation.org/persons/2019CALO01) |
 | 5 | [Marc Serra Torres](https://www.worldcubeassociation.org/persons/2019TORR29) |
 | 5 | [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) |
 | 5 | [Samuel María Liñares](https://www.worldcubeassociation.org/persons/2022LINA04) |
 | 5 | [Francisco José Martín Laso](https://www.worldcubeassociation.org/persons/2022LASO01) |
 | 5 | [Alejandro Jiménez Hernández](https://www.worldcubeassociation.org/persons/2022HERN16) |
 | 5 | [Ana Varnhagen Osorio](https://www.worldcubeassociation.org/persons/2023OSOR03) |
+| 5 | [David Rosado De La Dehesa](https://www.worldcubeassociation.org/persons/2024DEHE01) |
 | 4 | [Leovigildo Sánchez Casado](https://www.worldcubeassociation.org/persons/2009CASA01) |
 | 4 | [David Ruscalleda Gómez](https://www.worldcubeassociation.org/persons/2013GOME02) |
 | 4 | [Cristina Orenes Conesa](https://www.worldcubeassociation.org/persons/2012CONE01) |
@@ -98,7 +100,6 @@
 | 4 | [Unai Castillo Erro](https://www.worldcubeassociation.org/persons/2017ERRO01) |
 | 4 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) |
 | 4 | [Almudena Gómez-Sancha López-Barajas](https://www.worldcubeassociation.org/persons/2022GOME03) |
-| 4 | [Peio Calonge Aurtenetxe](https://www.worldcubeassociation.org/persons/2019CALO01) |
 | 4 | [Lorea Eriz Ávila](https://www.worldcubeassociation.org/persons/2019AVIL07) |
 | 4 | [Gustavo Adolfo Hidalgo Chópite](https://www.worldcubeassociation.org/persons/2014HIDA02) |
 | 4 | [Carlos Cascos González](https://www.worldcubeassociation.org/persons/2022GONZ04) |
@@ -110,7 +111,6 @@
 | 4 | [Cristina Ruiz Fernández](https://www.worldcubeassociation.org/persons/2024FERN23) |
 | 4 | CajaGranada Fundación, Colegio CajaGranada |
 | 4 | Daniel Sánchez Aguirreolea |
-| 4 | [David Rosado De La Dehesa](https://www.worldcubeassociation.org/persons/2024DEHE01) |
 | 4 | [Carlos Meza Peraza](https://www.worldcubeassociation.org/persons/2024PERA02) |
 | 4 | [Ignacio Cascos Fernández](https://www.worldcubeassociation.org/persons/2025FERN19) |
 | 3 | [Maider Arce López de Ipiña](https://www.worldcubeassociation.org/persons/2015ARCE04) |

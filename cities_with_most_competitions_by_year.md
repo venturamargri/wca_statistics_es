@@ -10,6 +10,7 @@
 | ---: | :--- |
 | 6 | Madrid |
 | 3 | Bilbao, Bizkaia |
+| 2 | Barakaldo, Bizkaia |
 | 2 | Cehegín, Murcia |
 | 2 | Móstoles, Madrid |
 | 2 | Ocaña, Toledo |
@@ -23,7 +24,6 @@
 | 1 | Arganda del Rey, Madrid |
 | 1 | Arriate, Málaga |
 | 1 | Azpeitia, Gipuzkoa |
-| 1 | Barakaldo, Bizkaia |
 | 1 | Basauri, Bizkaia |
 | 1 | Bormujos, Sevilla |
 | 1 | Calvià, Mallorca |

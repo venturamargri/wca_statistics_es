@@ -669,16 +669,15 @@ _Total de competiciones: 3_
 | Asociación Española de Speedcubing | 1 |
 | [Ivan Ros Godia](https://www.worldcubeassociation.org/persons/2018GODI01) | 1 |
 
-### Calvià, Mallorca
+### Écija, Sevilla
 _Total de competiciones: 3_
 
 | Persona | Competiciones |
 | :--- | ---: |
+| [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 3 |
+| [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) | 3 |
 | Asociación Española de Speedcubing | 3 |
-| [Marc Serra Torres](https://www.worldcubeassociation.org/persons/2019TORR29) | 3 |
-| [Gustavo Adolfo Hidalgo Chópite](https://www.worldcubeassociation.org/persons/2014HIDA02) | 3 |
-| [Cristian Fernández Díaz](https://www.worldcubeassociation.org/persons/2013DIAZ07) | 1 |
-| [Joan Canaves del Pozo](https://www.worldcubeassociation.org/persons/2022POZO01) | 1 |
+| [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01) | 1 |
 
 ### Fuenlabrada, Madrid
 _Total de competiciones: 3_
@@ -832,6 +831,29 @@ _Total de competiciones: 3_
 | [Victor Sanchez Redondo](https://www.worldcubeassociation.org/persons/2013REDO01) | 3 |
 | [Adrián Martínez Macías](https://www.worldcubeassociation.org/persons/2013MACI01) | 1 |
 
+### Calvià, Mallorca
+_Total de competiciones: 3_
+
+| Persona | Competiciones |
+| :--- | ---: |
+| Asociación Española de Speedcubing | 3 |
+| [Marc Serra Torres](https://www.worldcubeassociation.org/persons/2019TORR29) | 3 |
+| [Gustavo Adolfo Hidalgo Chópite](https://www.worldcubeassociation.org/persons/2014HIDA02) | 3 |
+| [Cristian Fernández Díaz](https://www.worldcubeassociation.org/persons/2013DIAZ07) | 1 |
+| [Joan Canaves del Pozo](https://www.worldcubeassociation.org/persons/2022POZO01) | 1 |
+
+### Alcalá de Henares, Madrid
+_Total de competiciones: 3_
+
+| Persona | Competiciones |
+| :--- | ---: |
+| [Adrián Martínez Macías](https://www.worldcubeassociation.org/persons/2013MACI01) | 2 |
+| Asociación Madrileña de Speedcubing | 2 |
+| [Celia López Martín](https://www.worldcubeassociation.org/persons/2014MART44) | 1 |
+| Asociación Española de Speedcubing | 1 |
+| [Sofía Guerrero Neto](https://www.worldcubeassociation.org/persons/2017NETO02) | 1 |
+| [Andrea Magro Canas](https://www.worldcubeassociation.org/persons/2019CANA02) | 1 |
+
 ### Burjassot, Valencia
 _Total de competiciones: 3_
 
@@ -857,35 +879,6 @@ _Total de competiciones: 3_
 | [Ismael Lorente](https://www.worldcubeassociation.org/persons/2016LORE02) | 1 |
 | [Alejandro Riveiro Rodríguez](https://www.worldcubeassociation.org/persons/2008RODR01) | 1 |
 
-### Écija, Sevilla
-_Total de competiciones: 3_
-
-| Persona | Competiciones |
-| :--- | ---: |
-| [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 3 |
-| [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) | 3 |
-| Asociación Española de Speedcubing | 3 |
-| [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01) | 1 |
-
-### Alcalá de Henares, Madrid
-_Total de competiciones: 3_
-
-| Persona | Competiciones |
-| :--- | ---: |
-| [Adrián Martínez Macías](https://www.worldcubeassociation.org/persons/2013MACI01) | 2 |
-| Asociación Madrileña de Speedcubing | 2 |
-| [Celia López Martín](https://www.worldcubeassociation.org/persons/2014MART44) | 1 |
-| Asociación Española de Speedcubing | 1 |
-| [Sofía Guerrero Neto](https://www.worldcubeassociation.org/persons/2017NETO02) | 1 |
-| [Andrea Magro Canas](https://www.worldcubeassociation.org/persons/2019CANA02) | 1 |
-
-### Basauri (País Vasco)
-_Total de competiciones: 3_
-
-| Persona | Competiciones |
-| :--- | ---: |
-| Asociación Euskal Rubik | 3 |
-
 ### Huelva
 _Total de competiciones: 3_
 
@@ -895,51 +888,12 @@ _Total de competiciones: 3_
 | Asociación Española de Speedcubing | 3 |
 | [Gladys Garcés](https://www.worldcubeassociation.org/persons/2018NAYL01) | 3 |
 
-### Vitoria-Gasteiz, Araba
-_Total de competiciones: 2_
+### Basauri (País Vasco)
+_Total de competiciones: 3_
 
 | Persona | Competiciones |
 | :--- | ---: |
-| Asociación Española de Speedcubing | 2 |
-| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 2 |
-| [Ibai Tobar Argaiz](https://www.worldcubeassociation.org/persons/2018ARGA01) | 2 |
-| [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | 2 |
-| [Jon Larruzea Marijuan](https://www.worldcubeassociation.org/persons/2023MARI07) | 2 |
-| EuskalCubing | 2 |
-| [Andoni Colmenero Briones](https://www.worldcubeassociation.org/persons/2024BRIO01) | 2 |
-| [Andoni Colmenero Martin](https://www.worldcubeassociation.org/persons/2025MART20) | 2 |
-
-### Gelves, Sevilla
-_Total de competiciones: 2_
-
-| Persona | Competiciones |
-| :--- | ---: |
-| Asociación Española de Speedcubing | 2 |
-| [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01) | 2 |
-
-### Vigo, Galicia
-_Total de competiciones: 2_
-
-| Persona | Competiciones |
-| :--- | ---: |
-| Asociación Española de Speedcubing | 2 |
-| [Ana Iglesias Arias](https://www.worldcubeassociation.org/persons/2022ARIA03) | 2 |
-| [Brais Suárez](https://www.worldcubeassociation.org/persons/2023SUAR07) | 2 |
-| [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) | 2 |
-| [Daniel Cabezudo Fernández](https://www.worldcubeassociation.org/persons/2023FERN62) | 2 |
-| [Teo Cabezudo Fernández](https://www.worldcubeassociation.org/persons/2023FERN63) | 2 |
-| [Juan Suárez](https://www.worldcubeassociation.org/persons/2024SUAR05) | 2 |
-
-### Puerto Real, Cádiz 
-_Total de competiciones: 2_
-
-| Persona | Competiciones |
-| :--- | ---: |
-| [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) | 2 |
-| Asociación Española de Speedcubing | 2 |
-| [Ángel Quintana Mota](https://www.worldcubeassociation.org/persons/2022MOTA01) | 2 |
-| Antonio Quintana Cerezo | 2 |
-| [Gonzalo Pérez Odero](https://www.worldcubeassociation.org/persons/2022ODER01) | 1 |
+| Asociación Euskal Rubik | 3 |
 
 ### Guadix, Granada
 _Total de competiciones: 2_
@@ -968,6 +922,24 @@ _Total de competiciones: 2_
 | [Tomás Hidalgo Salvador](https://www.worldcubeassociation.org/persons/2024SALV02) | 2 |
 | Asociación Almeriense de Speedcubing | 2 |
 
+### Barakaldo, Bizkaia
+_Total de competiciones: 2_
+
+| Persona | Competiciones |
+| :--- | ---: |
+| Asociación Española de Speedcubing | 2 |
+| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 2 |
+| EuskalCubing | 2 |
+| [David Rosado De La Dehesa](https://www.worldcubeassociation.org/persons/2024DEHE01) | 2 |
+| [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | 1 |
+| [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 1 |
+| [Roberto Carmona Goikoetxea](https://www.worldcubeassociation.org/persons/2015GOIK01) | 1 |
+| [Agus Wals](https://www.worldcubeassociation.org/persons/2016WALS01) | 1 |
+| [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) | 1 |
+| [Peio Calonge Aurtenetxe](https://www.worldcubeassociation.org/persons/2019CALO01) | 1 |
+| [Astrid Gómez Martin](https://www.worldcubeassociation.org/persons/2022MART26) | 1 |
+| [Adrián Goncalves Romero](https://www.worldcubeassociation.org/persons/2024ROME25) | 1 |
+
 ### Isla Cristina, Huelva
 _Total de competiciones: 2_
 
@@ -988,13 +960,12 @@ _Total de competiciones: 2_
 | EuskalCubing | 2 |
 | [Mikel Sánchez Zaragüeta](https://www.worldcubeassociation.org/persons/2020ZARA02) | 1 |
 
-### Palma de Mallorca
+### Terrassa
 _Total de competiciones: 2_
 
 | Persona | Competiciones |
 | :--- | ---: |
-| [Cristian Fernández Díaz](https://www.worldcubeassociation.org/persons/2013DIAZ07) | 2 |
-| Asociación Española de Speedcubing | 1 |
+| [Daniel Ortiga Villatoro](https://www.worldcubeassociation.org/persons/2007ORTI01) | 2 |
 
 ### Moratalla, Murcia
 _Total de competiciones: 2_
@@ -1014,18 +985,6 @@ _Total de competiciones: 2_
 | :--- | ---: |
 | [Rafael García Morales](https://www.worldcubeassociation.org/persons/2016MORA34) | 2 |
 
-### Málaga
-_Total de competiciones: 2_
-
-| Persona | Competiciones |
-| :--- | ---: |
-| [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) | 2 |
-| Asociación Española de Speedcubing | 2 |
-| [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 2 |
-| [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01) | 1 |
-| [Sofía Guerrero Neto](https://www.worldcubeassociation.org/persons/2017NETO02) | 1 |
-| Departamento de Álgebra, Geometría y Topología de la Universidad de Málaga | 1 |
-
 ### Almerimar, Almería
 _Total de competiciones: 2_
 
@@ -1036,20 +995,6 @@ _Total de competiciones: 2_
 | Asociación Almeriense de Speedcubing | 2 |
 | [Rafael Rodriguez Santana](https://www.worldcubeassociation.org/persons/2012SANT12) | 1 |
 | [Iván Criado García](https://www.worldcubeassociation.org/persons/2023GARC92) | 1 |
-
-### Mairena del Aljarafe, Sevilla
-_Total de competiciones: 2_
-
-| Persona | Competiciones |
-| :--- | ---: |
-| Asociación Española de Speedcubing | 2 |
-| [Marisa Revaliente Ruiz](https://www.worldcubeassociation.org/persons/2022RUIZ02) | 2 |
-| [Emilio Martín López](https://www.worldcubeassociation.org/persons/2022LOPE29) | 2 |
-| [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 1 |
-| [Miguel Ángel González-Herrero García](https://www.worldcubeassociation.org/persons/2016GARC47) | 1 |
-| [Alberto Piquera Rubio](https://www.worldcubeassociation.org/persons/2022RUBI01) | 1 |
-| [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) | 1 |
-| Juan Miguel Revaliente Sanchez | 1 |
 
 ### León
 _Total de competiciones: 2_
@@ -1096,6 +1041,40 @@ _Total de competiciones: 2_
 | Club de Rubik de Catalunya | 1 |
 | Associació Catalana de Speedcubing | 1 |
 
+### Mairena del Aljarafe, Sevilla
+_Total de competiciones: 2_
+
+| Persona | Competiciones |
+| :--- | ---: |
+| Asociación Española de Speedcubing | 2 |
+| [Marisa Revaliente Ruiz](https://www.worldcubeassociation.org/persons/2022RUIZ02) | 2 |
+| [Emilio Martín López](https://www.worldcubeassociation.org/persons/2022LOPE29) | 2 |
+| [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 1 |
+| [Miguel Ángel González-Herrero García](https://www.worldcubeassociation.org/persons/2016GARC47) | 1 |
+| [Alberto Piquera Rubio](https://www.worldcubeassociation.org/persons/2022RUBI01) | 1 |
+| [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) | 1 |
+| Juan Miguel Revaliente Sanchez | 1 |
+
+### Málaga
+_Total de competiciones: 2_
+
+| Persona | Competiciones |
+| :--- | ---: |
+| [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) | 2 |
+| Asociación Española de Speedcubing | 2 |
+| [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 2 |
+| [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01) | 1 |
+| [Sofía Guerrero Neto](https://www.worldcubeassociation.org/persons/2017NETO02) | 1 |
+| Departamento de Álgebra, Geometría y Topología de la Universidad de Málaga | 1 |
+
+### Palma de Mallorca
+_Total de competiciones: 2_
+
+| Persona | Competiciones |
+| :--- | ---: |
+| [Cristian Fernández Díaz](https://www.worldcubeassociation.org/persons/2013DIAZ07) | 2 |
+| Asociación Española de Speedcubing | 1 |
+
 ### Sant Cugat (Barcelona)
 _Total de competiciones: 2_
 
@@ -1104,12 +1083,36 @@ _Total de competiciones: 2_
 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | 2 |
 | [Alejandro Riveiro Rodríguez](https://www.worldcubeassociation.org/persons/2008RODR01) | 1 |
 
-### Terrassa
+### Puerto Real, Cádiz 
 _Total de competiciones: 2_
 
 | Persona | Competiciones |
 | :--- | ---: |
-| [Daniel Ortiga Villatoro](https://www.worldcubeassociation.org/persons/2007ORTI01) | 2 |
+| [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) | 2 |
+| Asociación Española de Speedcubing | 2 |
+| [Ángel Quintana Mota](https://www.worldcubeassociation.org/persons/2022MOTA01) | 2 |
+| Antonio Quintana Cerezo | 2 |
+| [Gonzalo Pérez Odero](https://www.worldcubeassociation.org/persons/2022ODER01) | 1 |
+
+### El Prat de Llobregat, Barcelona
+_Total de competiciones: 2_
+
+| Persona | Competiciones |
+| :--- | ---: |
+| [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) | 2 |
+| [Oscar Sánchez Najarro](https://www.worldcubeassociation.org/persons/2017NAJA02) | 2 |
+| [Pi Sevilla Hernández](https://www.worldcubeassociation.org/persons/2013HENA01) | 1 |
+| Club de Rubik de Catalunya | 1 |
+| Asociación Española de Speedcubing | 1 |
+| Associació Catalana de Speedcubing | 1 |
+
+### Arriate, Málaga
+_Total de competiciones: 2_
+
+| Persona | Competiciones |
+| :--- | ---: |
+| [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) | 2 |
+| Asociación Española de Speedcubing | 2 |
 
 ### Basauri, Bilbao
 _Total de competiciones: 2_
@@ -1118,35 +1121,6 @@ _Total de competiciones: 2_
 | :--- | ---: |
 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) | 2 |
 | Asociación Euskal Rubik | 1 |
-
-### Lo Pagan, Murcia
-_Total de competiciones: 2_
-
-| Persona | Competiciones |
-| :--- | ---: |
-| [Alexandre Toledo Guillén](https://www.worldcubeassociation.org/persons/2005TOLE01) | 2 |
-| [Carlos Angosto Hernández](https://www.worldcubeassociation.org/persons/2005ANGO01) | 2 |
-
-### Cheste
-_Total de competiciones: 2_
-
-| Persona | Competiciones |
-| :--- | ---: |
-| [Alberto Romero Fernández](https://www.worldcubeassociation.org/persons/2015ROME03) | 2 |
-| [Nadia Ghadban Gimeno](https://www.worldcubeassociation.org/persons/2017GIME01) | 2 |
-| Asociación Española de Speedcubing | 1 |
-| [Lucía Pascual Muñoz](https://www.worldcubeassociation.org/persons/2016MUNO13) | 1 |
-| [Marcos Castelló Pastor](https://www.worldcubeassociation.org/persons/2017PAST02) | 1 |
-
-### Valdepeñas, Ciudad Real
-_Total de competiciones: 2_
-
-| Persona | Competiciones |
-| :--- | ---: |
-| Asociación Española de Speedcubing | 2 |
-| [Sergio Chaparro Díaz-Cano](https://www.worldcubeassociation.org/persons/2023DIAZ45) | 2 |
-| [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 1 |
-| [Claudia Chaparro Díaz-Cano](https://www.worldcubeassociation.org/persons/2024DIAZ10) | 1 |
 
 ### Estella, Navarra
 _Total de competiciones: 2_
@@ -1159,16 +1133,26 @@ _Total de competiciones: 2_
 | [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) | 1 |
 | [Mikel Sánchez Zaragüeta](https://www.worldcubeassociation.org/persons/2020ZARA02) | 1 |
 
-### Cintruénigo
+### Valdepeñas, Ciudad Real
 _Total de competiciones: 2_
 
 | Persona | Competiciones |
 | :--- | ---: |
 | Asociación Española de Speedcubing | 2 |
-| [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) | 2 |
-| EuskalCubing | 2 |
-| [Amanda Melgarejo Cerqueira](https://www.worldcubeassociation.org/persons/2024CEQU01) | 2 |
-| [Mei Ying Melgarejo Cerqueira](https://www.worldcubeassociation.org/persons/2024CERQ01) | 2 |
+| [Sergio Chaparro Díaz-Cano](https://www.worldcubeassociation.org/persons/2023DIAZ45) | 2 |
+| [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 1 |
+| [Claudia Chaparro Díaz-Cano](https://www.worldcubeassociation.org/persons/2024DIAZ10) | 1 |
+
+### Cheste
+_Total de competiciones: 2_
+
+| Persona | Competiciones |
+| :--- | ---: |
+| [Alberto Romero Fernández](https://www.worldcubeassociation.org/persons/2015ROME03) | 2 |
+| [Nadia Ghadban Gimeno](https://www.worldcubeassociation.org/persons/2017GIME01) | 2 |
+| Asociación Española de Speedcubing | 1 |
+| [Lucía Pascual Muñoz](https://www.worldcubeassociation.org/persons/2016MUNO13) | 1 |
+| [Marcos Castelló Pastor](https://www.worldcubeassociation.org/persons/2017PAST02) | 1 |
 
 ### Toledo
 _Total de competiciones: 2_
@@ -1179,23 +1163,51 @@ _Total de competiciones: 2_
 | Asociación Española de Speedcubing | 2 |
 | [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) | 1 |
 
-### Cartagena
+### Gelves, Sevilla
 _Total de competiciones: 2_
 
 | Persona | Competiciones |
 | :--- | ---: |
-| [Carlos Angosto Hernández](https://www.worldcubeassociation.org/persons/2005ANGO01) | 1 |
-| Asociación Española de Speedcubing | 1 |
-| [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) | 1 |
-| [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | 1 |
-
-### Arriate, Málaga
-_Total de competiciones: 2_
-
-| Persona | Competiciones |
-| :--- | ---: |
-| [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) | 2 |
 | Asociación Española de Speedcubing | 2 |
+| [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01) | 2 |
+
+### Vigo, Galicia
+_Total de competiciones: 2_
+
+| Persona | Competiciones |
+| :--- | ---: |
+| Asociación Española de Speedcubing | 2 |
+| [Ana Iglesias Arias](https://www.worldcubeassociation.org/persons/2022ARIA03) | 2 |
+| [Brais Suárez](https://www.worldcubeassociation.org/persons/2023SUAR07) | 2 |
+| [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) | 2 |
+| [Daniel Cabezudo Fernández](https://www.worldcubeassociation.org/persons/2023FERN62) | 2 |
+| [Teo Cabezudo Fernández](https://www.worldcubeassociation.org/persons/2023FERN63) | 2 |
+| [Juan Suárez](https://www.worldcubeassociation.org/persons/2024SUAR05) | 2 |
+
+### Vitoria-Gasteiz, Araba
+_Total de competiciones: 2_
+
+| Persona | Competiciones |
+| :--- | ---: |
+| Asociación Española de Speedcubing | 2 |
+| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 2 |
+| [Ibai Tobar Argaiz](https://www.worldcubeassociation.org/persons/2018ARGA01) | 2 |
+| [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | 2 |
+| [Jon Larruzea Marijuan](https://www.worldcubeassociation.org/persons/2023MARI07) | 2 |
+| EuskalCubing | 2 |
+| [Andoni Colmenero Briones](https://www.worldcubeassociation.org/persons/2024BRIO01) | 2 |
+| [Andoni Colmenero Martin](https://www.worldcubeassociation.org/persons/2025MART20) | 2 |
+
+### Cintruénigo
+_Total de competiciones: 2_
+
+| Persona | Competiciones |
+| :--- | ---: |
+| Asociación Española de Speedcubing | 2 |
+| [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) | 2 |
+| EuskalCubing | 2 |
+| [Amanda Melgarejo Cerqueira](https://www.worldcubeassociation.org/persons/2024CEQU01) | 2 |
+| [Mei Ying Melgarejo Cerqueira](https://www.worldcubeassociation.org/persons/2024CERQ01) | 2 |
 
 ### Leganés, Madrid
 _Total de competiciones: 2_
@@ -1220,6 +1232,24 @@ _Total de competiciones: 2_
 | [Fernando Delgado Barcia](https://www.worldcubeassociation.org/persons/2025BARC02) | 2 |
 | [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) | 1 |
 
+### Lo Pagan, Murcia
+_Total de competiciones: 2_
+
+| Persona | Competiciones |
+| :--- | ---: |
+| [Alexandre Toledo Guillén](https://www.worldcubeassociation.org/persons/2005TOLE01) | 2 |
+| [Carlos Angosto Hernández](https://www.worldcubeassociation.org/persons/2005ANGO01) | 2 |
+
+### Cartagena
+_Total de competiciones: 2_
+
+| Persona | Competiciones |
+| :--- | ---: |
+| [Carlos Angosto Hernández](https://www.worldcubeassociation.org/persons/2005ANGO01) | 1 |
+| Asociación Española de Speedcubing | 1 |
+| [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) | 1 |
+| [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | 1 |
+
 ### Fuengirola, Málaga
 _Total de competiciones: 2_
 
@@ -1237,91 +1267,12 @@ _Total de competiciones: 2_
 | [Daniel Peñalver Mares](https://www.worldcubeassociation.org/persons/2022MARE04) | 2 |
 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 1 |
 
-### El Prat de Llobregat, Barcelona
-_Total de competiciones: 2_
-
-| Persona | Competiciones |
-| :--- | ---: |
-| [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) | 2 |
-| [Oscar Sánchez Najarro](https://www.worldcubeassociation.org/persons/2017NAJA02) | 2 |
-| [Pi Sevilla Hernández](https://www.worldcubeassociation.org/persons/2013HENA01) | 1 |
-| Club de Rubik de Catalunya | 1 |
-| Asociación Española de Speedcubing | 1 |
-| Associació Catalana de Speedcubing | 1 |
-
-### Orihuela, Alicante
+### Lo Pagán (Murcia)
 _Total de competiciones: 1_
 
 | Persona | Competiciones |
 | :--- | ---: |
-| Asociación Española de Speedcubing | 1 |
-| [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) | 1 |
-| [Daniel Peñalver Mares](https://www.worldcubeassociation.org/persons/2022MARE04) | 1 |
-
-### Lalín, Galicia
-_Total de competiciones: 1_
-
-| Persona | Competiciones |
-| :--- | ---: |
-| Asociación Española de Speedcubing | 1 |
-| [Ana Iglesias Arias](https://www.worldcubeassociation.org/persons/2022ARIA03) | 1 |
-| [Brais Suárez](https://www.worldcubeassociation.org/persons/2023SUAR07) | 1 |
-| [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) | 1 |
-| [Daniel Cabezudo Fernández](https://www.worldcubeassociation.org/persons/2023FERN62) | 1 |
-| [Teo Cabezudo Fernández](https://www.worldcubeassociation.org/persons/2023FERN63) | 1 |
-| [Juan Suárez](https://www.worldcubeassociation.org/persons/2024SUAR05) | 1 |
-
-### Jaén
-_Total de competiciones: 1_
-
-| Persona | Competiciones |
-| :--- | ---: |
-| [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) | 1 |
-| Asociación Española de Speedcubing | 1 |
-
-### Valladolid
-_Total de competiciones: 1_
-
-| Persona | Competiciones |
-| :--- | ---: |
-| Asociación Española de Speedcubing | 1 |
-| [María Ángeles García Franco](https://www.worldcubeassociation.org/persons/2018FRAN17) | 1 |
-| [Rodrigo de la Fuente Pelayo](https://www.worldcubeassociation.org/persons/2022PELA02) | 1 |
-| [Ero Domínguez Domínguez](https://www.worldcubeassociation.org/persons/2023DOMI12) | 1 |
-| [Daniel Olmedo Fraile](https://www.worldcubeassociation.org/persons/2023FRAI01) | 1 |
-
-### Córdoba
-_Total de competiciones: 1_
-
-| Persona | Competiciones |
-| :--- | ---: |
-| [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) | 1 |
-| Asociación Española de Speedcubing | 1 |
-| [Laura Cano](https://www.worldcubeassociation.org/persons/2022CANO07) | 1 |
-| [Liberto Ventura Mesa](https://www.worldcubeassociation.org/persons/2023MESA04) | 1 |
-| [Javier Luis Ortega Belmonte](https://www.worldcubeassociation.org/persons/2024BELM01) | 1 |
-| [Pilar Mesa Blanco](https://www.worldcubeassociation.org/persons/2025BLAN03) | 1 |
-
-### Puerto Real, Cádiz
-_Total de competiciones: 1_
-
-| Persona | Competiciones |
-| :--- | ---: |
-| [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) | 1 |
-| Asociación Española de Speedcubing | 1 |
-| [Ángel Quintana Mota](https://www.worldcubeassociation.org/persons/2022MOTA01) | 1 |
-| Antonio Quintana Cerezo | 1 |
-
-### Piera, Barcelona
-_Total de competiciones: 1_
-
-| Persona | Competiciones |
-| :--- | ---: |
-| Asociación Española de Speedcubing | 1 |
-| [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) | 1 |
-| [Néstor Garrido](https://www.worldcubeassociation.org/persons/2019GARR09) | 1 |
-| [Marc Serra Torres](https://www.worldcubeassociation.org/persons/2019TORR29) | 1 |
-| Associació Catalana de Speedcubing | 1 |
+| [Alexandre Toledo Guillén](https://www.worldcubeassociation.org/persons/2005TOLE01) | 1 |
 
 ### Alcalá de Guadaíra, Sevilla
 _Total de competiciones: 1_
@@ -1338,6 +1289,14 @@ _Total de competiciones: 1_
 | [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) | 1 |
 | Asociación Española de Speedcubing | 1 |
 
+### Aigües, Alicante
+_Total de competiciones: 1_
+
+| Persona | Competiciones |
+| :--- | ---: |
+| Asociación Española de Speedcubing | 1 |
+| [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) | 1 |
+
 ### Chera
 _Total de competiciones: 1_
 
@@ -1347,13 +1306,54 @@ _Total de competiciones: 1_
 | [Lucía Pascual Muñoz](https://www.worldcubeassociation.org/persons/2016MUNO13) | 1 |
 | [Héctor Sanchis Miedes](https://www.worldcubeassociation.org/persons/2022MIED01) | 1 |
 
-### Aigües, Alicante
+### Torrelodones, Madrid
+_Total de competiciones: 1_
+
+| Persona | Competiciones |
+| :--- | ---: |
+| Asociación Madrileña de Speedcubing | 1 |
+| [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) | 1 |
+| [Cristina Ruiz Fernández](https://www.worldcubeassociation.org/persons/2024FERN23) | 1 |
+| [Carlos Meza Peraza](https://www.worldcubeassociation.org/persons/2024PERA02) | 1 |
+
+### Puerto Real, Cádiz
+_Total de competiciones: 1_
+
+| Persona | Competiciones |
+| :--- | ---: |
+| [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) | 1 |
+| Asociación Española de Speedcubing | 1 |
+| [Ángel Quintana Mota](https://www.worldcubeassociation.org/persons/2022MOTA01) | 1 |
+| Antonio Quintana Cerezo | 1 |
+
+### Núria
+_Total de competiciones: 1_
+
+| Persona | Competiciones |
+| :--- | ---: |
+| [Marcos Ameijeiras Moreno](https://www.worldcubeassociation.org/persons/2008MORE01) | 1 |
+| [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) | 1 |
+| Associació Catalana de Speedcubing | 1 |
+
+### Valladolid
 _Total de competiciones: 1_
 
 | Persona | Competiciones |
 | :--- | ---: |
 | Asociación Española de Speedcubing | 1 |
-| [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) | 1 |
+| [María Ángeles García Franco](https://www.worldcubeassociation.org/persons/2018FRAN17) | 1 |
+| [Rodrigo de la Fuente Pelayo](https://www.worldcubeassociation.org/persons/2022PELA02) | 1 |
+| [Ero Domínguez Domínguez](https://www.worldcubeassociation.org/persons/2023DOMI12) | 1 |
+| [Daniel Olmedo Fraile](https://www.worldcubeassociation.org/persons/2023FRAI01) | 1 |
+
+### Alcobendas, Madrid
+_Total de competiciones: 1_
+
+| Persona | Competiciones |
+| :--- | ---: |
+| [Francisco Montañés Barbudo](https://www.worldcubeassociation.org/persons/2014BARB07) | 1 |
+| [Bryant Borrego Alvarado](https://www.worldcubeassociation.org/persons/2019ALVA14) | 1 |
+| Asociación Madrileña de Speedcubing | 1 |
 
 ### L'Hospitalet de Llobregat
 _Total de competiciones: 1_
@@ -1362,16 +1362,48 @@ _Total de competiciones: 1_
 | :--- | ---: |
 | [Pedro Luis Muñoz Yañez](https://www.worldcubeassociation.org/persons/2004LUIS03) | 1 |
 
-### Barakaldo, Bizkaia
+### Colmenar Viejo, Madrid
+_Total de competiciones: 1_
+
+| Persona | Competiciones |
+| :--- | ---: |
+| [Bryant Borrego Alvarado](https://www.worldcubeassociation.org/persons/2019ALVA14) | 1 |
+| [Santiago Borrego Verde](https://www.worldcubeassociation.org/persons/2016VERD05) | 1 |
+| Asociación Madrileña de Speedcubing | 1 |
+
+### Vigo
+_Total de competiciones: 1_
+
+| Persona | Competiciones |
+| :--- | ---: |
+| [Pi Sevilla Hernández](https://www.worldcubeassociation.org/persons/2013HENA01) | 1 |
+| Asociación Española de Speedcubing | 1 |
+| [Daniel Ortega Pastor](https://www.worldcubeassociation.org/persons/2014PAST03) | 1 |
+
+### Alcalá la Real, Jaén
+_Total de competiciones: 1_
+
+| Persona | Competiciones |
+| :--- | ---: |
+| [Pepe Hidalgo](https://www.worldcubeassociation.org/persons/2017HIDA01) | 1 |
+
+### Catral - Alicante
+_Total de competiciones: 1_
+
+| Persona | Competiciones |
+| :--- | ---: |
+| [Mario Rodríguez Fernández](https://www.worldcubeassociation.org/persons/2012FERN03) | 1 |
+
+### Piera, Barcelona
 _Total de competiciones: 1_
 
 | Persona | Competiciones |
 | :--- | ---: |
 | Asociación Española de Speedcubing | 1 |
-| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 1 |
-| [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | 1 |
-| EuskalCubing | 1 |
-| [David Rosado De La Dehesa](https://www.worldcubeassociation.org/persons/2024DEHE01) | 1 |
+| [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) | 1 |
+| [Néstor Garrido](https://www.worldcubeassociation.org/persons/2019GARR09) | 1 |
+| [Marc Serra Torres](https://www.worldcubeassociation.org/persons/2019TORR29) | 1 |
+| Associació Catalana de Speedcubing | 1 |
 
 ### Arrigorriaga, Bizkaia
 _Total de competiciones: 1_
@@ -1389,119 +1421,6 @@ _Total de competiciones: 1_
 | Persona | Competiciones |
 | :--- | ---: |
 | [Mario Rodríguez Fernández](https://www.worldcubeassociation.org/persons/2012FERN03) | 1 |
-
-### Catral - Alicante
-_Total de competiciones: 1_
-
-| Persona | Competiciones |
-| :--- | ---: |
-| [Mario Rodríguez Fernández](https://www.worldcubeassociation.org/persons/2012FERN03) | 1 |
-
-### Alcalá la Real, Jaén
-_Total de competiciones: 1_
-
-| Persona | Competiciones |
-| :--- | ---: |
-| [Pepe Hidalgo](https://www.worldcubeassociation.org/persons/2017HIDA01) | 1 |
-
-### Vigo
-_Total de competiciones: 1_
-
-| Persona | Competiciones |
-| :--- | ---: |
-| [Pi Sevilla Hernández](https://www.worldcubeassociation.org/persons/2013HENA01) | 1 |
-| Asociación Española de Speedcubing | 1 |
-| [Daniel Ortega Pastor](https://www.worldcubeassociation.org/persons/2014PAST03) | 1 |
-
-### Colmenar Viejo, Madrid
-_Total de competiciones: 1_
-
-| Persona | Competiciones |
-| :--- | ---: |
-| [Bryant Borrego Alvarado](https://www.worldcubeassociation.org/persons/2019ALVA14) | 1 |
-| [Santiago Borrego Verde](https://www.worldcubeassociation.org/persons/2016VERD05) | 1 |
-| Asociación Madrileña de Speedcubing | 1 |
-
-### Alcobendas, Madrid
-_Total de competiciones: 1_
-
-| Persona | Competiciones |
-| :--- | ---: |
-| [Francisco Montañés Barbudo](https://www.worldcubeassociation.org/persons/2014BARB07) | 1 |
-| [Bryant Borrego Alvarado](https://www.worldcubeassociation.org/persons/2019ALVA14) | 1 |
-| Asociación Madrileña de Speedcubing | 1 |
-
-### Núria
-_Total de competiciones: 1_
-
-| Persona | Competiciones |
-| :--- | ---: |
-| [Marcos Ameijeiras Moreno](https://www.worldcubeassociation.org/persons/2008MORE01) | 1 |
-| [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) | 1 |
-| Associació Catalana de Speedcubing | 1 |
-
-### Lo Pagán (Murcia)
-_Total de competiciones: 1_
-
-| Persona | Competiciones |
-| :--- | ---: |
-| [Alexandre Toledo Guillén](https://www.worldcubeassociation.org/persons/2005TOLE01) | 1 |
-
-### Salardú
-_Total de competiciones: 1_
-
-| Persona | Competiciones |
-| :--- | ---: |
-| [Marcos Ameijeiras Moreno](https://www.worldcubeassociation.org/persons/2008MORE01) | 1 |
-| [Laura Tarrés Gimeno](https://www.worldcubeassociation.org/persons/2015GIME02) | 1 |
-| [Oscar Sánchez Najarro](https://www.worldcubeassociation.org/persons/2017NAJA02) | 1 |
-| [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) | 1 |
-| Associació Catalana de Speedcubing | 1 |
-
-### Urnieta, Guipúzcoa
-_Total de competiciones: 1_
-
-| Persona | Competiciones |
-| :--- | ---: |
-| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 1 |
-| [Ander Chocarro Salaberria](https://www.worldcubeassociation.org/persons/2017SALA11) | 1 |
-
-### Alella
-_Total de competiciones: 1_
-
-| Persona | Competiciones |
-| :--- | ---: |
-| [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) | 1 |
-| [Pau Carbonell](https://www.worldcubeassociation.org/persons/2021CARB01) | 1 |
-| Associació Catalana de Speedcubing | 1 |
-| [Nur Navarro Figueras](https://www.worldcubeassociation.org/persons/2024FIGU06) | 1 |
-
-### Cuenca
-_Total de competiciones: 1_
-
-| Persona | Competiciones |
-| :--- | ---: |
-| [Miguel Esparcia Castro](https://www.worldcubeassociation.org/persons/2015CAST21) | 1 |
-| [Alberto Romero Fernández](https://www.worldcubeassociation.org/persons/2015ROME03) | 1 |
-
-### Torrent, Valencia
-_Total de competiciones: 1_
-
-| Persona | Competiciones |
-| :--- | ---: |
-| Asociación Española de Speedcubing | 1 |
-| [Elena Filiberto Chamorro](https://www.worldcubeassociation.org/persons/2022CHAM12) | 1 |
-| [Víctor Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) | 1 |
-
-### Torrelodones, Madrid
-_Total de competiciones: 1_
-
-| Persona | Competiciones |
-| :--- | ---: |
-| Asociación Madrileña de Speedcubing | 1 |
-| [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) | 1 |
-| [Cristina Ruiz Fernández](https://www.worldcubeassociation.org/persons/2024FERN23) | 1 |
-| [Carlos Meza Peraza](https://www.worldcubeassociation.org/persons/2024PERA02) | 1 |
 
 ### Torrelavega, Cantabria
 _Total de competiciones: 1_
@@ -1535,6 +1454,15 @@ _Total de competiciones: 1_
 | [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) | 1 |
 | Asociación Española de Speedcubing | 1 |
 
+### Torrent, Valencia
+_Total de competiciones: 1_
+
+| Persona | Competiciones |
+| :--- | ---: |
+| Asociación Española de Speedcubing | 1 |
+| [Elena Filiberto Chamorro](https://www.worldcubeassociation.org/persons/2022CHAM12) | 1 |
+| [Víctor Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) | 1 |
+
 ### Tarazona de la Mancha, Albacete
 _Total de competiciones: 1_
 
@@ -1558,6 +1486,14 @@ _Total de competiciones: 1_
 | Asociación Española de Speedcubing | 1 |
 | [Álvaro Rodríguez](https://www.worldcubeassociation.org/persons/2024RODA05) | 1 |
 
+### Cuenca
+_Total de competiciones: 1_
+
+| Persona | Competiciones |
+| :--- | ---: |
+| [Miguel Esparcia Castro](https://www.worldcubeassociation.org/persons/2015CAST21) | 1 |
+| [Alberto Romero Fernández](https://www.worldcubeassociation.org/persons/2015ROME03) | 1 |
+
 ### Maracena, Granada
 _Total de competiciones: 1_
 
@@ -1569,6 +1505,16 @@ _Total de competiciones: 1_
 | [Daniel Peñalver Mares](https://www.worldcubeassociation.org/persons/2022MARE04) | 1 |
 | [Ana Varnhagen Osorio](https://www.worldcubeassociation.org/persons/2023OSOR03) | 1 |
 | Sección de Speedcubing de EventEX | 1 |
+
+### Alella
+_Total de competiciones: 1_
+
+| Persona | Competiciones |
+| :--- | ---: |
+| [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) | 1 |
+| [Pau Carbonell](https://www.worldcubeassociation.org/persons/2021CARB01) | 1 |
+| Associació Catalana de Speedcubing | 1 |
+| [Nur Navarro Figueras](https://www.worldcubeassociation.org/persons/2024FIGU06) | 1 |
 
 ### Sueca, Valencia
 _Total de competiciones: 1_
@@ -1588,6 +1534,14 @@ _Total de competiciones: 1_
 | :--- | ---: |
 | [Ernesto Fernández Regueira](https://www.worldcubeassociation.org/persons/2004FERN01) | 1 |
 
+### Urnieta, Guipúzcoa
+_Total de competiciones: 1_
+
+| Persona | Competiciones |
+| :--- | ---: |
+| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 1 |
+| [Ander Chocarro Salaberria](https://www.worldcubeassociation.org/persons/2017SALA11) | 1 |
+
 ### Alzira, Valencia
 _Total de competiciones: 1_
 
@@ -1603,6 +1557,17 @@ _Total de competiciones: 1_
 | Asociación Española de Speedcubing | 1 |
 | [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) | 1 |
 | EuskalCubing | 1 |
+
+### Salardú
+_Total de competiciones: 1_
+
+| Persona | Competiciones |
+| :--- | ---: |
+| [Marcos Ameijeiras Moreno](https://www.worldcubeassociation.org/persons/2008MORE01) | 1 |
+| [Laura Tarrés Gimeno](https://www.worldcubeassociation.org/persons/2015GIME02) | 1 |
+| [Oscar Sánchez Najarro](https://www.worldcubeassociation.org/persons/2017NAJA02) | 1 |
+| [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) | 1 |
+| Associació Catalana de Speedcubing | 1 |
 
 ### Santa Pola
 _Total de competiciones: 1_
@@ -1641,6 +1606,48 @@ _Total de competiciones: 1_
 | Asociación Española de Speedcubing | 1 |
 | [Héctor Sanchis Miedes](https://www.worldcubeassociation.org/persons/2022MIED01) | 1 |
 | [Mario Clemente Serrano](https://www.worldcubeassociation.org/persons/2024SERR09) | 1 |
+
+### Orihuela, Alicante
+_Total de competiciones: 1_
+
+| Persona | Competiciones |
+| :--- | ---: |
+| Asociación Española de Speedcubing | 1 |
+| [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) | 1 |
+| [Daniel Peñalver Mares](https://www.worldcubeassociation.org/persons/2022MARE04) | 1 |
+
+### Lalín, Galicia
+_Total de competiciones: 1_
+
+| Persona | Competiciones |
+| :--- | ---: |
+| Asociación Española de Speedcubing | 1 |
+| [Ana Iglesias Arias](https://www.worldcubeassociation.org/persons/2022ARIA03) | 1 |
+| [Brais Suárez](https://www.worldcubeassociation.org/persons/2023SUAR07) | 1 |
+| [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) | 1 |
+| [Daniel Cabezudo Fernández](https://www.worldcubeassociation.org/persons/2023FERN62) | 1 |
+| [Teo Cabezudo Fernández](https://www.worldcubeassociation.org/persons/2023FERN63) | 1 |
+| [Juan Suárez](https://www.worldcubeassociation.org/persons/2024SUAR05) | 1 |
+
+### Jaén
+_Total de competiciones: 1_
+
+| Persona | Competiciones |
+| :--- | ---: |
+| [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) | 1 |
+| Asociación Española de Speedcubing | 1 |
+
+### Córdoba
+_Total de competiciones: 1_
+
+| Persona | Competiciones |
+| :--- | ---: |
+| [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) | 1 |
+| Asociación Española de Speedcubing | 1 |
+| [Laura Cano](https://www.worldcubeassociation.org/persons/2022CANO07) | 1 |
+| [Liberto Ventura Mesa](https://www.worldcubeassociation.org/persons/2023MESA04) | 1 |
+| [Javier Luis Ortega Belmonte](https://www.worldcubeassociation.org/persons/2024BELM01) | 1 |
+| [Pilar Mesa Blanco](https://www.worldcubeassociation.org/persons/2025BLAN03) | 1 |
 
 ### Palencia
 _Total de competiciones: 1_

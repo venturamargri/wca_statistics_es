@@ -5,24 +5,24 @@
 
 | Nombre | Ciudades |
 | :--- | ---: |
-| [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 42 |
+| [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 43 |
 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | 41 |
+| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 37 |
 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 37 |
-| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 36 |
-| [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 35 |
-| [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 33 |
-| [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) | 32 |
-| [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) | 31 |
+| [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 36 |
+| [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 34 |
+| [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) | 33 |
+| [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) | 32 |
+| [Alberto Romero Fernández](https://www.worldcubeassociation.org/persons/2015ROME03) | 26 |
 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) | 26 |
-| [Alberto Romero Fernández](https://www.worldcubeassociation.org/persons/2015ROME03) | 25 |
 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) | 24 |
 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 23 |
 | [Luis J. Iáñez](https://www.worldcubeassociation.org/persons/2009PARE02) | 21 |
 | [Iván Brigidano Pérez](https://www.worldcubeassociation.org/persons/2016PERE44) | 15 |
-| [Rocío Fernández Usero](https://www.worldcubeassociation.org/persons/2014USER01) | 14 |
+| [Rocío Fernández Usero](https://www.worldcubeassociation.org/persons/2014USER01) | 15 |
+| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 11 |
 | [Alberto Masó Molina](https://www.worldcubeassociation.org/persons/2011MOLI01) | 10 |
 | [Daniel Peñalver Mares](https://www.worldcubeassociation.org/persons/2022MARE04) | 10 |
-| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 10 |
 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | 7 |
 | [David Calvo Vivas](https://www.worldcubeassociation.org/persons/2005CALV02) | 6 |
 | [Leovigildo Sánchez Casado](https://www.worldcubeassociation.org/persons/2009CASA01) | 5 |

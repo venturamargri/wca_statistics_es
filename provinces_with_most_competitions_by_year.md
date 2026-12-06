@@ -10,7 +10,7 @@
 | ---: | :--- |
 | 20 | Madrid |
 | 8 | Barcelona |
-| 7 | Bizkaia/Vizcaya |
+| 8 | Bizkaia/Vizcaya |
 | 6 | Navarra |
 | 6 | Sevilla |
 | 5 | Valencia |
