@@ -1,7 +1,7 @@
 ## Mejores marcas de rookies
 
 *Nota: Mejores singles y averages logrados por competidores españoles con menos de 366 días transcurridos desde su primera competición oficial (debut absoluto en la WCA). Se muestra la mejor marca rookie de cada persona.*
-*Actualizado el 4 de diciembre de 2026*
+*Actualizado el 7 de diciembre de 2026*
 
 
 ### 3x3x3 Cube - Single
@@ -204,7 +204,7 @@
 | Marca | Persona | Días desde debut | Competición |
 | ---: | :--- | ---: | :--- |
 | 33.36 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 270 | [Nhood Xperience Side Events 2023](https://www.worldcubeassociation.org/competitions/NhoodXperienceSideEvents2023/results/all#e333bf_f) |
-| 1:32.76 | [Víctor Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) | 308 | [Burjassot 2024](https://www.worldcubeassociation.org/competitions/Burjassot2024/results/all#e333bf_f) |
+| 1:32.76 | [Vic Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) | 308 | [Burjassot 2024](https://www.worldcubeassociation.org/competitions/Burjassot2024/results/all#e333bf_f) |
 | 1:40.92 | [Muxi Yan](https://www.worldcubeassociation.org/persons/2022YANM02) | 316 | [Portugalete Open 2023](https://www.worldcubeassociation.org/competitions/PortugaleteOpen2023/results/all#e333bf_1) |
 | 1:52.84 | [Diego Sanz Fernández-Regatillo](https://www.worldcubeassociation.org/persons/2025FERN42) | 273 | [Ocaña BotijOpen 2026](https://www.worldcubeassociation.org/competitions/OcanaBotijOpen2026/results/all#e333bf_1) |
 | 2:00.59 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 294 | [Open Rubik Vall d'Uixó 2016](https://www.worldcubeassociation.org/competitions/OpenRubikVallDuixo2016/results/all#e333bf_f) |

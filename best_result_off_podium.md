@@ -1,7 +1,7 @@
 ## Mejor resultado fuera del podio
 
 *Nota: Solo se tienen en cuenta finales disputadas por competidores españoles en cualquier competición.*
-*Actualizado el 4 de diciembre de 2026*
+*Actualizado el 7 de diciembre de 2026*
 
 
 ### 3x3x3 Cube

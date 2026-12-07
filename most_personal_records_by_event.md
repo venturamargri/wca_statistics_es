@@ -1,7 +1,7 @@
 ## Más récords personales (PB) por categoría
 
 *Nota: Cuenta cuántas veces cada competidor mejoró su marca personal (single o average) en cada categoría.*
-*Actualizado el 4 de diciembre de 2026*
+*Actualizado el 7 de diciembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -73,11 +73,11 @@
 | 26 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |
 | 24 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) |
 | 24 | [Daniel Ortega Pastor](https://www.worldcubeassociation.org/persons/2014PAST03) |
+| 22 | [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) |
+| 22 | [Pablo Aguilar Dominguez](https://www.worldcubeassociation.org/persons/2010AGUI04) |
+| 22 | [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) |
 | 22 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
 | 22 | [José Miguel Beguiristain](https://www.worldcubeassociation.org/persons/2019BEGU01) |
-| 22 | [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) |
-| 22 | [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) |
-| 22 | [Pablo Aguilar Dominguez](https://www.worldcubeassociation.org/persons/2010AGUI04) |
 
 ### 7x7x7 Cube
 
@@ -174,15 +174,15 @@
 | PBs | Persona |
 | ---: | :--- |
 | 39 | [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) |
-| 38 | [Víctor Tretyakov Timofeyeva](https://www.worldcubeassociation.org/persons/2023TIMO01) |
 | 38 | [Rodrigo Delgado Martínez](https://www.worldcubeassociation.org/persons/2022MART63) |
+| 38 | [Víctor Tretyakov Timofeyeva](https://www.worldcubeassociation.org/persons/2023TIMO01) |
 | 35 | [Aitor Javier Rubio Pozuelo](https://www.worldcubeassociation.org/persons/2022POZU01) |
-| 34 | [Arturo Lizama Montoya](https://www.worldcubeassociation.org/persons/2022MONT30) |
 | 34 | [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) |
+| 34 | [Arturo Lizama Montoya](https://www.worldcubeassociation.org/persons/2022MONT30) |
 | 34 | [Francisco Javier García Góngora](https://www.worldcubeassociation.org/persons/2023GONG04) |
 | 33 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |
 | 32 | [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) |
-| 31 | [Marcos Caballero Marsilla](https://www.worldcubeassociation.org/persons/2023MARS33) |
+| 31 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) |
 
 ### Skewb
 

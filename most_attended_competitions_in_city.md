@@ -1,7 +1,7 @@
 ## Más competiciones disputadas en una ciudad
 
 *Nota: Solo incluye competidores españoles y competiciones en España con resultados publicados.*
-*Actualizado el 4 de diciembre de 2026*
+*Actualizado el 7 de diciembre de 2026*
 
 
 ### Madrid
@@ -1239,7 +1239,7 @@ _Total competitions: 4_
 | [Lía Medina Ortells](https://www.worldcubeassociation.org/persons/2022MEDI03) | 3 |
 | [Elena Filiberto Chamorro](https://www.worldcubeassociation.org/persons/2022CHAM12) | 3 |
 | [David Sánchez Peris](https://www.worldcubeassociation.org/persons/2017PERI05) | 3 |
-| [Víctor Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) | 3 |
+| [Vic Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) | 3 |
 | [Nadia Ghadban Gimeno](https://www.worldcubeassociation.org/persons/2017GIME01) | 3 |
 | [Vicente Iglesias Rodríguez](https://www.worldcubeassociation.org/persons/2023RODR69) | 3 |
 | [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) | 3 |
@@ -2277,7 +2277,7 @@ _Total competitions: 3_
 
 | Persona | Competiciones |
 | :--- | ---: |
-| [Víctor Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) | 3 |
+| [Vic Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) | 3 |
 | [Héctor Sanchis Miedes](https://www.worldcubeassociation.org/persons/2022MIED01) | 3 |
 | [Lía Medina Ortells](https://www.worldcubeassociation.org/persons/2022MEDI03) | 3 |
 | [Daniel Peñalver Mares](https://www.worldcubeassociation.org/persons/2022MARE04) | 3 |
@@ -3824,7 +3824,7 @@ _Total competitions: 1_
 | [Marcos Caballero Marsilla](https://www.worldcubeassociation.org/persons/2023MARS33) | 1 |
 | [Celia Muñoz Baidal](https://www.worldcubeassociation.org/persons/2023MUNO24) | 1 |
 | [Vicente Iglesias Rodríguez](https://www.worldcubeassociation.org/persons/2023RODR69) | 1 |
-| [Víctor Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) | 1 |
+| [Vic Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) | 1 |
 | [Javi Paterna Torró](https://www.worldcubeassociation.org/persons/2023TORR24) | 1 |
 | [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | 1 |
 | [Rafa Diranzo Argatu](https://www.worldcubeassociation.org/persons/2024ARGA01) | 1 |
@@ -4868,7 +4868,7 @@ _Total competitions: 1_
 | [Marcos Caballero Marsilla](https://www.worldcubeassociation.org/persons/2023MARS33) | 1 |
 | [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) | 1 |
 | [Germán García Molina](https://www.worldcubeassociation.org/persons/2023MOLI01) | 1 |
-| [Víctor Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) | 1 |
+| [Vic Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) | 1 |
 | [Víctor Tretyakov Timofeyeva](https://www.worldcubeassociation.org/persons/2023TIMO01) | 1 |
 | [Sara Herrero Vela](https://www.worldcubeassociation.org/persons/2023VELA28) | 1 |
 | [Claudia Insua Conesa](https://www.worldcubeassociation.org/persons/2024CONE01) | 1 |
@@ -5442,7 +5442,7 @@ _Total competitions: 1_
 | [Asier Martín Poves](https://www.worldcubeassociation.org/persons/2023POVE01) | 1 |
 | [David Bay Revert](https://www.worldcubeassociation.org/persons/2023REVE03) | 1 |
 | [Javier Casaus Rodríguez](https://www.worldcubeassociation.org/persons/2023RODR68) | 1 |
-| [Víctor Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) | 1 |
+| [Vic Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) | 1 |
 | [Adrián Camps](https://www.worldcubeassociation.org/persons/2024CAMP25) | 1 |
 | [Santiago Serrano Cernadas](https://www.worldcubeassociation.org/persons/2024CERN02) | 1 |
 | [Patxi Griffiths](https://www.worldcubeassociation.org/persons/2024GRIF09) | 1 |

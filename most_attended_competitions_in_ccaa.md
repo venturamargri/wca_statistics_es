@@ -1,7 +1,7 @@
 ## Competiciones disputadas por comunidad autónoma
 
 *Nota: Comunidad o ciudad autónoma calculada a partir de las coordenadas de la competición (17 comunidades autónomas y 2 ciudades autónomas).*
-*Actualizado el 4 de diciembre de 2026*
+*Actualizado el 7 de diciembre de 2026*
 
 
 ### Comunidad de Madrid
@@ -172,7 +172,7 @@ _Total de competiciones: 56_
 | [Miguel Sánchez Escribano](https://www.worldcubeassociation.org/persons/2016ESCR01) | 18 |
 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 18 |
 | [Moisés Abad Suárez](https://www.worldcubeassociation.org/persons/2022SUAR09) | 17 |
-| [Víctor Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) | 17 |
+| [Vic Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) | 17 |
 | [Lía Medina Ortells](https://www.worldcubeassociation.org/persons/2022MEDI03) | 17 |
 | [Marc García Díaz](https://www.worldcubeassociation.org/persons/2017DIAZ19) | 17 |
 | [David Bay Revert](https://www.worldcubeassociation.org/persons/2023REVE03) | 17 |

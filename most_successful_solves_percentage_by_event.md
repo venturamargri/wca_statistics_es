@@ -1,7 +1,7 @@
 ## Mayor % de resoluciones válidas en cada categoría
 
 *Nota: Intentos individuales válidos frente al total (excluyendo DNS). Mínimo 10 intentos.*
-*Actualizado el 4 de diciembre de 2026*
+*Actualizado el 7 de diciembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -69,7 +69,7 @@
 | 100.00% | 165 | 165 | [Marc García Díaz](https://www.worldcubeassociation.org/persons/2017DIAZ19) |
 | 100.00% | 155 | 155 | [Daniel Moreno Jimenez](https://www.worldcubeassociation.org/persons/2023JIME34) |
 | 100.00% | 145 | 145 | [Jaime Botello García](https://www.worldcubeassociation.org/persons/2016GARC52) |
-| 100.00% | 137 | 137 | [Víctor Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) |
+| 100.00% | 137 | 137 | [Vic Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) |
 | 100.00% | 130 | 130 | [Arabel•la Puig Villacorta](https://www.worldcubeassociation.org/persons/2023VILL48) |
 | 100.00% | 125 | 125 | [Joan Manuel Ciurlizza López-Caparrós](https://www.worldcubeassociation.org/persons/2020LOPE03) |
 | 100.00% | 123 | 123 | [Fernando Granado Torres](https://www.worldcubeassociation.org/persons/2022TORR12) |

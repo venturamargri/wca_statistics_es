@@ -1,7 +1,7 @@
 ## Más podios sin ganar y cuartos puestos sin podio
 
 *Nota: Competidores españoles con más medallas de plata o bronce sin haber ganado todavía ningún oro, y con más cuartos puestos en finales sin haber pisado nunca el podio.*
-*Actualizado el 4 de diciembre de 2026*
+*Actualizado el 7 de diciembre de 2026*
 
 
 ### Más medallas de plata sin ningún oro
@@ -56,7 +56,7 @@
 | 5 | [Rafa Diranzo Argatu](https://www.worldcubeassociation.org/persons/2024ARGA01) | 52 |
 | 4 | [David Sánchez Serrano](https://www.worldcubeassociation.org/persons/2016SERR09) | 146 |
 | 4 | [Javier Fernandes Chornet](https://www.worldcubeassociation.org/persons/2010CHOR01) | 70 |
-| 4 | [Víctor Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) | 64 |
+| 4 | [Vic Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) | 64 |
 | 4 | [Pablo Fraile Menendez](https://www.worldcubeassociation.org/persons/2023MENE01) | 57 |
 | 4 | [Ignacio Sáez Sabido](https://www.worldcubeassociation.org/persons/2016SABI01) | 54 |
 | 4 | [Mario Clemente Serrano](https://www.worldcubeassociation.org/persons/2024SERR09) | 53 |

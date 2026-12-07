@@ -1,7 +1,7 @@
 ## Mejor primer average
 
 *Nota: Mejor average conseguido la primera vez que se participa oficialmente en cada categoría.*
-*Actualizado el 4 de diciembre de 2026*
+*Actualizado el 7 de diciembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -98,7 +98,7 @@
 
 | Primer average | Persona |
 | ---: | :--- |
-| 3:16.28 | [Víctor Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) |
+| 3:16.28 | [Vic Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) |
 | 4:00.21 | [Javier Espinosa García](https://www.worldcubeassociation.org/persons/2010ESPI01) |
 | 6:08.37 | [Jerónimo Ibarra Bernal](https://www.worldcubeassociation.org/persons/2010IBAR01) |
 

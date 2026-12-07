@@ -1,7 +1,7 @@
 ## Más competiciones organizadas en una ciudad
 
 *Nota: Solo se incluyen organizadores españoles y competiciones celebradas en España.*
-*Actualizado el 4 de diciembre de 2026*
+*Actualizado el 7 de diciembre de 2026*
 
 
 ### Madrid
@@ -71,7 +71,7 @@ _Total de competiciones: 12_
 | [Alexandre Toledo Guillén](https://www.worldcubeassociation.org/persons/2005TOLE01) | 1 |
 | [Pau Martínez Ruiz](https://www.worldcubeassociation.org/persons/2017RUIZ16) | 1 |
 | [Elena Filiberto Chamorro](https://www.worldcubeassociation.org/persons/2022CHAM12) | 1 |
-| [Víctor Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) | 1 |
+| [Vic Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) | 1 |
 | [Alberto Romero Fernández](https://www.worldcubeassociation.org/persons/2015ROME03) | 1 |
 
 ### Bilbao, Bizkaia
@@ -1461,7 +1461,7 @@ _Total de competiciones: 1_
 | :--- | ---: |
 | Asociación Española de Speedcubing | 1 |
 | [Elena Filiberto Chamorro](https://www.worldcubeassociation.org/persons/2022CHAM12) | 1 |
-| [Víctor Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) | 1 |
+| [Vic Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) | 1 |
 
 ### Tarazona de la Mancha, Albacete
 _Total de competiciones: 1_
@@ -1724,7 +1724,7 @@ _Total de competiciones: 1_
 | Persona | Competiciones |
 | :--- | ---: |
 | Asociación Española de Speedcubing | 1 |
-| [Víctor Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) | 1 |
+| [Vic Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) | 1 |
 
 ### Granollers, Cataluña
 _Total de competiciones: 1_

@@ -1,7 +1,7 @@
 ## Competiciones disputadas por provincia
 
 *Nota: Provincia o ciudad autónoma calculada a partir de las coordenadas de la competición (50 provincias y 2 ciudades autónomas).*
-*Actualizado el 4 de diciembre de 2026*
+*Actualizado el 7 de diciembre de 2026*
 
 
 ### Madrid
@@ -208,7 +208,7 @@ _Total de competiciones: 29_
 | [Jesús Masanet García](https://www.worldcubeassociation.org/persons/2004MASA01) | 13 |
 | [Daniel Peñalver Mares](https://www.worldcubeassociation.org/persons/2022MARE04) | 13 |
 | [David Bay Revert](https://www.worldcubeassociation.org/persons/2023REVE03) | 12 |
-| [Víctor Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) | 12 |
+| [Vic Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) | 12 |
 | [Javier Bay](https://www.worldcubeassociation.org/persons/2023BAYJ01) | 12 |
 | [Lía Medina Ortells](https://www.worldcubeassociation.org/persons/2022MEDI03) | 12 |
 | [Rafa Diranzo Argatu](https://www.worldcubeassociation.org/persons/2024ARGA01) | 11 |
@@ -355,7 +355,7 @@ _Total de competiciones: 18_
 | [Vicente Iglesias Rodríguez](https://www.worldcubeassociation.org/persons/2023RODR69) | 5 |
 | [Marc García Díaz](https://www.worldcubeassociation.org/persons/2017DIAZ19) | 5 |
 | [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) | 5 |
-| [Víctor Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) | 5 |
+| [Vic Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) | 5 |
 | [Montse García Cerdán](https://www.worldcubeassociation.org/persons/2016CERD01) | 5 |
 | [Daniel Ortega Pastor](https://www.worldcubeassociation.org/persons/2014PAST03) | 4 |
 | [Lía Medina Ortells](https://www.worldcubeassociation.org/persons/2022MEDI03) | 4 |

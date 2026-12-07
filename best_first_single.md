@@ -1,7 +1,7 @@
 ## Mejor primer single
 
 *Nota: Mejor primer intento oficial conseguido al participar por primera vez en cada categoría (si el primer intento absoluto fue DNF/DNS, no cuenta).*
-*Actualizado el 4 de diciembre de 2026*
+*Actualizado el 7 de diciembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -103,7 +103,7 @@
 | 2:30.50 | [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) |
 | 2:33.34 | [Ot Serra Taribó](https://www.worldcubeassociation.org/persons/2022TARI01) |
 | 2:39.73 | [Pablo Izquierdo](https://www.worldcubeassociation.org/persons/2023IZQU01) |
-| 2:44.07 | [Víctor Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) |
+| 2:44.07 | [Vic Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) |
 | 3:24.78 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
 | 3:32.92 | [Sergio Bodega Herráiz](https://www.worldcubeassociation.org/persons/2014HERR08) |
 | 3:33.52 | [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01) |

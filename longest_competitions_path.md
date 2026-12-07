@@ -1,7 +1,7 @@
 ## Mayor distancia recorrida entre competiciones
 
 *Nota: Calculada como la suma de distancias en línea recta entre competiciones consecutivas disputadas.*
-*Actualizado el 4 de diciembre de 2026*
+*Actualizado el 7 de diciembre de 2026*
 
 | Persona | Distancia |
 | :--- | ---: |
@@ -545,7 +545,7 @@
 | [Ibai Nabarro Oyarzabal](https://www.worldcubeassociation.org/persons/2017OYAR02) | 2 108 km |
 | [Marcos Juan López Barberá](https://www.worldcubeassociation.org/persons/2023BARB18) | 2 089 km |
 | [Raúl Fernández de Cos](https://www.worldcubeassociation.org/persons/2023COSR01) | 2 082 km |
-| [Víctor Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) | 2 078 km |
+| [Vic Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) | 2 078 km |
 | [Gustavo Adolfo Hidalgo Chópite](https://www.worldcubeassociation.org/persons/2014HIDA02) | 2 073 km |
 | [Daniel Martín Martínez](https://www.worldcubeassociation.org/persons/2011MART01) | 2 070 km |
 | [Joan Canaves del Pozo](https://www.worldcubeassociation.org/persons/2022POZO01) | 2 064 km |

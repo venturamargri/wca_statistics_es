@@ -1,7 +1,7 @@
 ## Peor resultado que logró podio por año en competiciones en España
 
 *Nota: Solo finales de competidores españoles en competiciones celebradas en España. Se ignoran resultados donde la métrica principal sea DNF.*
-*Actualizado el 4 de diciembre de 2026*
+*Actualizado el 7 de diciembre de 2026*
 
 
 ### 2026
@@ -728,7 +728,7 @@
 | [Àlex Domingo Risco](https://www.worldcubeassociation.org/persons/2015RISC01) | 9.13 | **9.97** | [Val d'Aran Open 2024](https://www.worldcubeassociation.org/competitions/ValdAranOpen2024/results/podiums#eclock) | 3 |
 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 8.84 | **9.97** | [Burjassot Mini 2024](https://www.worldcubeassociation.org/competitions/BurjassotMini2024/results/podiums#eclock) | 3 |
 | [Francisco Montañés Barbudo](https://www.worldcubeassociation.org/persons/2014BARB07) | 8.25 | **9.91** | [Logroño Open 2024](https://www.worldcubeassociation.org/competitions/LogronoOpen2024/results/podiums#eclock) | 3 |
-| [Víctor Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) | 9.37 | **9.84** | [Burjassot 2024](https://www.worldcubeassociation.org/competitions/Burjassot2024/results/podiums#eclock) | 3 |
+| [Vic Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) | 9.37 | **9.84** | [Burjassot 2024](https://www.worldcubeassociation.org/competitions/Burjassot2024/results/podiums#eclock) | 3 |
 | [Arturo García Sánchez](https://www.worldcubeassociation.org/persons/2022SANC05) | 8.47 | **9.81** | [Burjassot 2024](https://www.worldcubeassociation.org/competitions/Burjassot2024/results/podiums#eclock) | 2 |
 | [Rafael Rodriguez Santana](https://www.worldcubeassociation.org/persons/2012SANT12) | 8.77 | **9.59** | [Costa de la Luz Open 2024](https://www.worldcubeassociation.org/competitions/CostadelaLuzOpen2024/results/podiums#eclock) | 3 |
 | [Marc García Díaz](https://www.worldcubeassociation.org/persons/2017DIAZ19) | 8.46 | **9.38** | [Ruta Valenciana IV: Sueca 2024](https://www.worldcubeassociation.org/competitions/RutaValencianaIVSueca2024/results/podiums#eclock) | 3 |

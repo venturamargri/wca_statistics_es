@@ -1,6 +1,6 @@
 ## Más competiciones organizadas
 
-*Actualizado el 4 de diciembre de 2026*
+*Actualizado el 7 de diciembre de 2026*
 
 | Organizadas | Persona |
 | ---: | :--- |
@@ -141,7 +141,7 @@
 | 3 | [Arnau Sucarrats Martinez](https://www.worldcubeassociation.org/persons/2023MART75) |
 | 3 | [Ángel Quintana Mota](https://www.worldcubeassociation.org/persons/2022MOTA01) |
 | 3 | [Irene Fraile Menéndez](https://www.worldcubeassociation.org/persons/2022MENE02) |
-| 3 | [Víctor Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) |
+| 3 | [Vic Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) |
 | 3 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) |
 | 3 | [Jaione Bengoetxea Azurmendi](https://www.worldcubeassociation.org/persons/2023AZUR01) |
 | 3 | [Leire Azurmendi Largo](https://www.worldcubeassociation.org/persons/2023LARG01) |
