@@ -1,28 +1,28 @@
 ## Más competidores españoles distintos delegados
 
 *Nota: Delegados españoles que han oficiado competiciones (en cualquier país) en las que ha participado el mayor número de competidores españoles distintos (excluyéndose a sí mismos).*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 | Persona | Españoles distintos | Competiciones |
 | :--- | ---: | ---: |
 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | 1584 | 71 |
-| [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 1435 | 86 |
-| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 1357 | 96 |
-| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 1235 | 89 |
-| [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) | 1069 | 58 |
+| [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 1460 | 87 |
+| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 1371 | 97 |
+| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 1277 | 90 |
+| [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) | 1123 | 59 |
+| [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 1032 | 66 |
 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) | 1006 | 42 |
 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) | 1004 | 50 |
-| [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 994 | 65 |
 | [Luis J. Iáñez](https://www.worldcubeassociation.org/persons/2009PARE02) | 988 | 38 |
-| [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) | 913 | 56 |
-| [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 819 | 55 |
+| [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) | 940 | 57 |
+| [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 858 | 56 |
+| [Alberto Romero Fernández](https://www.worldcubeassociation.org/persons/2015ROME03) | 820 | 37 |
 | [Iván Brigidano Pérez](https://www.worldcubeassociation.org/persons/2016PERE44) | 763 | 40 |
-| [Alberto Romero Fernández](https://www.worldcubeassociation.org/persons/2015ROME03) | 760 | 36 |
 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 757 | 31 |
+| [Rocío Fernández Usero](https://www.worldcubeassociation.org/persons/2014USER01) | 504 | 18 |
 | [Alberto Masó Molina](https://www.worldcubeassociation.org/persons/2011MOLI01) | 456 | 14 |
-| [Rocío Fernández Usero](https://www.worldcubeassociation.org/persons/2014USER01) | 423 | 17 |
+| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 425 | 14 |
 | [Daniel Peñalver Mares](https://www.worldcubeassociation.org/persons/2022MARE04) | 374 | 10 |
-| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 268 | 13 |
 | [David Calvo Vivas](https://www.worldcubeassociation.org/persons/2005CALV02) | 250 | 10 |
 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | 203 | 13 |
 | [Víctor Torrecilla Chicote](https://www.worldcubeassociation.org/persons/2008TORR02) | 195 | 5 |

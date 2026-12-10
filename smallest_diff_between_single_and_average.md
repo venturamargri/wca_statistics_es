@@ -1,7 +1,7 @@
 ## Menor diferencia entre single y average
 
 *Nota: Se excluye FMC porque sus resultados son enteros.*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -55,6 +55,7 @@
 | ---: | :--- | ---: | ---: | :--- |
 | 0.17 | [Alberto Romero Fernández](https://www.worldcubeassociation.org/persons/2015ROME03) | 1:21.15 | 1:21.32 | [Mallorca Open 2026](https://www.worldcubeassociation.org/competitions/MallorcaOpen2026/results/by_person#2015ROME03) |
 | 0.26 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 1:04.87 | 1:05.13 | [Ocaña BotijOpen 2025](https://www.worldcubeassociation.org/competitions/OcanaBotijOpen2025/results/by_person#2015SALO01) |
+| 0.33 | [Diego Garcia Pino](https://www.worldcubeassociation.org/persons/2022PINO01) | 1:06.69 | 1:07.02 | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/by_person#2022PINO01) |
 | 0.54 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | 1:05.35 | 1:05.89 | [Margarita Burón Open 2025](https://www.worldcubeassociation.org/competitions/MargaritaBuronOpen2025/results/by_person#2017KRAS05) |
 | 0.57 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 1:12.75 | 1:13.32 | [Fuenlabrada Open 2018](https://www.worldcubeassociation.org/competitions/FuenlabradaOpen2018/results/by_person#2015SANC18) |
 | 0.59 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 1:10.23 | 1:10.82 | [Gibraltar Open 2025](https://www.worldcubeassociation.org/competitions/GibraltarOpen2025/results/by_person#2010GARC02) |
@@ -62,7 +63,6 @@
 | 0.66 | [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) | 1:03.33 | 1:03.99 | [Spanish Championship 2022](https://www.worldcubeassociation.org/competitions/SpanishChampionship2022/results/by_person#2019GARC35) |
 | 0.67 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 1:12.54 | 1:13.21 | [Écija Open 2024](https://www.worldcubeassociation.org/competitions/EcijaOpen2024/results/by_person#2015SANC18) |
 | 0.71 | [Guillermo Conde Gil](https://www.worldcubeassociation.org/persons/2008COND01) | 1:51.05 | 1:51.76 | [Euro 2010](https://www.worldcubeassociation.org/competitions/Euro2010/results/by_person#2008COND01) |
-| 0.72 | [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) | 57.88 | 58.60 | [Segundo Aldeilla Open 2024](https://www.worldcubeassociation.org/competitions/SegundoAldeillaOpen2024/results/by_person#2019GARC35) |
 
 ### 6x6x6 Cube
 
@@ -221,6 +221,7 @@
 | 30.86 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 7:35.33 | 8:06.19 | [Parets Open 2026](https://www.worldcubeassociation.org/competitions/ParetsOpen2026/results/by_person#2023LOPE09) |
 | 50.93 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 9:29.07 | 10:20.00 | [WCA European Championship 2024](https://www.worldcubeassociation.org/competitions/Euro2024/results/by_person#2023LOPE09) |
 | 59.19 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 6:28.84 | 7:28.03 | [Alella Open 2026](https://www.worldcubeassociation.org/competitions/AlellaOpen2026/results/by_person#2023LOPE09) |
+| 64.94 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 6:05.65 | 7:10.59 | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/by_person#2023LOPE09) |
 | 66.49 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 6:18.65 | 7:25.14 | [Begastri Open 2025](https://www.worldcubeassociation.org/competitions/BegastriOpen2025/results/by_person#2023LOPE09) |
 | 69.00 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 13:28.00 | 14:37.00 | [Archena 24 Horas 2022](https://www.worldcubeassociation.org/competitions/Archena24Horas2022/results/by_person#2015SANC18) |
 | 73.02 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 6:30.26 | 7:43.28 | [Cuarto Aldeilla Open 2024](https://www.worldcubeassociation.org/competitions/CuartoAldeillaOpen2024/results/by_person#2023LOPE09) |

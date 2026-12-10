@@ -1,7 +1,7 @@
 ## Más competiciones antes de ganar por primera vez
 
 *Nota: Solo se cuentan competiciones que celebraron dicha categoría.*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -42,8 +42,8 @@
 | 60 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | [Tarazona de la Mancha Open 2024](https://www.worldcubeassociation.org/competitions/TarazonadelaManchaOpen2024) |
 | 49 | [Daniel Ortega Pastor](https://www.worldcubeassociation.org/persons/2014PAST03) | [Tio Pep Cubea 2023](https://www.worldcubeassociation.org/competitions/TioPepCubea2023) |
 | 48 | [Mikel Pérez Iniesto](https://www.worldcubeassociation.org/persons/2017INIE02) | [El Tormes Open 2025](https://www.worldcubeassociation.org/competitions/ElTormesOpen2025) |
-| 47 | [Miguel Ángel González-Herrero García](https://www.worldcubeassociation.org/persons/2016GARC47) | [Mairena Open 2026](https://www.worldcubeassociation.org/competitions/MairenaOpen2026) |
 | 47 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | [Ciu La Mancha Open 2024](https://www.worldcubeassociation.org/competitions/CiuLaManchaOpen2024) |
+| 47 | [Miguel Ángel González-Herrero García](https://www.worldcubeassociation.org/persons/2016GARC47) | [Mairena Open 2026](https://www.worldcubeassociation.org/competitions/MairenaOpen2026) |
 | 45 | [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) | [Tarraco Open 2025](https://www.worldcubeassociation.org/competitions/TarracoOpen2025) |
 | 37 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | [Ciu La Mancha Open 2025](https://www.worldcubeassociation.org/competitions/CiuLaManchaOpen2025) |
 | 35 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | [Dual Games Alicante 2019](https://www.worldcubeassociation.org/competitions/DualGamesAlicante2019) |
@@ -164,10 +164,10 @@
 | 31 | [Blanca Hidalgo Domingo](https://www.worldcubeassociation.org/persons/2022DOMI02) | [Bullas Open 2024](https://www.worldcubeassociation.org/competitions/BullasOpen2024) |
 | 26 | [Laura Tarrés Gimeno](https://www.worldcubeassociation.org/persons/2015GIME02) | [Basauri Open 2021](https://www.worldcubeassociation.org/competitions/BasauriOpen2021) |
 | 24 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) | [Gijón Open 2014](https://www.worldcubeassociation.org/competitions/GijonOpen2014) |
+| 24 | [Asier Prieto Manzarraga](https://www.worldcubeassociation.org/persons/2023MANZ03) | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026) |
 | 23 | [Lucía González Garcia-Moya](https://www.worldcubeassociation.org/persons/2024GARC06) | [URJC Open 2026](https://www.worldcubeassociation.org/competitions/URJCOpen2026) |
 | 21 | [Leny De Pablo Hosty](https://www.worldcubeassociation.org/persons/2023HOST01) | [Moroccan Championship 2025](https://www.worldcubeassociation.org/competitions/MoroccanChampionship2025) |
 | 19 | [Aleix Foguet](https://www.worldcubeassociation.org/persons/2023FOGU01) | [Ruta Cubera: Chera Open 2025](https://www.worldcubeassociation.org/competitions/RutaCuberaCheraOpen2025) |
-| 17 | [Jaime Calzado Gomez](https://www.worldcubeassociation.org/persons/2018GOME06) | [Dacada San Fernando Open 2022](https://www.worldcubeassociation.org/competitions/DacadaSanFernandoOpen2022) |
 
 ### Clock
 

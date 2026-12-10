@@ -1,6 +1,6 @@
 ## Más resoluciones completadas
 
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 
 ### Competición
@@ -8,6 +8,7 @@
 |  | Válidas | Intentos |
 | :--- | ---: | ---: |
 | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025) | **13630** | 14353 |
+| [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026) | **11408** | 12063 |
 | [Spanish Championship 2024](https://www.worldcubeassociation.org/competitions/SpanishChampionship2024) | **10014** | 10420 |
 | [Spanish Championship 2022](https://www.worldcubeassociation.org/competitions/SpanishChampionship2022) | **9700** | 10119 |
 | [Spanish Championship 2017](https://www.worldcubeassociation.org/competitions/SpanishChampionship2017) | **8432** | 8820 |
@@ -26,40 +27,39 @@
 | [Begastri Open 2026](https://www.worldcubeassociation.org/competitions/BegastriOpen2026) | **3596** | 3912 |
 | [Parla Open 2023](https://www.worldcubeassociation.org/competitions/ParlaOpen2023) | **3567** | 3799 |
 | [Gasteiz Open 2026](https://www.worldcubeassociation.org/competitions/GasteizOpen2026) | **3534** | 3658 |
-| [Amore Amorebieta Open 2026](https://www.worldcubeassociation.org/competitions/AmoreAmorebietaOpen2026) | **3474** | 3680 |
 
 ### Persona
 
 |  | Válidas | Intentos |
 | :--- | ---: | ---: |
-| [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | **11243** | 11898 |
-| [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | **10245** | 10723 |
-| [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | **10125** | 10428 |
+| [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | **11284** | 11947 |
+| [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | **10379** | 10862 |
+| [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | **10217** | 10530 |
 | [Rafael Rodriguez Santana](https://www.worldcubeassociation.org/persons/2012SANT12) | **9395** | 9903 |
-| [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | **9152** | 9464 |
-| [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | **9104** | 9767 |
-| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | **8378** | 8530 |
-| [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | **8227** | 8438 |
-| [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) | **8132** | 8309 |
+| [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | **9246** | 9559 |
+| [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | **9163** | 9832 |
+| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | **8398** | 8550 |
+| [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | **8303** | 8514 |
+| [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) | **8200** | 8378 |
 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | **7539** | 8108 |
 | [Pau Vela García](https://www.worldcubeassociation.org/persons/2009GARC04) | **7204** | 7442 |
-| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | **6733** | 6824 |
+| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | **6825** | 6916 |
 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) | **6627** | 7246 |
-| [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | **6383** | 6434 |
-| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | **6325** | 6726 |
+| [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | **6440** | 6491 |
+| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | **6379** | 6789 |
+| [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | **6355** | 6628 |
 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) | **6242** | 6531 |
-| [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | **6239** | 6509 |
+| [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | **6127** | 6479 |
 | [Jaime Calzado Gomez](https://www.worldcubeassociation.org/persons/2018GOME06) | **6078** | 6312 |
-| [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | **6057** | 6399 |
-| [Laura Freitas Martín](https://www.worldcubeassociation.org/persons/2018MART18) | **5911** | 6339 |
+| [Laura Freitas Martín](https://www.worldcubeassociation.org/persons/2018MART18) | **5927** | 6366 |
 
 ### Año
 
 |  | Válidas | Intentos |
 | :--- | ---: | ---: |
+| 2026 | **164131** | 172574 |
 | 2025 | **161951** | 169318 |
 | 2024 | **155035** | 162144 |
-| 2026 | **152723** | 160511 |
 | 2023 | **125898** | 131367 |
 | 2018 | **70707** | 73621 |
 | 2017 | **68956** | 72164 |
@@ -82,26 +82,26 @@
 
 |  | Válidas | Intentos |
 | :--- | ---: | ---: |
-| 3x3x3 Cube | **262595** | 267516 |
-| 2x2x2 Cube | **184732** | 189068 |
-| Pyraminx | **130748** | 133772 |
-| Skewb | **109653** | 111838 |
-| 4x4x4 Cube | **88270** | 90808 |
-| 3x3x3 One-Handed | **67391** | 69274 |
-| Clock | **43090** | 49200 |
-| 5x5x5 Cube | **37878** | 38832 |
-| Square-1 | **35406** | 36519 |
-| Megaminx | **32562** | 33640 |
-| 3x3x3 Blindfolded | **7804** | 23074 |
-| 6x6x6 Cube | **6421** | 6655 |
-| 7x7x7 Cube | **4964** | 5251 |
+| 3x3x3 Cube | **264897** | 269841 |
+| 2x2x2 Cube | **186463** | 190830 |
+| Pyraminx | **132300** | 135347 |
+| Skewb | **111120** | 113335 |
+| 4x4x4 Cube | **89516** | 92087 |
+| 3x3x3 One-Handed | **68368** | 70274 |
+| Clock | **43524** | 49686 |
+| 5x5x5 Cube | **38283** | 39263 |
+| Square-1 | **35813** | 36932 |
+| Megaminx | **32984** | 34104 |
+| 3x3x3 Blindfolded | **7931** | 23502 |
+| 6x6x6 Cube | **6598** | 6842 |
+| 7x7x7 Cube | **5098** | 5400 |
 | 3x3x3 Fewest Moves | **4029** | 5780 |
 | Magic | **2408** | 2668 |
 | 3x3x3 With Feet | **1274** | 1382 |
-| 3x3x3 Multi-Blind | **1091** | 1926 |
+| 3x3x3 Multi-Blind | **1106** | 1944 |
 | Master Magic | **1082** | 1125 |
-| 4x4x4 Blindfolded | **559** | 2258 |
-| 5x5x5 Blindfolded | **141** | 689 |
+| 4x4x4 Blindfolded | **563** | 2282 |
+| 5x5x5 Blindfolded | **149** | 714 |
 
 
 <a href="https://github.com/venturamargri/wca_statistics_es" class="github-corner" aria-label="View source on Github"><svg width="80" height="80" viewBox="0 0 250 250" style="fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;" aria-hidden="true"><path d="M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z"></path><path d="M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2" fill="currentColor" style="transform-origin: 130px 106px;" class="octo-arm"></path><path d="M115.0,115.0 C114.9,115.1 118.7,116.5 119.8,115.4 L133.7,101.6 C136.9,99.2 139.9,98.4 142.2,98.6 C133.8,88.0 127.5,74.4 143.8,58.0 C148.5,53.4 154.0,51.2 159.7,51.0 C160.3,49.4 163.2,43.6 171.4,40.1 C171.4,40.1 176.1,42.5 178.8,56.2 C183.1,58.6 187.2,61.8 190.9,65.4 C194.5,69.0 197.7,73.2 200.1,77.6 C213.8,80.2 216.3,84.9 216.3,84.9 C212.7,93.1 206.9,96.0 205.4,96.6 C205.1,102.4 203.0,107.8 198.3,112.5 C181.9,128.9 168.3,122.5 157.7,114.1 C157.9,116.9 156.7,120.9 152.7,124.9 L141.0,136.5 C139.8,137.7 141.6,141.9 141.8,141.8 Z" fill="currentColor" class="octo-body"></path></svg></a><style>.github-corner:hover .octo-arm{animation:octocat-wave 560ms ease-in-out}@keyframes octocat-wave{0%,100%{transform:rotate(0)}20%,60%{transform:rotate(-25deg)}40%,80%{transform:rotate(10deg)}}@media (max-width:500px){.github-corner:hover .octo-arm{animation:none}.github-corner .octo-arm{animation:octocat-wave 560ms ease-in-out}}</style>

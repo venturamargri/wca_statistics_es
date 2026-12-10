@@ -1,7 +1,7 @@
 ## Delegado en más comunidades autónomas
 
 *Nota: Comunidad o ciudad autónoma calculada a partir de las coordenadas de la competición (17 comunidades autónomas y 2 ciudades autónomas). Solo se incluyen delegados españoles y competiciones en España con resultados publicados.*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 | Delegado | Delegadas | Faltan | Comunidades autónomas pendientes | Completado en |
 | :--- | ---: | ---: | :--- | :--- |
@@ -26,8 +26,8 @@
 | [Iván Brigidano Pérez](https://www.worldcubeassociation.org/persons/2016PERE44) | 4 | 15 | Aragón, Canarias, Cantabria, Castilla y León, Ceuta, Comunidad Foral de Navarra, Comunitat Valenciana, Extremadura, Galicia, Illes Balears, La Rioja, Melilla, País Vasco, Principado de Asturias, Región de Murcia |  |
 | [Víctor Torrecilla Chicote](https://www.worldcubeassociation.org/persons/2008TORR02) | 4 | 15 | Andalucía, Aragón, Canarias, Cantabria, Castilla y León, Castilla-La Mancha, Ceuta, Comunidad Foral de Navarra, Extremadura, Galicia, Illes Balears, La Rioja, Melilla, País Vasco, Principado de Asturias |  |
 | [Leovigildo Sánchez Casado](https://www.worldcubeassociation.org/persons/2009CASA01) | 3 | 16 | Aragón, Canarias, Cantabria, Castilla y León, Castilla-La Mancha, Cataluña, Ceuta, Comunidad Foral de Navarra, Comunitat Valenciana, Extremadura, Galicia, Illes Balears, La Rioja, Melilla, País Vasco, Principado de Asturias |  |
+| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 3 | 16 | Andalucía, Aragón, Canarias, Cantabria, Castilla y León, Cataluña, Ceuta, Comunidad Foral de Navarra, Comunitat Valenciana, Extremadura, Galicia, Illes Balears, La Rioja, Melilla, Principado de Asturias, Región de Murcia |  |
 | [Jaione Bengoetxea Azurmendi](https://www.worldcubeassociation.org/persons/2023AZUR01) | 2 | 17 | Andalucía, Aragón, Canarias, Cantabria, Castilla y León, Castilla-La Mancha, Cataluña, Ceuta, Comunidad de Madrid, Comunitat Valenciana, Extremadura, Galicia, Illes Balears, La Rioja, Melilla, Principado de Asturias, Región de Murcia |  |
-| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 2 | 17 | Andalucía, Aragón, Canarias, Cantabria, Castilla y León, Cataluña, Ceuta, Comunidad Foral de Navarra, Comunitat Valenciana, Extremadura, Galicia, Illes Balears, La Rioja, Melilla, País Vasco, Principado de Asturias, Región de Murcia |  |
 | [Alexandre Toledo Guillén](https://www.worldcubeassociation.org/persons/2005TOLE01) | 1 | 18 | Andalucía, Aragón, Canarias, Cantabria, Castilla y León, Castilla-La Mancha, Cataluña, Ceuta, Comunidad Foral de Navarra, Comunidad de Madrid, Comunitat Valenciana, Extremadura, Galicia, Illes Balears, La Rioja, Melilla, País Vasco, Principado de Asturias |  |
 | [Antonio Gallego Zambrano](https://www.worldcubeassociation.org/persons/2004GALL01) | 1 | 18 | Andalucía, Aragón, Canarias, Cantabria, Castilla y León, Castilla-La Mancha, Cataluña, Ceuta, Comunidad Foral de Navarra, Comunidad de Madrid, Extremadura, Galicia, Illes Balears, La Rioja, Melilla, País Vasco, Principado de Asturias, Región de Murcia |  |
 | [Ernesto Fernández Regueira](https://www.worldcubeassociation.org/persons/2004FERN01) | 1 | 18 | Andalucía, Aragón, Canarias, Cantabria, Castilla y León, Castilla-La Mancha, Cataluña, Ceuta, Comunidad Foral de Navarra, Comunidad de Madrid, Comunitat Valenciana, Extremadura, Galicia, Illes Balears, La Rioja, Melilla, País Vasco, Principado de Asturias |  |

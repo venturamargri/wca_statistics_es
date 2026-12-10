@@ -1,7 +1,7 @@
 ## Más provincias distintas con podios
 
 *Nota: Competidores españoles que han conseguido al menos un podio oficial en más provincias distintas de España.*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 | Persona | Provincias | Provincias con podio |
 | :--- | ---: | :--- |
@@ -25,11 +25,12 @@
 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 15 | Alacant/Alicante, Albacete, Barcelona, Bizkaia/Vizcaya, Gipuzkoa/Guipúzcoa, Granada, Illes Balears, Madrid, Murcia, Málaga, Navarra, Sevilla, Tarragona, Valencia, Zaragoza |
 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | 15 | Albacete, Barcelona, Bizkaia/Vizcaya, Burgos, Cantabria, Gipuzkoa/Guipúzcoa, Granada, León, Madrid, Navarra, Palencia, Salamanca, Tarragona, Zaragoza, Álava |
 | [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) | 15 | Albacete, Barcelona, Bizkaia/Vizcaya, Cantabria, Ciudad Real, Gipuzkoa/Guipúzcoa, La Rioja, Lleida, Madrid, Navarra, Principado de Asturias, Salamanca, Sevilla, Zaragoza, Álava |
+| [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | 14 | Albacete, Almería, Bizkaia/Vizcaya, Cuenca, Cádiz, Granada, Huelva, Madrid, Murcia, Málaga, Navarra, Sevilla, Tarragona, Valencia |
 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | 14 | Alacant/Alicante, Barcelona, Bizkaia/Vizcaya, Castelló/Castellón, Gipuzkoa/Guipúzcoa, Granada, Lleida, Madrid, Murcia, Navarra, Salamanca, Sevilla, Valencia, Zaragoza |
 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | 14 | Alacant/Alicante, Albacete, Barcelona, Bizkaia/Vizcaya, Castelló/Castellón, Granada, Illes Balears, Las Palmas, Lleida, Madrid, Murcia, Navarra, Valencia, Zaragoza |
-| [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | 13 | Albacete, Almería, Cuenca, Cádiz, Granada, Huelva, Madrid, Murcia, Málaga, Navarra, Sevilla, Tarragona, Valencia |
 | [Gonzalo Orellana Barrasa](https://www.worldcubeassociation.org/persons/2010OREL02) | 13 | Albacete, Badajoz, Barcelona, Bizkaia/Vizcaya, Castelló/Castellón, Ciudad Real, Granada, Madrid, Murcia, Principado de Asturias, Sevilla, Valencia, Zaragoza |
 | [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) | 13 | Alacant/Alicante, Albacete, Almería, Bizkaia/Vizcaya, Ciudad Real, Granada, Guadalajara, Lugo, Madrid, Murcia, Tarragona, Toledo, Valencia |
+| [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 13 | Albacete, Almería, Barcelona, Bizkaia/Vizcaya, Girona, Granada, Illes Balears, Lleida, Madrid, Murcia, Málaga, Navarra, Tarragona |
 | [Julio Perugorria Lorente](https://www.worldcubeassociation.org/persons/2014LORE02) | 13 | Barcelona, Bizkaia/Vizcaya, Burgos, Gipuzkoa/Guipúzcoa, Granada, Lleida, Madrid, Málaga, Navarra, Salamanca, Toledo, Valencia, Zaragoza |
 | [Pablo Aguilar Dominguez](https://www.worldcubeassociation.org/persons/2010AGUI04) | 13 | Almería, Barcelona, Bizkaia/Vizcaya, Castelló/Castellón, Granada, Guadalajara, Madrid, Murcia, Navarra, Sevilla, Toledo, Valencia, Zaragoza |
 | [Samuel María Liñares](https://www.worldcubeassociation.org/persons/2022LINA04) | 13 | A Coruña, Albacete, Bizkaia/Vizcaya, Burgos, Cantabria, León, Madrid, Palencia, Salamanca, Sevilla, Tarragona, Toledo, Valladolid |
@@ -37,7 +38,6 @@
 | [Blanca Hidalgo Domingo](https://www.worldcubeassociation.org/persons/2022DOMI02) | 12 | Alacant/Alicante, Almería, Ciudad Real, Cádiz, Granada, Jaén, Madrid, Murcia, Málaga, Sevilla, Tarragona, Valencia |
 | [Javier López Fernández](https://www.worldcubeassociation.org/persons/2016FERN07) | 12 | Alacant/Alicante, Albacete, Badajoz, Barcelona, Bizkaia/Vizcaya, Ciudad Real, Madrid, Murcia, Navarra, Toledo, Valencia, Zaragoza |
 | [Jesús Masanet García](https://www.worldcubeassociation.org/persons/2004MASA01) | 12 | A Coruña, Albacete, Barcelona, Castelló/Castellón, Granada, Illes Balears, Lleida, Madrid, Murcia, Sevilla, Valencia, Zaragoza |
-| [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 12 | Albacete, Almería, Barcelona, Girona, Granada, Illes Balears, Lleida, Madrid, Murcia, Málaga, Navarra, Tarragona |
 | [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) | 12 | Alacant/Alicante, Albacete, Almería, Bizkaia/Vizcaya, Castelló/Castellón, Ciudad Real, Gipuzkoa/Guipúzcoa, Granada, Madrid, Murcia, Salamanca, Toledo |
 | [Laura Tarrés Gimeno](https://www.worldcubeassociation.org/persons/2015GIME02) | 12 | Barcelona, Bizkaia/Vizcaya, Cantabria, Castelló/Castellón, Girona, Granada, Illes Balears, Lleida, Madrid, Murcia, Tarragona, Valencia |
 | [Pau Vela García](https://www.worldcubeassociation.org/persons/2009GARC04) | 12 | Barcelona, Bizkaia/Vizcaya, Castelló/Castellón, Girona, Granada, Illes Balears, Lleida, Madrid, Murcia, Navarra, Valencia, Zaragoza |
@@ -57,6 +57,7 @@
 | [Ivan Ros Godia](https://www.worldcubeassociation.org/persons/2018GODI01) | 10 | Barcelona, Girona, Illes Balears, Lleida, Madrid, Murcia, Navarra, Tarragona, Valencia, Zaragoza |
 | [Laura Freitas Martín](https://www.worldcubeassociation.org/persons/2018MART18) | 10 | Albacete, Bizkaia/Vizcaya, Ciudad Real, Cuenca, Madrid, Murcia, Málaga, Navarra, Sevilla, Toledo |
 | [Alejandro Riveiro Rodríguez](https://www.worldcubeassociation.org/persons/2008RODR01) | 9 | A Coruña, Barcelona, Bizkaia/Vizcaya, Lleida, Madrid, Murcia, Navarra, Principado de Asturias, Valencia |
+| [Arnau López García](https://www.worldcubeassociation.org/persons/2024GARC49) | 9 | Alacant/Alicante, Bizkaia/Vizcaya, Castelló/Castellón, Ciudad Real, Granada, Madrid, Murcia, Toledo, Valencia |
 | [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) | 9 | Barcelona, Bizkaia/Vizcaya, Girona, Lleida, Madrid, Murcia, Málaga, Navarra, Tarragona |
 | [Asier Cardoso Sánchez](https://www.worldcubeassociation.org/persons/2009SANC06) | 9 | Alacant/Alicante, Almería, Bizkaia/Vizcaya, Granada, Madrid, Murcia, Navarra, Sevilla, Valencia |
 | [Daniel Ortega Pastor](https://www.worldcubeassociation.org/persons/2014PAST03) | 9 | Alacant/Alicante, Barcelona, Cuenca, La Rioja, Las Palmas, Madrid, Pontevedra, Sevilla, Valencia |
@@ -73,10 +74,10 @@
 | [Rodrigo Pueblas Núñez](https://www.worldcubeassociation.org/persons/2014NUNE05) | 9 | Alacant/Alicante, Badajoz, Ciudad Real, Granada, Madrid, Murcia, Principado de Asturias, Sevilla, Valencia |
 | [Sergi Sabat](https://www.worldcubeassociation.org/persons/2010SABA01) | 9 | Alacant/Alicante, Barcelona, Castelló/Castellón, Girona, Las Palmas, Lleida, Madrid, Valencia, Zaragoza |
 | [Àlex Domingo Risco](https://www.worldcubeassociation.org/persons/2015RISC01) | 9 | Barcelona, Bizkaia/Vizcaya, Cantabria, Girona, Illes Balears, Lleida, Tarragona, Valencia, Zaragoza |
+| [Aitor Javier Rubio Pozuelo](https://www.worldcubeassociation.org/persons/2022POZU01) | 8 | Albacete, Bizkaia/Vizcaya, Ciudad Real, Guadalajara, Madrid, Salamanca, Toledo, Valencia |
 | [Alejandro Aguado Barahona](https://www.worldcubeassociation.org/persons/2007AGUA01) | 8 | A Coruña, Barcelona, Bizkaia/Vizcaya, Castelló/Castellón, Madrid, Murcia, Valencia, Zaragoza |
 | [Alejandro Soriano Compta](https://www.worldcubeassociation.org/persons/2018SORI06) | 8 | Albacete, Bizkaia/Vizcaya, Ciudad Real, Madrid, Navarra, Salamanca, Zaragoza, Álava |
 | [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) | 8 | Albacete, Ciudad Real, Madrid, Murcia, Málaga, Salamanca, Tarragona, Toledo |
-| [Arnau López García](https://www.worldcubeassociation.org/persons/2024GARC49) | 8 | Alacant/Alicante, Castelló/Castellón, Ciudad Real, Granada, Madrid, Murcia, Toledo, Valencia |
 | [Artur Miralles Hernàndez](https://www.worldcubeassociation.org/persons/2015HERN17) | 8 | Barcelona, Bizkaia/Vizcaya, Girona, Illes Balears, Lleida, Navarra, Tarragona, Zaragoza |
 | [David Sánchez Peris](https://www.worldcubeassociation.org/persons/2017PERI05) | 8 | Alacant/Alicante, Albacete, Castelló/Castellón, Ciudad Real, Madrid, Murcia, Toledo, Valencia |
 | [Elisabet Delgado Mas](https://www.worldcubeassociation.org/persons/2011DELG01) | 8 | Barcelona, Bizkaia/Vizcaya, Castelló/Castellón, Granada, Madrid, Sevilla, Valencia, Zaragoza |
@@ -88,7 +89,8 @@
 | [Mar Gallego Vicente](https://www.worldcubeassociation.org/persons/2013VICE01) | 8 | Albacete, Barcelona, Ciudad Real, Lleida, Madrid, Navarra, Valencia, Zaragoza |
 | [Marisa Revaliente Ruiz](https://www.worldcubeassociation.org/persons/2022RUIZ02) | 8 | Almería, Cádiz, Córdoba, Huelva, Málaga, Pontevedra, Salamanca, Sevilla |
 | [Mikel Pérez Iniesto](https://www.worldcubeassociation.org/persons/2017INIE02) | 8 | Albacete, Ciudad Real, Cuenca, León, Madrid, Navarra, Salamanca, Toledo |
-| [Aitor Javier Rubio Pozuelo](https://www.worldcubeassociation.org/persons/2022POZU01) | 7 | Albacete, Ciudad Real, Guadalajara, Madrid, Salamanca, Toledo, Valencia |
+| [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | 7 | Barcelona, Bizkaia/Vizcaya, Girona, Illes Balears, Lleida, Tarragona, Álava |
+| [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | 7 | A Coruña, Albacete, Bizkaia/Vizcaya, Guadalajara, Madrid, Salamanca, Valencia |
 | [Aurelio Sanchez Jimenez](https://www.worldcubeassociation.org/persons/2019JIME10) | 7 | Alacant/Alicante, Albacete, Almería, Ciudad Real, Madrid, Toledo, Valencia |
 | [Daniel Borrajo Gutiérrez](https://www.worldcubeassociation.org/persons/2008BORR01) | 7 | A Coruña, Barcelona, Bizkaia/Vizcaya, Granada, Madrid, Murcia, Zaragoza |
 | [David Calvo Vivas](https://www.worldcubeassociation.org/persons/2005CALV02) | 7 | A Coruña, Barcelona, Bizkaia/Vizcaya, Madrid, Murcia, Valencia, Zaragoza |
@@ -103,8 +105,6 @@
 | [Pi Sevilla Hernández](https://www.worldcubeassociation.org/persons/2013HENA01) | 7 | Barcelona, Bizkaia/Vizcaya, Guadalajara, La Rioja, Lleida, Pontevedra, Valencia |
 | [Rodrigo Septién Rodríguez](https://www.worldcubeassociation.org/persons/2008SEPT01) | 7 | A Coruña, Barcelona, Bizkaia/Vizcaya, Madrid, Murcia, Valencia, Zaragoza |
 | [Santiago Osorio Cristóbal](https://www.worldcubeassociation.org/persons/2015CRIS01) | 7 | A Coruña, Lleida, Lugo, Murcia, Pontevedra, Principado de Asturias, Sevilla |
-| [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) | 7 | A Coruña, Bizkaia/Vizcaya, León, Lugo, Madrid, Pontevedra, Tarragona |
-| [Ángel de Jaén Gotarredona](https://www.worldcubeassociation.org/persons/2007GOTA01) | 7 | A Coruña, Barcelona, Bizkaia/Vizcaya, Granada, Madrid, Murcia, Sevilla |
 
 
 <a href="https://github.com/venturamargri/wca_statistics_es" class="github-corner" aria-label="View source on Github"><svg width="80" height="80" viewBox="0 0 250 250" style="fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;" aria-hidden="true"><path d="M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z"></path><path d="M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2" fill="currentColor" style="transform-origin: 130px 106px;" class="octo-arm"></path><path d="M115.0,115.0 C114.9,115.1 118.7,116.5 119.8,115.4 L133.7,101.6 C136.9,99.2 139.9,98.4 142.2,98.6 C133.8,88.0 127.5,74.4 143.8,58.0 C148.5,53.4 154.0,51.2 159.7,51.0 C160.3,49.4 163.2,43.6 171.4,40.1 C171.4,40.1 176.1,42.5 178.8,56.2 C183.1,58.6 187.2,61.8 190.9,65.4 C194.5,69.0 197.7,73.2 200.1,77.6 C213.8,80.2 216.3,84.9 216.3,84.9 C212.7,93.1 206.9,96.0 205.4,96.6 C205.1,102.4 203.0,107.8 198.3,112.5 C181.9,128.9 168.3,122.5 157.7,114.1 C157.9,116.9 156.7,120.9 152.7,124.9 L141.0,136.5 C139.8,137.7 141.6,141.9 141.8,141.8 Z" fill="currentColor" class="octo-body"></path></svg></a><style>.github-corner:hover .octo-arm{animation:octocat-wave 560ms ease-in-out}@keyframes octocat-wave{0%,100%{transform:rotate(0)}20%,60%{transform:rotate(-25deg)}40%,80%{transform:rotate(10deg)}}@media (max-width:500px){.github-corner:hover .octo-arm{animation:none}.github-corner .octo-arm{animation:octocat-wave 560ms ease-in-out}}</style>

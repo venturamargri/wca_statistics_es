@@ -1,7 +1,7 @@
 ## Más récords por competición delegada
 
 *Nota: Solo incluye delegados españoles.*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 | Media | Récords | Competiciones | Delegado |
 | ---: | ---: | ---: | :--- |
@@ -13,25 +13,25 @@
 | 8.93 | 375 | 42 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) |
 | 8.00 | 8 | 1 | [Antonio Gallego Zambrano](https://www.worldcubeassociation.org/persons/2004GALL01) |
 | 7.83 | 47 | 6 | [Leovigildo Sánchez Casado](https://www.worldcubeassociation.org/persons/2009CASA01) |
-| 5.92 | 586 | 99 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
+| 5.91 | 591 | 100 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
 | 5.64 | 282 | 50 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) |
 | 5.00 | 5 | 1 | [Alexandre Toledo Guillén](https://www.worldcubeassociation.org/persons/2005TOLE01) |
-| 4.81 | 279 | 58 | [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) |
-| 3.66 | 205 | 56 | [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) |
-| 3.49 | 304 | 87 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
+| 4.81 | 284 | 59 | [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) |
+| 3.68 | 210 | 57 | [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) |
+| 3.51 | 309 | 88 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
 | 3.27 | 232 | 71 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) |
-| 3.11 | 171 | 55 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) |
-| 2.90 | 264 | 91 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) |
+| 3.14 | 176 | 56 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) |
+| 2.92 | 269 | 92 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) |
 | 2.48 | 77 | 31 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) |
-| 1.94 | 33 | 17 | [Rocío Fernández Usero](https://www.worldcubeassociation.org/persons/2014USER01) |
-| 1.75 | 114 | 65 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) |
+| 2.11 | 38 | 18 | [Rocío Fernández Usero](https://www.worldcubeassociation.org/persons/2014USER01) |
+| 1.80 | 119 | 66 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) |
 | 1.70 | 68 | 40 | [Iván Brigidano Pérez](https://www.worldcubeassociation.org/persons/2016PERE44) |
 | 1.50 | 21 | 14 | [Alberto Masó Molina](https://www.worldcubeassociation.org/persons/2011MOLI01) |
 | 1.33 | 4 | 3 | [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01) |
-| 1.03 | 37 | 36 | [Alberto Romero Fernández](https://www.worldcubeassociation.org/persons/2015ROME03) |
+| 1.14 | 42 | 37 | [Alberto Romero Fernández](https://www.worldcubeassociation.org/persons/2015ROME03) |
+| 0.64 | 9 | 14 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) |
 | 0.50 | 2 | 4 | [Pau Carbonell](https://www.worldcubeassociation.org/persons/2021CARB01) |
 | 0.50 | 1 | 2 | [Jaione Bengoetxea Azurmendi](https://www.worldcubeassociation.org/persons/2023AZUR01) |
-| 0.31 | 4 | 13 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) |
 | 0.10 | 1 | 10 | [Daniel Peñalver Mares](https://www.worldcubeassociation.org/persons/2022MARE04) |
 
 

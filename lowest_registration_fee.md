@@ -1,7 +1,7 @@
 ## Menor cuota de inscripción en competiciones
 
 *Nota: Solo se incluyen competiciones con cuota base en EUR.*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 
 ### 2026

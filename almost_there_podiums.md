@@ -1,17 +1,16 @@
 ## Más podios sin ganar y cuartos puestos sin podio
 
 *Nota: Competidores españoles con más medallas de plata o bronce sin haber ganado todavía ningún oro, y con más cuartos puestos en finales sin haber pisado nunca el podio.*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 
 ### Más medallas de plata sin ningún oro
 
 | Cantidad | Persona | Finales disputadas |
 | ---: | :--- | ---: |
-| 10 | [Asier Prieto Manzarraga](https://www.worldcubeassociation.org/persons/2023MANZ03) | 34 |
 | 7 | [Ekaitz Rey González](https://www.worldcubeassociation.org/persons/2017GONZ50) | 129 |
 | 4 | [Rubén Moreno Martinez](https://www.worldcubeassociation.org/persons/2013MART02) | 265 |
-| 4 | [Santiago Borrego Verde](https://www.worldcubeassociation.org/persons/2016VERD05) | 187 |
+| 4 | [Santiago Borrego Verde](https://www.worldcubeassociation.org/persons/2016VERD05) | 188 |
 | 4 | [Javier Lizama Montoya](https://www.worldcubeassociation.org/persons/2022MONT31) | 165 |
 | 4 | [Iñigo Mallo Lizaso](https://www.worldcubeassociation.org/persons/2018LIZA05) | 23 |
 | 4 | [Adonai Santana Londoño](https://www.worldcubeassociation.org/persons/2025LOND04) | 20 |
@@ -38,6 +37,7 @@
 | 2 | [Carlos Martínez Garrido](https://www.worldcubeassociation.org/persons/2009MART01) | 42 |
 | 2 | [Amaia de Pablo](https://www.worldcubeassociation.org/persons/2012PABL01) | 39 |
 | 2 | [Cristian Fernández Díaz](https://www.worldcubeassociation.org/persons/2013DIAZ07) | 38 |
+| 2 | [Enric Martínez Cot](https://www.worldcubeassociation.org/persons/2016COTE02) | 38 |
 
 ### Más medallas de bronce sin ningún oro
 
@@ -49,7 +49,7 @@
 | 6 | [Rubén Moreno Martinez](https://www.worldcubeassociation.org/persons/2013MART02) | 265 |
 | 6 | [Lía Medina Ortells](https://www.worldcubeassociation.org/persons/2022MEDI03) | 125 |
 | 5 | [Iván Brigidano Pérez](https://www.worldcubeassociation.org/persons/2016PERE44) | 217 |
-| 5 | [Santiago Borrego Verde](https://www.worldcubeassociation.org/persons/2016VERD05) | 187 |
+| 5 | [Santiago Borrego Verde](https://www.worldcubeassociation.org/persons/2016VERD05) | 188 |
 | 5 | [Erik Román Pérez](https://www.worldcubeassociation.org/persons/2010PERE05) | 128 |
 | 5 | [Josep Sanz Navarro](https://www.worldcubeassociation.org/persons/2012NAVA01) | 87 |
 | 5 | [Francisco Pérez Padilla](https://www.worldcubeassociation.org/persons/2008PERE02) | 66 |
@@ -57,15 +57,14 @@
 | 4 | [David Sánchez Serrano](https://www.worldcubeassociation.org/persons/2016SERR09) | 146 |
 | 4 | [Javier Fernandes Chornet](https://www.worldcubeassociation.org/persons/2010CHOR01) | 70 |
 | 4 | [Vic Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) | 64 |
-| 4 | [Pablo Fraile Menendez](https://www.worldcubeassociation.org/persons/2023MENE01) | 57 |
+| 4 | [Pablo Fraile Menendez](https://www.worldcubeassociation.org/persons/2023MENE01) | 58 |
 | 4 | [Ignacio Sáez Sabido](https://www.worldcubeassociation.org/persons/2016SABI01) | 54 |
 | 4 | [Mario Clemente Serrano](https://www.worldcubeassociation.org/persons/2024SERR09) | 53 |
 | 4 | [Álvaro García Navarro](https://www.worldcubeassociation.org/persons/2011NAVA02) | 43 |
 | 4 | [Bruno de Febrer](https://www.worldcubeassociation.org/persons/2016FEBR01) | 41 |
 | 4 | [Amaia de Pablo](https://www.worldcubeassociation.org/persons/2012PABL01) | 39 |
-| 4 | [Asier Prieto Manzarraga](https://www.worldcubeassociation.org/persons/2023MANZ03) | 34 |
 | 4 | [Javier Soto Bustos](https://www.worldcubeassociation.org/persons/2008SOTO02) | 29 |
-| 3 | [Francisco Huertas Molina](https://www.worldcubeassociation.org/persons/2018MOLI03) | 103 |
+| 3 | [Francisco Huertas Molina](https://www.worldcubeassociation.org/persons/2018MOLI03) | 104 |
 | 3 | [Gonzalo Blanco Herrero](https://www.worldcubeassociation.org/persons/2015HERR12) | 88 |
 | 3 | [Abel Pérez Gisbert](https://www.worldcubeassociation.org/persons/2014GISB01) | 85 |
 | 3 | [Francisco Gallego Salido](https://www.worldcubeassociation.org/persons/2012SALI03) | 71 |
@@ -73,6 +72,7 @@
 | 3 | [Pedro José García Serrano](https://www.worldcubeassociation.org/persons/2016SERR04) | 57 |
 | 3 | [Agus Wals](https://www.worldcubeassociation.org/persons/2016WALS01) | 54 |
 | 3 | [Javier Bilbao](https://www.worldcubeassociation.org/persons/2024BILB02) | 49 |
+| 3 | [Guillermo Cabrera Sánchez](https://www.worldcubeassociation.org/persons/2013SANC07) | 48 |
 
 ### Más cuartos puestos sin ningún podio
 

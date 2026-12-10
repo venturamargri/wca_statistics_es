@@ -1,14 +1,14 @@
 ## Mayor tiempo entre el primer y el último Récord Nacional (NR)
 
 *Nota: Tiempo transcurrido entre el primer y el último récord (NR, ER o WR) conseguido representando a España.*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 | Años | Días | Persona | Primer NR | Último NR | Total NRs |
 | ---: | ---: | :--- | :--- | :--- | ---: |
 | 14.76 | 5390 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 5&nbsp;mar&nbsp;2011 | 6&nbsp;dic&nbsp;2025 | 55 |
-| 11.63 | 4249 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 21&nbsp;feb&nbsp;2015 | 10&nbsp;oct&nbsp;2026 | 42 |
+| 11.79 | 4305 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 21&nbsp;feb&nbsp;2015 | 5&nbsp;dic&nbsp;2026 | 43 |
 | 7.73 | 2822 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | 9&nbsp;oct&nbsp;2015 | 1&nbsp;jul&nbsp;2023 | 42 |
-| 7.57 | 2765 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 13&nbsp;abr&nbsp;2019 | 7&nbsp;nov&nbsp;2026 | 33 |
+| 7.65 | 2793 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 13&nbsp;abr&nbsp;2019 | 5&nbsp;dic&nbsp;2026 | 34 |
 | 7.53 | 2752 | [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) | 7&nbsp;oct&nbsp;2016 | 20&nbsp;abr&nbsp;2024 | 10 |
 | 7.30 | 2667 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 28&nbsp;may&nbsp;2016 | 16&nbsp;sep&nbsp;2023 | 19 |
 | 6.83 | 2494 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | 26&nbsp;ene&nbsp;2012 | 24&nbsp;nov&nbsp;2018 | 74 |
@@ -30,6 +30,7 @@
 | 3.70 | 1350 | [Jorge Morata Carrasco](https://www.worldcubeassociation.org/persons/2008MORA02) | 5&nbsp;abr&nbsp;2008 | 16&nbsp;dic&nbsp;2011 | 11 |
 | 3.49 | 1274 | [Javier López Fernández](https://www.worldcubeassociation.org/persons/2016FERN07) | 16&nbsp;jun&nbsp;2018 | 11&nbsp;dic&nbsp;2021 | 4 |
 | 3.49 | 1273 | [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) | 13&nbsp;abr&nbsp;2019 | 7&nbsp;oct&nbsp;2022 | 2 |
+| 3.33 | 1218 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 5&nbsp;ago&nbsp;2023 | 5&nbsp;dic&nbsp;2026 | 8 |
 | 3.07 | 1120 | [Alejandro Aguado Barahona](https://www.worldcubeassociation.org/persons/2007AGUA01) | 5&nbsp;abr&nbsp;2008 | 30&nbsp;abr&nbsp;2011 | 24 |
 | 3.01 | 1099 | [Carlos Tapp](https://www.worldcubeassociation.org/persons/2013TAPP01) | 9&nbsp;oct&nbsp;2015 | 12&nbsp;oct&nbsp;2018 | 10 |
 | 2.89 | 1057 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) | 17&nbsp;sep&nbsp;2011 | 9&nbsp;ago&nbsp;2014 | 13 |
@@ -44,7 +45,6 @@
 | 2.41 | 881 | [Carlos Angosto Hernández](https://www.worldcubeassociation.org/persons/2005ANGO01) | 3&nbsp;dic&nbsp;2005 | 2&nbsp;may&nbsp;2008 | 5 |
 | 2.30 | 840 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | 5&nbsp;dic&nbsp;2009 | 24&nbsp;mar&nbsp;2012 | 16 |
 | 2.09 | 764 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 7&nbsp;oct&nbsp;2022 | 9&nbsp;nov&nbsp;2024 | 3 |
-| 2.03 | 741 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 5&nbsp;ago&nbsp;2023 | 15&nbsp;ago&nbsp;2025 | 7 |
 | 1.95 | 714 | [Alejandro Riveiro Rodríguez](https://www.worldcubeassociation.org/persons/2008RODR01) | 5&nbsp;abr&nbsp;2008 | 20&nbsp;mar&nbsp;2010 | 28 |
 | 1.86 | 680 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | 19&nbsp;jul&nbsp;2024 | 30&nbsp;may&nbsp;2026 | 12 |
 | 1.83 | 670 | [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | 14&nbsp;sep&nbsp;2024 | 16&nbsp;jul&nbsp;2026 | 9 |
@@ -59,6 +59,7 @@
 | 1.42 | 517 | [Manuel López Sheriff](https://www.worldcubeassociation.org/persons/2007LOPE01) | 24&nbsp;nov&nbsp;2007 | 24&nbsp;abr&nbsp;2009 | 11 |
 | 1.37 | 499 | [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) | 25&nbsp;jul&nbsp;2024 | 6&nbsp;dic&nbsp;2025 | 6 |
 | 1.34 | 490 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 27&nbsp;may&nbsp;2023 | 28&nbsp;sep&nbsp;2024 | 11 |
+| 1.21 | 441 | [Samuel María Liñares](https://www.worldcubeassociation.org/persons/2022LINA04) | 20&nbsp;sep&nbsp;2025 | 5&nbsp;dic&nbsp;2026 | 2 |
 | 1.11 | 407 | [Luis J. Iáñez](https://www.worldcubeassociation.org/persons/2009PARE02) | 16&nbsp;dic&nbsp;2011 | 26&nbsp;ene&nbsp;2013 | 2 |
 | 1.11 | 406 | [Pau Vela García](https://www.worldcubeassociation.org/persons/2009GARC04) | 28&nbsp;may&nbsp;2011 | 7&nbsp;jul&nbsp;2012 | 5 |
 | 1.11 | 406 | [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) | 15&nbsp;feb&nbsp;2025 | 28&nbsp;mar&nbsp;2026 | 5 |

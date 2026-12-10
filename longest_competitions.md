@@ -1,27 +1,28 @@
 ## Competiciones más largas
 
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 | Días | Competición |
 | ---: | :--- |
 | 4 | [Begastri Open 2026](https://www.worldcubeassociation.org/competitions/BegastriOpen2026) |
 | 4 | [WCA European Championship 2024](https://www.worldcubeassociation.org/competitions/Euro2024) |
 | 4 | [WCA Euro 2018](https://www.worldcubeassociation.org/competitions/Euro2018) |
-| 3 | [Spanish Championship 2017](https://www.worldcubeassociation.org/competitions/SpanishChampionship2017) |
-| 3 | [Spanish Championship 2010](https://www.worldcubeassociation.org/competitions/SpanishChampionship2010) |
+| 3 | [Spanish Championship 2019](https://www.worldcubeassociation.org/competitions/SpanishChampionship2019) |
 | 3 | [Spanish Championship 2011](https://www.worldcubeassociation.org/competitions/SpanishChampionship2011) |
 | 3 | [Spanish Championship 2012](https://www.worldcubeassociation.org/competitions/SpanishChampionship2012) |
 | 3 | [Spanish Championship 2014](https://www.worldcubeassociation.org/competitions/SpanishChampionship2014) |
 | 3 | [Spanish Championship 2015](https://www.worldcubeassociation.org/competitions/SpanishChampionship2015) |
 | 3 | [Spanish Championship 2016](https://www.worldcubeassociation.org/competitions/SpanishChampionship2016) |
+| 3 | [Spanish Championship 2017](https://www.worldcubeassociation.org/competitions/SpanishChampionship2017) |
 | 3 | [Plaza Río 2 Open 2025](https://www.worldcubeassociation.org/competitions/PlazaRio2Open2025) |
-| 3 | [Spanish Championship 2019](https://www.worldcubeassociation.org/competitions/SpanishChampionship2019) |
 | 3 | [Spanish Championship 2022](https://www.worldcubeassociation.org/competitions/SpanishChampionship2022) |
 | 3 | [Spanish Championship 2023](https://www.worldcubeassociation.org/competitions/SpanishChampionship2023) |
 | 3 | [Spanish Championship 2024](https://www.worldcubeassociation.org/competitions/SpanishChampionship2024) |
 | 3 | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025) |
+| 3 | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026) |
 | 3 | [Spanish Championship 2013](https://www.worldcubeassociation.org/competitions/SpanishChampionships2013) |
 | 3 | [Warm Up Portugalete 2024](https://www.worldcubeassociation.org/competitions/WarmUpPortugalete2024) |
+| 3 | [Spanish Championship 2010](https://www.worldcubeassociation.org/competitions/SpanishChampionship2010) |
 | 3 | [Spain 2018](https://www.worldcubeassociation.org/competitions/Spain2018) |
 | 3 | [Archena Open 2022](https://www.worldcubeassociation.org/competitions/ArchenaOpen2022) |
 | 3 | [Nhood Sevilla Open 2023](https://www.worldcubeassociation.org/competitions/NhoodSevillaOpen2023) |

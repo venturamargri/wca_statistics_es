@@ -1,7 +1,7 @@
 ## Comparación de resultados de Megaminx frente a 3x3
 
 *Nota: Compara el mejor average oficial de Megaminx con el de 3x3x3 en competidores españoles.*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 | Persona | Megaminx | 3x3 | Proporción |
 | :--- | ---: | ---: | ---: |
@@ -9,20 +9,20 @@
 | [Arabel•la Puig Villacorta](https://www.worldcubeassociation.org/persons/2023VILL48) | 47.21 | 13.00 | 3.63 |
 | [Marc Serra Torres](https://www.worldcubeassociation.org/persons/2019TORR29) | 1:01.18 | 16.52 | 3.70 |
 | [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | 30.30 | 8.18 | 3.70 |
-| [Hugo Barjollo Morales](https://www.worldcubeassociation.org/persons/2024MORA08) | 46.12 | 11.99 | 3.85 |
+| [Hugo Barjollo Morales](https://www.worldcubeassociation.org/persons/2024MORA08) | 46.12 | 11.95 | 3.86 |
 | [Diego Garcia Pino](https://www.worldcubeassociation.org/persons/2022PINO01) | 41.13 | 10.64 | 3.87 |
 | [Alejandro Cava](https://www.worldcubeassociation.org/persons/2022CAVA02) | 1:21.04 | 20.73 | 3.91 |
 | [Elisabet Delgado Mas](https://www.worldcubeassociation.org/persons/2011DELG01) | 1:19.13 | 19.98 | 3.96 |
-| [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) | 33.18 | 8.22 | 4.04 |
-| [Aimar Morán del Campo](https://www.worldcubeassociation.org/persons/2023CAMP36) | 2:54.91 | 40.42 | 4.33 |
+| [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) | 33.00 | 8.22 | 4.02 |
 | [Lucía Pascual Muñoz](https://www.worldcubeassociation.org/persons/2016MUNO13) | 56.42 | 12.83 | 4.40 |
-| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 35.32 | 8.01 | 4.41 |
 | [Naia Noceda López](https://www.worldcubeassociation.org/persons/2023LOPE11) | 54.76 | 12.29 | 4.46 |
 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 36.76 | 8.23 | 4.47 |
 | [Janot Alabert Planas](https://www.worldcubeassociation.org/persons/2015PLAN02) | 52.68 | 11.62 | 4.53 |
+| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 34.93 | 7.70 | 4.54 |
 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | 36.00 | 7.84 | 4.59 |
 | [Adrián Otayza Rojas](https://www.worldcubeassociation.org/persons/2017ROJA22) | 1:14.92 | 16.31 | 4.59 |
 | [Álvaro Loring García](https://www.worldcubeassociation.org/persons/2016GARC54) | 1:18.29 | 16.98 | 4.61 |
+| [Aimar Morán del Campo](https://www.worldcubeassociation.org/persons/2023CAMP36) | 2:54.91 | 37.65 | 4.65 |
 | [Ekaitz Rey González](https://www.worldcubeassociation.org/persons/2017GONZ50) | 50.98 | 10.88 | 4.69 |
 | [Laura Tarrés Gimeno](https://www.worldcubeassociation.org/persons/2015GIME02) | 53.05 | 11.24 | 4.72 |
 

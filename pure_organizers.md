@@ -1,7 +1,7 @@
 ## Más competiciones organizadas sin competir
 
 *Nota: Competidores españoles que figuran como organizadores de competiciones ya celebradas en las que no registraron ningún resultado propio.*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 | Sin competir | Total organizadas | Persona |
 | ---: | ---: | :--- |
@@ -15,7 +15,7 @@
 | 2 | 5 | [Francisco José Martín Laso](https://www.worldcubeassociation.org/persons/2022LASO01) |
 | 2 | 2 | [Nines Lázaro Alcázar](https://www.worldcubeassociation.org/persons/2018ALCA04) |
 | 1 | 41 | [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) |
-| 1 | 31 | [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) |
+| 1 | 32 | [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) |
 | 1 | 17 | [Alexandre Toledo Guillén](https://www.worldcubeassociation.org/persons/2005TOLE01) |
 | 1 | 14 | [Daniel Peñalver Mares](https://www.worldcubeassociation.org/persons/2022MARE04) |
 | 1 | 13 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) |
@@ -26,9 +26,9 @@
 | 1 | 10 | [Pi Sevilla Hernández](https://www.worldcubeassociation.org/persons/2013HENA01) |
 | 1 | 10 | [Santiago Borrego Verde](https://www.worldcubeassociation.org/persons/2016VERD05) |
 | 1 | 7 | [Daniel Cabezudo Fernández](https://www.worldcubeassociation.org/persons/2023FERN62) |
+| 1 | 7 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) |
 | 1 | 7 | [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) |
 | 1 | 6 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) |
-| 1 | 6 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) |
 | 1 | 6 | [Nadia Ghadban Gimeno](https://www.worldcubeassociation.org/persons/2017GIME01) |
 | 1 | 5 | [Alejandro Jiménez Hernández](https://www.worldcubeassociation.org/persons/2022HERN16) |
 | 1 | 5 | [Ana Varnhagen Osorio](https://www.worldcubeassociation.org/persons/2023OSOR03) |

@@ -1,7 +1,7 @@
 ## Mejor primer single
 
 *Nota: Mejor primer intento oficial conseguido al participar por primera vez en cada categoría (si el primer intento absoluto fue DNF/DNS, no cuenta).*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -163,8 +163,8 @@
 | 3.98 | [Angel Lorenzo Campillo](https://www.worldcubeassociation.org/persons/2022CAMP06) |
 | 4.19 | [Samuel Orellana Mateo](https://www.worldcubeassociation.org/persons/2025MATE11) |
 | 4.20 | [Gel Hernández Blanco](https://www.worldcubeassociation.org/persons/2024BLAN14) |
-| 4.69 | [Sergio Hidalgo López](https://www.worldcubeassociation.org/persons/2022LOPE08) |
 | 4.69 | [Andrés Arenas Sánchez](https://www.worldcubeassociation.org/persons/2022SANC04) |
+| 4.69 | [Sergio Hidalgo López](https://www.worldcubeassociation.org/persons/2022LOPE08) |
 | 4.73 | [Enzo Anula Cano](https://www.worldcubeassociation.org/persons/2025CANO10) |
 | 4.74 | [Sergio Cockerham](https://www.worldcubeassociation.org/persons/2023COCK03) |
 | 4.75 | [Nicolas Cano Bolado](https://www.worldcubeassociation.org/persons/2022BOLA03) |
@@ -277,10 +277,10 @@
 | 1.44 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) |
 | 1.53 | [Javier Rodríguez Domínguez](https://www.worldcubeassociation.org/persons/2011DOMA01) |
 | 1.53 | [Raúl Sancho Molinero](https://www.worldcubeassociation.org/persons/2011MOLI02) |
-| 1.61 | [Marcos Ameijeiras Moreno](https://www.worldcubeassociation.org/persons/2008MORE01) |
 | 1.61 | [Raúl Sánchez Vara](https://www.worldcubeassociation.org/persons/2010VARA02) |
-| 1.68 | [Daniel Borrajo Gutiérrez](https://www.worldcubeassociation.org/persons/2008BORR01) |
+| 1.61 | [Marcos Ameijeiras Moreno](https://www.worldcubeassociation.org/persons/2008MORE01) |
 | 1.68 | [Arnau Mora Tarragona](https://www.worldcubeassociation.org/persons/2010TARR01) |
+| 1.68 | [Daniel Borrajo Gutiérrez](https://www.worldcubeassociation.org/persons/2008BORR01) |
 | 1.71 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) |
 | 1.72 | [Álvaro García Navarro](https://www.worldcubeassociation.org/persons/2011NAVA02) |
 | 1.78 | [Helena Vela García](https://www.worldcubeassociation.org/persons/2010GARC05) |

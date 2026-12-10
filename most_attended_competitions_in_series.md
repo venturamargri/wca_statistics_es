@@ -1,36 +1,42 @@
 ## Más competiciones disputadas en una misma serie
 
 *Nota: Solo competiciones celebradas en España con resultados publicados.*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 
 ### Campeonato de España
-_Total de competiciones: 16_
+_Total de competiciones: 17_
 
 | Posición | Persona | Competiciones |
 | ---: | :--- | ---: |
-| 1 | [Pedro Luis Muñoz Yañez](https://www.worldcubeassociation.org/persons/2004LUIS03) | 14 |
-| 2 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 13 |
+| 1 | [Pedro Luis Muñoz Yañez](https://www.worldcubeassociation.org/persons/2004LUIS03) | 15 |
+| 2 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 14 |
 | 3 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | 12 |
-| 4 | [Javier Cabezuelo Sánchez](https://www.worldcubeassociation.org/persons/2007SANC01) | 11 |
-| 4 | [Jesús Masanet García](https://www.worldcubeassociation.org/persons/2004MASA01) | 11 |
-| 4 | [Pablo Aguilar Dominguez](https://www.worldcubeassociation.org/persons/2010AGUI04) | 11 |
-| 4 | [Rafael Rodriguez Santana](https://www.worldcubeassociation.org/persons/2012SANT12) | 11 |
-| 8 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) | 10 |
-| 8 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | 10 |
-| 8 | [Jorge Martín Espinosa](https://www.worldcubeassociation.org/persons/2012ESPI02) | 10 |
-| 8 | [Pau Vela García](https://www.worldcubeassociation.org/persons/2009GARC04) | 10 |
-| 8 | [Rubén Moreno Martinez](https://www.worldcubeassociation.org/persons/2013MART02) | 10 |
-| 13 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 9 |
-| 13 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 9 |
-| 13 | [Luis J. Iáñez](https://www.worldcubeassociation.org/persons/2009PARE02) | 9 |
-| 13 | [Rocío Fernández Usero](https://www.worldcubeassociation.org/persons/2014USER01) | 9 |
-| 17 | [Alberto Masó Molina](https://www.worldcubeassociation.org/persons/2011MOLI01) | 8 |
-| 17 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 8 |
-| 17 | [Guillermo Conde Gil](https://www.worldcubeassociation.org/persons/2008COND01) | 8 |
-| 17 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 8 |
-| 17 | [Marcos Ameijeiras Moreno](https://www.worldcubeassociation.org/persons/2008MORE01) | 8 |
-| 17 | [Rodrigo Pueblas Núñez](https://www.worldcubeassociation.org/persons/2014NUNE05) | 8 |
+| 3 | [Pablo Aguilar Dominguez](https://www.worldcubeassociation.org/persons/2010AGUI04) | 12 |
+| 5 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | 11 |
+| 5 | [Javier Cabezuelo Sánchez](https://www.worldcubeassociation.org/persons/2007SANC01) | 11 |
+| 5 | [Jesús Masanet García](https://www.worldcubeassociation.org/persons/2004MASA01) | 11 |
+| 5 | [Rafael Rodriguez Santana](https://www.worldcubeassociation.org/persons/2012SANT12) | 11 |
+| 5 | [Rubén Moreno Martinez](https://www.worldcubeassociation.org/persons/2013MART02) | 11 |
+| 10 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) | 10 |
+| 10 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 10 |
+| 10 | [Jorge Martín Espinosa](https://www.worldcubeassociation.org/persons/2012ESPI02) | 10 |
+| 10 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 10 |
+| 10 | [Pau Vela García](https://www.worldcubeassociation.org/persons/2009GARC04) | 10 |
+| 10 | [Rocío Fernández Usero](https://www.worldcubeassociation.org/persons/2014USER01) | 10 |
+| 16 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 9 |
+| 16 | [Guillermo Conde Gil](https://www.worldcubeassociation.org/persons/2008COND01) | 9 |
+| 16 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 9 |
+| 16 | [Luis J. Iáñez](https://www.worldcubeassociation.org/persons/2009PARE02) | 9 |
+| 20 | [Alberto Masó Molina](https://www.worldcubeassociation.org/persons/2011MOLI01) | 8 |
+| 20 | [Francisco Montañés Barbudo](https://www.worldcubeassociation.org/persons/2014BARB07) | 8 |
+| 20 | [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) | 8 |
+| 20 | [Manuel López Sheriff](https://www.worldcubeassociation.org/persons/2007LOPE01) | 8 |
+| 20 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 8 |
+| 20 | [Marcos Ameijeiras Moreno](https://www.worldcubeassociation.org/persons/2008MORE01) | 8 |
+| 20 | [Miguel Ángel González-Herrero García](https://www.worldcubeassociation.org/persons/2016GARC47) | 8 |
+| 20 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 8 |
+| 20 | [Rodrigo Pueblas Núñez](https://www.worldcubeassociation.org/persons/2014NUNE05) | 8 |
 
 ### Campeonato de Andalucía
 _Total de competiciones: 3_

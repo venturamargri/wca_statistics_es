@@ -1,7 +1,7 @@
 ## Mejor medallero por categoría
 
 *Nota: Se incluyen todas las medallas obtenidas en finales, sin importar el país donde se celebró la competición.*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -13,7 +13,7 @@
 | **63** | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 31 | 18 | 14 |
 | **51** | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 13 | 18 | 20 |
 | **50** | [Rafael Rodriguez Santana](https://www.worldcubeassociation.org/persons/2012SANT12) | 6 | 19 | 25 |
-| **45** | [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | 26 | 13 | 6 |
+| **46** | [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | 26 | 13 | 7 |
 | **44** | [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) | 10 | 19 | 15 |
 | **37** | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 8 | 14 | 15 |
 | **35** | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | 10 | 12 | 13 |
@@ -29,10 +29,10 @@
 | **61** | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 28 | 24 | 9 |
 | **59** | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 8 | 24 | 27 |
 | **42** | [Rafael Rodriguez Santana](https://www.worldcubeassociation.org/persons/2012SANT12) | 8 | 12 | 22 |
+| **39** | [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) | 25 | 9 | 5 |
 | **39** | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | 17 | 13 | 9 |
-| **38** | [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) | 24 | 9 | 5 |
 | **32** | [Miguel Ángel González-Herrero García](https://www.worldcubeassociation.org/persons/2016GARC47) | 18 | 10 | 4 |
-| **31** | [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) | 11 | 11 | 9 |
+| **31** | [Ibai Tobar Argaiz](https://www.worldcubeassociation.org/persons/2018ARGA01) | 14 | 5 | 12 |
 
 ### 4x4x4 Cube
 
@@ -47,13 +47,13 @@
 | **33** | [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) | 15 | 14 | 4 |
 | **33** | [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) | 13 | 12 | 8 |
 | **33** | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | 9 | 10 | 14 |
-| **31** | [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | 11 | 13 | 7 |
+| **32** | [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | 11 | 13 | 8 |
 
 ### 5x5x5 Cube
 
 | Total | Persona | Oro | Plata | Bronce |
 | :--: | :--- | :--: | :--: | :--: |
-| **61** | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 47 | 8 | 6 |
+| **62** | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 47 | 8 | 7 |
 | **54** | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 14 | 22 | 18 |
 | **39** | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 16 | 15 | 8 |
 | **39** | [Rafael Rodriguez Santana](https://www.worldcubeassociation.org/persons/2012SANT12) | 5 | 12 | 22 |
@@ -68,9 +68,9 @@
 
 | Total | Persona | Oro | Plata | Bronce |
 | :--: | :--- | :--: | :--: | :--: |
-| **29** | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 19 | 8 | 2 |
+| **30** | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 19 | 8 | 3 |
 | **22** | [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) | 11 | 8 | 3 |
-| **19** | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 13 | 5 | 1 |
+| **20** | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 13 | 6 | 1 |
 | **19** | [Pablo Aguilar Dominguez](https://www.worldcubeassociation.org/persons/2010AGUI04) | 11 | 4 | 4 |
 | **19** | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) | 7 | 6 | 6 |
 | **16** | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 5 | 7 | 4 |
@@ -83,10 +83,10 @@
 
 | Total | Persona | Oro | Plata | Bronce |
 | :--: | :--- | :--: | :--: | :--: |
-| **45** | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 37 | 7 | 1 |
+| **46** | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 37 | 8 | 1 |
 | **23** | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) | 5 | 14 | 4 |
 | **20** | [Pablo Aguilar Dominguez](https://www.worldcubeassociation.org/persons/2010AGUI04) | 9 | 5 | 6 |
-| **19** | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 8 | 6 | 5 |
+| **20** | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 8 | 6 | 6 |
 | **19** | [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) | 4 | 12 | 3 |
 | **18** | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | 4 | 3 | 11 |
 | **16** | [Carlos Tapp](https://www.worldcubeassociation.org/persons/2013TAPP01) | 9 | 4 | 3 |
@@ -105,7 +105,7 @@
 | **41** | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 22 | 14 | 5 |
 | **41** | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | 8 | 18 | 15 |
 | **36** | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 12 | 10 | 14 |
-| **34** | [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) | 33 | 1 | 0 |
+| **35** | [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) | 34 | 1 | 0 |
 | **33** | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | 10 | 15 | 8 |
 | **32** | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 3 | 15 | 14 |
 
@@ -151,7 +151,7 @@
 | **31** | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | 22 | 6 | 3 |
 | **31** | [Pau Vela García](https://www.worldcubeassociation.org/persons/2009GARC04) | 8 | 13 | 10 |
 | **30** | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 3 | 11 | 16 |
-| **28** | [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | 24 | 3 | 1 |
+| **29** | [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | 24 | 3 | 2 |
 | **26** | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 12 | 9 | 5 |
 
 ### Pyraminx
@@ -180,18 +180,18 @@
 | **37** | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 14 | 11 | 12 |
 | **34** | [Blanca Hidalgo Domingo](https://www.worldcubeassociation.org/persons/2022DOMI02) | 17 | 13 | 4 |
 | **28** | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | 9 | 12 | 7 |
+| **26** | [Aitor Javier Rubio Pozuelo](https://www.worldcubeassociation.org/persons/2022POZU01) | 9 | 9 | 8 |
 | **25** | [Ernesto Fernández Regueira](https://www.worldcubeassociation.org/persons/2004FERN01) | 20 | 4 | 1 |
-| **25** | [Aitor Javier Rubio Pozuelo](https://www.worldcubeassociation.org/persons/2022POZU01) | 9 | 9 | 7 |
-| **24** | [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) | 10 | 8 | 6 |
+| **24** | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | 17 | 6 | 1 |
 
 ### Skewb
 
 | Total | Persona | Oro | Plata | Bronce |
 | :--: | :--- | :--: | :--: | :--: |
-| **89** | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 65 | 14 | 10 |
-| **89** | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 53 | 25 | 11 |
+| **90** | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 65 | 15 | 10 |
+| **90** | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 53 | 25 | 12 |
 | **89** | [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) | 27 | 40 | 22 |
-| **58** | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | 49 | 5 | 4 |
+| **59** | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | 50 | 5 | 4 |
 | **58** | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 14 | 30 | 14 |
 | **56** | [Jaime Calzado Gomez](https://www.worldcubeassociation.org/persons/2018GOME06) | 31 | 18 | 7 |
 | **48** | [Julio Perugorria Lorente](https://www.worldcubeassociation.org/persons/2014LORE02) | 23 | 13 | 12 |
@@ -204,7 +204,7 @@
 | Total | Persona | Oro | Plata | Bronce |
 | :--: | :--- | :--: | :--: | :--: |
 | **63** | [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) | 34 | 19 | 10 |
-| **58** | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 41 | 12 | 5 |
+| **59** | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 41 | 13 | 5 |
 | **57** | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 12 | 28 | 17 |
 | **51** | [Oscar Sánchez Najarro](https://www.worldcubeassociation.org/persons/2017NAJA02) | 19 | 23 | 9 |
 | **50** | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 4 | 26 | 20 |
@@ -221,7 +221,7 @@
 | **41** | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 23 | 9 | 9 |
 | **30** | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | 19 | 11 | 0 |
 | **23** | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) | 8 | 8 | 7 |
-| **20** | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 14 | 5 | 1 |
+| **21** | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 14 | 5 | 2 |
 | **19** | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 9 | 6 | 4 |
 | **15** | [Diego Millán Otón](https://www.worldcubeassociation.org/persons/2012OTAN01) | 12 | 2 | 1 |
 | **13** | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 2 | 9 | 2 |
@@ -233,12 +233,12 @@
 
 | Total | Persona | Oro | Plata | Bronce |
 | :--: | :--- | :--: | :--: | :--: |
-| **22** | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 13 | 6 | 3 |
-| **13** | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 10 | 2 | 1 |
+| **23** | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 13 | 6 | 4 |
+| **14** | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 11 | 2 | 1 |
 | **13** | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 5 | 5 | 3 |
 | **6** | [Diego Millán Otón](https://www.worldcubeassociation.org/persons/2012OTAN01) | 6 | 0 | 0 |
+| **5** | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | 3 | 2 | 0 |
 | **5** | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) | 2 | 2 | 1 |
-| **4** | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | 3 | 1 | 0 |
 | **4** | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 0 | 4 | 0 |
 | **3** | [Raúl Morales Hidalgo](https://www.worldcubeassociation.org/persons/2013MORA02) | 3 | 0 | 0 |
 | **3** | [Javier Hernandez Requena](https://www.worldcubeassociation.org/persons/2012REQU01) | 2 | 0 | 1 |
@@ -252,8 +252,8 @@
 | **50** | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) | 17 | 19 | 14 |
 | **41** | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 21 | 10 | 10 |
 | **29** | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 5 | 10 | 14 |
-| **17** | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 8 | 3 | 6 |
-| **13** | [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) | 8 | 4 | 1 |
+| **18** | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 8 | 4 | 6 |
+| **14** | [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) | 8 | 4 | 2 |
 | **13** | [Asier Cardoso Sánchez](https://www.worldcubeassociation.org/persons/2009SANC06) | 7 | 5 | 1 |
 | **13** | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 2 | 6 | 5 |
 | **12** | [Javier Hernandez Requena](https://www.worldcubeassociation.org/persons/2012REQU01) | 4 | 3 | 5 |

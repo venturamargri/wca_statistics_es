@@ -1,7 +1,7 @@
 ## Más categorías distintas con oro
 
 *Nota: Competidores españoles que han ganado al menos una final en el mayor número de categorías oficiales actuales (sobre 17).*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 | Categorías | Persona | Total oros | Categorías ganadas |
 | ---: | :--- | ---: | :--- |
@@ -14,7 +14,7 @@
 | 14 / 17 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | 74 | 3x3x3 Cube, 2x2x2 Cube, 4x4x4 Cube, 5x5x5 Cube, 6x6x6 Cube, 7x7x7 Cube, 3x3x3 Blindfolded, 3x3x3 Fewest Moves, 3x3x3 One-Handed, Clock, Megaminx, Pyraminx, Skewb, Square-1 |
 | 12 / 17 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | 123 | 3x3x3 Cube, 2x2x2 Cube, 4x4x4 Cube, 5x5x5 Cube, 6x6x6 Cube, 3x3x3 Blindfolded, 3x3x3 One-Handed, Clock, Megaminx, Pyraminx, Skewb, Square-1 |
 | 12 / 17 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) | 80 | 3x3x3 Cube, 2x2x2 Cube, 4x4x4 Cube, 5x5x5 Cube, 6x6x6 Cube, 7x7x7 Cube, 3x3x3 Fewest Moves, 3x3x3 One-Handed, Clock, Megaminx, Pyraminx, Skewb |
-| 10 / 17 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | 120 | 3x3x3 Cube, 2x2x2 Cube, 4x4x4 Cube, 5x5x5 Cube, 3x3x3 Blindfolded, 3x3x3 One-Handed, Clock, Megaminx, Skewb, Square-1 |
+| 10 / 17 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | 121 | 3x3x3 Cube, 2x2x2 Cube, 4x4x4 Cube, 5x5x5 Cube, 3x3x3 Blindfolded, 3x3x3 One-Handed, Clock, Megaminx, Skewb, Square-1 |
 | 10 / 17 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 112 | 3x3x3 Cube, 2x2x2 Cube, 4x4x4 Cube, 5x5x5 Cube, 6x6x6 Cube, 3x3x3 Blindfolded, 3x3x3 Fewest Moves, 3x3x3 One-Handed, Square-1, 3x3x3 Multi-Blind |
 | 10 / 17 | [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | 49 | 3x3x3 Cube, 2x2x2 Cube, 4x4x4 Cube, 5x5x5 Cube, 6x6x6 Cube, 3x3x3 One-Handed, Clock, Megaminx, Skewb, Square-1 |
 | 9 / 17 | [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) | 82 | 3x3x3 Cube, 4x4x4 Cube, 3x3x3 Fewest Moves, 3x3x3 One-Handed, Clock, Megaminx, Pyraminx, Skewb, Square-1 |
@@ -22,7 +22,7 @@
 | 9 / 17 | [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) | 68 | 3x3x3 Cube, 2x2x2 Cube, 4x4x4 Cube, 5x5x5 Cube, 3x3x3 Blindfolded, 3x3x3 One-Handed, Square-1, 4x4x4 Blindfolded, 3x3x3 Multi-Blind |
 | 8 / 17 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | 107 | 3x3x3 Cube, 2x2x2 Cube, 4x4x4 Cube, 5x5x5 Cube, 6x6x6 Cube, 7x7x7 Cube, 3x3x3 One-Handed, Megaminx |
 | 8 / 17 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 99 | 3x3x3 Cube, 4x4x4 Cube, 5x5x5 Cube, 6x6x6 Cube, 7x7x7 Cube, 3x3x3 Blindfolded, 3x3x3 One-Handed, Megaminx |
-| 8 / 17 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | 78 | 4x4x4 Cube, 3x3x3 Blindfolded, Clock, Megaminx, Pyraminx, 4x4x4 Blindfolded, 5x5x5 Blindfolded, 3x3x3 Multi-Blind |
+| 8 / 17 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | 79 | 4x4x4 Cube, 3x3x3 Blindfolded, Clock, Megaminx, Pyraminx, 4x4x4 Blindfolded, 5x5x5 Blindfolded, 3x3x3 Multi-Blind |
 | 8 / 17 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | 57 | 6x6x6 Cube, 3x3x3 Blindfolded, 3x3x3 Fewest Moves, Clock, Pyraminx, 4x4x4 Blindfolded, 5x5x5 Blindfolded, 3x3x3 Multi-Blind |
 | 8 / 17 | [Pablo Aguilar Dominguez](https://www.worldcubeassociation.org/persons/2010AGUI04) | 55 | 3x3x3 Cube, 2x2x2 Cube, 4x4x4 Cube, 5x5x5 Cube, 6x6x6 Cube, 7x7x7 Cube, 3x3x3 Fewest Moves, 3x3x3 One-Handed |
 | 8 / 17 | [Diego Serrano Martínez](https://www.worldcubeassociation.org/persons/2016MART91) | 36 | 3x3x3 Cube, 2x2x2 Cube, 4x4x4 Cube, 5x5x5 Cube, 3x3x3 One-Handed, Megaminx, Skewb, Square-1 |
@@ -39,10 +39,10 @@
 | 7 / 17 | [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) | 14 | 2x2x2 Cube, 6x6x6 Cube, 3x3x3 Blindfolded, Clock, Megaminx, Skewb, Square-1 |
 | 6 / 17 | [Jaime Calzado Gomez](https://www.worldcubeassociation.org/persons/2018GOME06) | 76 | 3x3x3 Blindfolded, 3x3x3 Fewest Moves, Clock, Pyraminx, Skewb, Square-1 |
 | 6 / 17 | [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | 72 | 3x3x3 Cube, 2x2x2 Cube, 4x4x4 Cube, 5x5x5 Cube, 3x3x3 One-Handed, Pyraminx |
-| 6 / 17 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 65 | 3x3x3 Blindfolded, 3x3x3 Fewest Moves, Skewb, 4x4x4 Blindfolded, 5x5x5 Blindfolded, 3x3x3 Multi-Blind |
+| 6 / 17 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 66 | 3x3x3 Blindfolded, 3x3x3 Fewest Moves, Skewb, 4x4x4 Blindfolded, 5x5x5 Blindfolded, 3x3x3 Multi-Blind |
+| 6 / 17 | [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) | 41 | 3x3x3 Cube, 2x2x2 Cube, Clock, Pyraminx, Skewb, Square-1 |
 | 6 / 17 | [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) | 41 | 2x2x2 Cube, 4x4x4 Cube, 3x3x3 Fewest Moves, 3x3x3 One-Handed, Skewb, Square-1 |
-| 6 / 17 | [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) | 40 | 3x3x3 Cube, 2x2x2 Cube, Clock, Pyraminx, Skewb, Square-1 |
-| 6 / 17 | [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) | 22 | 3x3x3 Cube, 2x2x2 Cube, Clock, Pyraminx, Skewb, Square-1 |
+| 6 / 17 | [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) | 23 | 3x3x3 Cube, 2x2x2 Cube, Clock, Pyraminx, Skewb, Square-1 |
 | 6 / 17 | [Rodrigo Septién Rodríguez](https://www.worldcubeassociation.org/persons/2008SEPT01) | 21 | 3x3x3 Cube, 4x4x4 Cube, 5x5x5 Cube, 3x3x3 Fewest Moves, Pyraminx, Square-1 |
 | 5 / 17 | [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) | 25 | 4x4x4 Cube, 5x5x5 Cube, 6x6x6 Cube, 7x7x7 Cube, Megaminx |
 | 5 / 17 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 23 | 3x3x3 Blindfolded, Clock, 4x4x4 Blindfolded, 5x5x5 Blindfolded, 3x3x3 Multi-Blind |

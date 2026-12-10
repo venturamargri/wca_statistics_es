@@ -1,7 +1,7 @@
 ## Mayor racha de éxitos seguidos a ciegas
 
 *Nota: Mayor número de intentos oficiales válidos consecutivos (sin DNF; los DNS se ignoran) en cada categoría a ciegas. Mínimo 2 éxitos seguidos; se muestra la mejor racha de cada persona.*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 
 ### 3x3x3 Blindfolded
@@ -29,12 +29,11 @@
 | Racha | Persona | Inicio | Fin |
 | ---: | :--- | :--- | :--- |
 | 11 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 16&nbsp;jun&nbsp;2019 | 7&nbsp;oct&nbsp;2022 |
-| 8 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 20&nbsp;ago&nbsp;2026 | 7&nbsp;nov&nbsp;2026 (en curso) |
+| 8 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 20&nbsp;ago&nbsp;2026 | 7&nbsp;nov&nbsp;2026 |
 | 5 | [Artur Miralles Hernàndez](https://www.worldcubeassociation.org/persons/2015HERN17) | 18&nbsp;mar&nbsp;2023 | 10&nbsp;jun&nbsp;2023 |
 | 5 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 29&nbsp;jul&nbsp;2023 | 7&nbsp;oct&nbsp;2023 |
 | 4 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | 19&nbsp;nov&nbsp;2016 | 3&nbsp;dic&nbsp;2016 |
 | 4 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 29&nbsp;nov&nbsp;2024 | 6&nbsp;dic&nbsp;2024 |
-| 3 | [Ot Caminals Aleu](https://www.worldcubeassociation.org/persons/2022ALEU01) | 31&nbsp;oct&nbsp;2026 | 31&nbsp;oct&nbsp;2026 (en curso) |
 | 3 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) | 17&nbsp;nov&nbsp;2018 | 24&nbsp;nov&nbsp;2018 |
 | 3 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | 14&nbsp;jun&nbsp;2025 | 18&nbsp;oct&nbsp;2025 |
 | 3 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | 16&nbsp;jun&nbsp;2019 | 7&nbsp;oct&nbsp;2022 |
@@ -42,15 +41,16 @@
 | 3 | [Javier Hernandez Requena](https://www.worldcubeassociation.org/persons/2012REQU01) | 5&nbsp;mar&nbsp;2016 | 2&nbsp;jul&nbsp;2016 |
 | 3 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | 20&nbsp;jun&nbsp;2015 | 4&nbsp;jul&nbsp;2015 |
 | 3 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 4&nbsp;nov&nbsp;2017 | 4&nbsp;nov&nbsp;2017 |
+| 3 | [Ot Caminals Aleu](https://www.worldcubeassociation.org/persons/2022ALEU01) | 27&nbsp;dic&nbsp;2024 | 1&nbsp;feb&nbsp;2025 |
 | 3 | [Sergio Torrijos Santano](https://www.worldcubeassociation.org/persons/2013SANT13) | 1&nbsp;jul&nbsp;2017 | 1&nbsp;jul&nbsp;2017 |
 
 ### 5x5x5 Blindfolded
 
 | Racha | Persona | Inicio | Fin |
 | ---: | :--- | :--- | :--- |
+| 6 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 31&nbsp;oct&nbsp;2026 | 5&nbsp;dic&nbsp;2026 (en curso) |
+| 5 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 21&nbsp;feb&nbsp;2026 | 5&nbsp;dic&nbsp;2026 (en curso) |
 | 5 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 25&nbsp;oct&nbsp;2025 | 4&nbsp;jul&nbsp;2026 |
-| 4 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 21&nbsp;feb&nbsp;2026 | 20&nbsp;ago&nbsp;2026 (en curso) |
-| 4 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 6&nbsp;dic&nbsp;2024 | 27&nbsp;dic&nbsp;2024 |
 | 4 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 7&nbsp;oct&nbsp;2022 | 10&nbsp;dic&nbsp;2022 |
 | 3 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 6&nbsp;dic&nbsp;2024 | 15&nbsp;ago&nbsp;2025 |
 | 2 | [Ot Caminals Aleu](https://www.worldcubeassociation.org/persons/2022ALEU01) | 27&nbsp;dic&nbsp;2024 | 27&nbsp;dic&nbsp;2024 |
@@ -61,15 +61,15 @@
 | Racha | Persona | Inicio | Fin |
 | ---: | :--- | :--- | :--- |
 | 29 | [Javier Hernandez Requena](https://www.worldcubeassociation.org/persons/2012REQU01) | 26&nbsp;sep&nbsp;2014 | 11&nbsp;oct&nbsp;2019 (en curso) |
+| 25 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 7&nbsp;oct&nbsp;2023 | 5&nbsp;dic&nbsp;2026 (en curso) |
 | 25 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | 13&nbsp;oct&nbsp;2017 | 25&nbsp;may&nbsp;2019 |
-| 23 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 7&nbsp;oct&nbsp;2023 | 7&nbsp;nov&nbsp;2026 (en curso) |
 | 23 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 19&nbsp;jul&nbsp;2018 | 8&nbsp;dic&nbsp;2023 |
 | 20 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 30&nbsp;ene&nbsp;2016 | 25&nbsp;mar&nbsp;2017 |
+| 17 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 25&nbsp;jul&nbsp;2024 | 5&nbsp;dic&nbsp;2026 (en curso) |
 | 15 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 29&nbsp;jun&nbsp;2013 | 7&nbsp;oct&nbsp;2023 (en curso) |
-| 15 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 25&nbsp;jul&nbsp;2024 | 31&nbsp;oct&nbsp;2026 (en curso) |
+| 12 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | 14&nbsp;jun&nbsp;2025 | 5&nbsp;dic&nbsp;2026 (en curso) |
 | 12 | [Asier Cardoso Sánchez](https://www.worldcubeassociation.org/persons/2009SANC06) | 4&nbsp;oct&nbsp;2014 | 25&nbsp;sep&nbsp;2015 |
 | 11 | [Muxi Yan](https://www.worldcubeassociation.org/persons/2022YANM02) | 6&nbsp;abr&nbsp;2024 | 6&nbsp;dic&nbsp;2025 (en curso) |
-| 10 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | 14&nbsp;jun&nbsp;2025 | 17&nbsp;oct&nbsp;2026 (en curso) |
 | 10 | [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) | 26&nbsp;ago&nbsp;2023 | 14&nbsp;jun&nbsp;2025 |
 | 9 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) | 6&nbsp;may&nbsp;2017 | 19&nbsp;ago&nbsp;2017 |
 | 8 | [Sergio Bodega Herráiz](https://www.worldcubeassociation.org/persons/2014HERR08) | 4&nbsp;feb&nbsp;2017 | 7&nbsp;oct&nbsp;2022 (en curso) |

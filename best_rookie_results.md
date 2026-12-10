@@ -1,7 +1,7 @@
 ## Mejores marcas de rookies
 
 *Nota: Mejores singles y averages logrados por competidores españoles con menos de 366 días transcurridos desde su primera competición oficial (debut absoluto en la WCA). Se muestra la mejor marca rookie de cada persona.*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 
 ### 3x3x3 Cube - Single
@@ -134,10 +134,10 @@
 | 2:35.99 | [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01) | 308 | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025/results/all#e666_d) |
 | 2:37.54 | [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) | 364 | [Arnold Open 2017](https://www.worldcubeassociation.org/competitions/ArnoldOpen2017/results/all#e666_c) |
 | 2:41.59 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 323 | [MAD Cube Weekend 2015](https://www.worldcubeassociation.org/competitions/MADCubeWeekend2015/results/all#e666_c) |
+| 2:49.07 | [Hansian Chen Bernardini](https://www.worldcubeassociation.org/persons/2026BERN13) | 154 | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#e666_d) |
 | 2:52.12 | [Alejandro José Piguave Illescas](https://www.worldcubeassociation.org/persons/2024ILLE02) | 85 | [Margarita Burón Open 2025](https://www.worldcubeassociation.org/competitions/MargaritaBuronOpen2025/results/all#e666_c) |
 | 2:52.44 | [Jan Nilsson González](https://www.worldcubeassociation.org/persons/2023GONZ34) | 336 | [Mallorca Open 2024](https://www.worldcubeassociation.org/competitions/MallorcaOpen2024/results/all#e666_c) |
 | 2:53.81 | [Eric Costa Xiong](https://www.worldcubeassociation.org/persons/2025XION02) | 203 | [Ocaña BotijOpen 2025](https://www.worldcubeassociation.org/competitions/OcanaBotijOpen2025/results/all#e666_c) |
-| 2:55.80 | [Lía Medina Ortells](https://www.worldcubeassociation.org/persons/2022MEDI03) | 146 | [Archena Open 2022](https://www.worldcubeassociation.org/competitions/ArchenaOpen2022/results/all#e666_c) |
 
 ### 6x6x6 Cube - Average
 

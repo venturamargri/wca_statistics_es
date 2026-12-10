@@ -1,38 +1,38 @@
 ## Más competiciones cada año
 
 *Nota: Muestra los 25 competidores españoles con más competiciones cada año.*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 
 ### 2026
 
 | Competiciones | Persona |
 | ---: | :--- |
-| 30 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) |
-| 26 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) |
-| 25 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
-| 25 | [Mikel Pérez Iniesto](https://www.worldcubeassociation.org/persons/2017INIE02) |
-| 25 | [Sergio Chaparro Díaz-Cano](https://www.worldcubeassociation.org/persons/2023DIAZ45) |
-| 25 | [Víctor Tretyakov Timofeyeva](https://www.worldcubeassociation.org/persons/2023TIMO01) |
-| 24 | [Francisco Montañés Barbudo](https://www.worldcubeassociation.org/persons/2014BARB07) |
-| 24 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
-| 24 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) |
-| 24 | [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) |
-| 23 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) |
-| 23 | [Francisco Huertas Molina](https://www.worldcubeassociation.org/persons/2018MOLI03) |
-| 22 | [Rocío Fernández Usero](https://www.worldcubeassociation.org/persons/2014USER01) |
-| 22 | [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) |
-| 22 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) |
+| 31 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) |
+| 27 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) |
+| 26 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
+| 26 | [Mikel Pérez Iniesto](https://www.worldcubeassociation.org/persons/2017INIE02) |
+| 26 | [Sergio Chaparro Díaz-Cano](https://www.worldcubeassociation.org/persons/2023DIAZ45) |
+| 26 | [Víctor Tretyakov Timofeyeva](https://www.worldcubeassociation.org/persons/2023TIMO01) |
+| 25 | [Francisco Montañés Barbudo](https://www.worldcubeassociation.org/persons/2014BARB07) |
+| 25 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
+| 25 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) |
+| 25 | [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) |
+| 24 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) |
+| 24 | [Francisco Huertas Molina](https://www.worldcubeassociation.org/persons/2018MOLI03) |
+| 23 | [Rocío Fernández Usero](https://www.worldcubeassociation.org/persons/2014USER01) |
+| 23 | [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) |
+| 23 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) |
+| 23 | [Arturo Lizama Montoya](https://www.worldcubeassociation.org/persons/2022MONT30) |
+| 23 | [Javier Lizama Montoya](https://www.worldcubeassociation.org/persons/2022MONT31) |
+| 22 | [Laura Freitas Martín](https://www.worldcubeassociation.org/persons/2018MART18) |
 | 22 | [Eduardo Lucas Muñoz de Lucas](https://www.worldcubeassociation.org/persons/2022LUCA04) |
-| 22 | [Arturo Lizama Montoya](https://www.worldcubeassociation.org/persons/2022MONT30) |
-| 22 | [Javier Lizama Montoya](https://www.worldcubeassociation.org/persons/2022MONT31) |
-| 21 | [Laura Freitas Martín](https://www.worldcubeassociation.org/persons/2018MART18) |
-| 21 | [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01) |
-| 20 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) |
-| 19 | [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) |
-| 19 | [Alex Mora](https://www.worldcubeassociation.org/persons/2025MORA11) |
-| 18 | [David Sánchez Peris](https://www.worldcubeassociation.org/persons/2017PERI05) |
-| 18 | [Arturo González Medina](https://www.worldcubeassociation.org/persons/2018MEDI10) |
+| 22 | [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01) |
+| 21 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) |
+| 20 | [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) |
+| 20 | [Alex Mora](https://www.worldcubeassociation.org/persons/2025MORA11) |
+| 19 | [David Sánchez Peris](https://www.worldcubeassociation.org/persons/2017PERI05) |
+| 19 | [José Miguel Beguiristain](https://www.worldcubeassociation.org/persons/2019BEGU01) |
 
 ### 2025
 

@@ -1,7 +1,7 @@
 ## Distribución por año de debut del Top 100
 
 *Nota: Año de debut (según el WCA ID) de los 100 mejores competidores vigentes en el ranking nacional de cada una de las 17 categorías oficiales actuales (usando el formato principal WCA), ordenado de más a menos competidores.*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -11,26 +11,26 @@
 | 2023 | 16 | #11 [Alec Stromberg](https://www.worldcubeassociation.org/persons/2023STRO13) |
 | 2022 | 13 | #4 [Marisa Revaliente Ruiz](https://www.worldcubeassociation.org/persons/2022RUIZ02) |
 | 2016 | 13 | #3 [Diego Serrano Martínez](https://www.worldcubeassociation.org/persons/2016MART91) |
-| 2024 | 10 | #22 [Mikel Manterola Zarraga](https://www.worldcubeassociation.org/persons/2024ZARR01) |
+| 2024 | 10 | #23 [Mikel Manterola Zarraga](https://www.worldcubeassociation.org/persons/2024ZARR01) |
 | 2015 | 8 | #2 [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) |
-| 2018 | 7 | #19 [Álvaro González Vizuete](https://www.worldcubeassociation.org/persons/2018VIZU01) |
+| 2018 | 7 | #20 [Álvaro González Vizuete](https://www.worldcubeassociation.org/persons/2018VIZU01) |
 | 2017 | 6 | #1 [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) |
-| 2025 | 5 | #24 [Gael Galeote Flores](https://www.worldcubeassociation.org/persons/2025FLOR26) |
-| 2014 | 5 | #18 [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) |
-| 2019 | 4 | #49 [José Miguel Beguiristain](https://www.worldcubeassociation.org/persons/2019BEGU01) |
-| 2013 | 3 | #43 [Borja Perez](https://www.worldcubeassociation.org/persons/2013PERE05) |
+| 2025 | 5 | #25 [Gael Galeote Flores](https://www.worldcubeassociation.org/persons/2025FLOR26) |
+| 2014 | 5 | #19 [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) |
+| 2019 | 4 | #51 [José Miguel Beguiristain](https://www.worldcubeassociation.org/persons/2019BEGU01) |
+| 2013 | 3 | #45 [Borja Perez](https://www.worldcubeassociation.org/persons/2013PERE05) |
 | 2010 | 3 | #6 [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) |
 | 2012 | 2 | #15 [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) |
 | 2011 | 2 | #9 [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) |
-| 2021 | 1 | #50 [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) |
-| 2020 | 1 | #34 [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) |
-| 2009 | 1 | #43 [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) |
+| 2021 | 1 | #42 [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) |
+| 2020 | 1 | #35 [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) |
+| 2009 | 1 | #45 [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) |
 
 ### 2x2x2 Cube
 
 | Año de debut | Competidores | Mejor clasificado |
 | :--: | ---: | :--- |
-| 2023 | 27 | #1 [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) |
+| 2023 | 26 | #1 [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) |
 | 2022 | 14 | #5 [Marco Criado Gómez](https://www.worldcubeassociation.org/persons/2022GOME12) |
 | 2024 | 11 | #23 [José Ángel Morales Gómez](https://www.worldcubeassociation.org/persons/2024GOME54) |
 | 2016 | 10 | #9 [Miguel Ángel González-Herrero García](https://www.worldcubeassociation.org/persons/2016GARC47) |
@@ -39,11 +39,11 @@
 | 2015 | 6 | #4 [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |
 | 2011 | 4 | #34 [Daniel Cofreces Jaureguizar](https://www.worldcubeassociation.org/persons/2011COFR01) |
 | 2014 | 3 | #7 [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) |
-| 2025 | 2 | #93 [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01) |
 | 2012 | 2 | #22 [Rafael Rodriguez Santana](https://www.worldcubeassociation.org/persons/2012SANT12) |
+| 2025 | 1 | #93 [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01) |
 | 2021 | 1 | #2 [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) |
-| 2020 | 1 | #65 [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) |
-| 2019 | 1 | #58 [Pedro Sanz Rodriguez](https://www.worldcubeassociation.org/persons/2019RODR39) |
+| 2020 | 1 | #67 [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) |
+| 2019 | 1 | #59 [Pedro Sanz Rodriguez](https://www.worldcubeassociation.org/persons/2019RODR39) |
 | 2013 | 1 | #16 [Eki Gartzia González](https://www.worldcubeassociation.org/persons/2013GONZ05) |
 | 2010 | 1 | #11 [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) |
 | 2009 | 1 | #35 [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) |
@@ -53,56 +53,56 @@
 
 | Año de debut | Competidores | Mejor clasificado |
 | :--: | ---: | :--- |
-| 2023 | 15 | #4 [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) |
 | 2016 | 14 | #16 [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) |
-| 2017 | 12 | #8 [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) |
+| 2023 | 13 | #4 [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) |
+| 2017 | 13 | #8 [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) |
 | 2022 | 11 | #9 [Ángel Quintana Mota](https://www.worldcubeassociation.org/persons/2022MOTA01) |
+| 2024 | 7 | #36 [Mario Clemente Serrano](https://www.worldcubeassociation.org/persons/2024SERR09) |
 | 2015 | 7 | #2 [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) |
-| 2024 | 6 | #35 [Mario Clemente Serrano](https://www.worldcubeassociation.org/persons/2024SERR09) |
-| 2018 | 6 | #32 [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) |
+| 2018 | 6 | #33 [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) |
 | 2011 | 5 | #3 [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) |
 | 2019 | 4 | #6 [Pedro Sanz Rodriguez](https://www.worldcubeassociation.org/persons/2019RODR39) |
 | 2014 | 4 | #10 [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) |
-| 2025 | 3 | #58 [Gael Galeote Flores](https://www.worldcubeassociation.org/persons/2025FLOR26) |
+| 2025 | 3 | #51 [Gael Galeote Flores](https://www.worldcubeassociation.org/persons/2025FLOR26) |
 | 2013 | 3 | #43 [Borja Perez](https://www.worldcubeassociation.org/persons/2013PERE05) |
 | 2012 | 3 | #1 [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) |
 | 2010 | 3 | #19 [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) |
 | 2021 | 1 | #81 [Darío Pérez Melendo](https://www.worldcubeassociation.org/persons/2021PERE03) |
 | 2020 | 1 | #7 [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) |
-| 2009 | 1 | #27 [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) |
+| 2009 | 1 | #24 [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) |
 | 2008 | 1 | #72 [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) |
 
 ### 5x5x5 Cube
 
 | Año de debut | Competidores | Mejor clasificado |
 | :--: | ---: | :--- |
-| 2022 | 14 | #19 [Óscar Pérez Mengual](https://www.worldcubeassociation.org/persons/2022MENG02) |
+| 2023 | 14 | #8 [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) |
+| 2022 | 14 | #14 [Óscar Pérez Mengual](https://www.worldcubeassociation.org/persons/2022MENG02) |
 | 2016 | 14 | #11 [Marcos Aparicio Caro](https://www.worldcubeassociation.org/persons/2016CARO06) |
-| 2023 | 13 | #9 [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) |
 | 2017 | 10 | #6 [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) |
 | 2015 | 8 | #5 [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) |
-| 2018 | 6 | #21 [Marcos Plaza Nocito](https://www.worldcubeassociation.org/persons/2018NOCI01) |
-| 2024 | 5 | #18 [Mikel Manterola Zarraga](https://www.worldcubeassociation.org/persons/2024ZARR01) |
+| 2018 | 6 | #22 [Marcos Plaza Nocito](https://www.worldcubeassociation.org/persons/2018NOCI01) |
+| 2024 | 5 | #20 [Mikel Manterola Zarraga](https://www.worldcubeassociation.org/persons/2024ZARR01) |
 | 2014 | 5 | #4 [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) |
 | 2011 | 5 | #7 [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) |
 | 2019 | 4 | #2 [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) |
-| 2013 | 3 | #24 [Carlos Tapp](https://www.worldcubeassociation.org/persons/2013TAPP01) |
+| 2013 | 3 | #25 [Carlos Tapp](https://www.worldcubeassociation.org/persons/2013TAPP01) |
 | 2012 | 3 | #1 [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) |
-| 2010 | 3 | #20 [Pablo Aguilar Dominguez](https://www.worldcubeassociation.org/persons/2010AGUI04) |
-| 2025 | 2 | #89 [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01) |
-| 2008 | 2 | #42 [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) |
-| 2021 | 1 | #95 [Darío Pérez Melendo](https://www.worldcubeassociation.org/persons/2021PERE03) |
+| 2010 | 3 | #21 [Pablo Aguilar Dominguez](https://www.worldcubeassociation.org/persons/2010AGUI04) |
+| 2008 | 2 | #43 [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) |
+| 2025 | 1 | #90 [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01) |
+| 2021 | 1 | #96 [Darío Pérez Melendo](https://www.worldcubeassociation.org/persons/2021PERE03) |
 | 2020 | 1 | #3 [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) |
-| 2009 | 1 | #45 [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) |
+| 2009 | 1 | #46 [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) |
 
 ### 6x6x6 Cube
 
 | Año de debut | Competidores | Mejor clasificado |
 | :--: | ---: | :--- |
-| 2016 | 16 | #9 [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) |
-| 2017 | 13 | #6 [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) |
+| 2016 | 15 | #10 [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) |
+| 2022 | 13 | #7 [Óscar Pérez Mengual](https://www.worldcubeassociation.org/persons/2022MENG02) |
 | 2023 | 12 | #4 [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) |
-| 2022 | 12 | #10 [Óscar Pérez Mengual](https://www.worldcubeassociation.org/persons/2022MENG02) |
+| 2017 | 12 | #5 [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) |
 | 2018 | 7 | #21 [Marcos Plaza Nocito](https://www.worldcubeassociation.org/persons/2018NOCI01) |
 | 2015 | 7 | #16 [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |
 | 2019 | 5 | #3 [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) |
@@ -111,59 +111,59 @@
 | 2011 | 4 | #22 [Daniel Cofreces Jaureguizar](https://www.worldcubeassociation.org/persons/2011COFR01) |
 | 2012 | 3 | #1 [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) |
 | 2010 | 3 | #11 [Pablo Aguilar Dominguez](https://www.worldcubeassociation.org/persons/2010AGUI04) |
+| 2025 | 2 | #38 [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01) |
 | 2021 | 2 | #76 [Pau Carbonell](https://www.worldcubeassociation.org/persons/2021CARB01) |
-| 2013 | 2 | #7 [Carlos Tapp](https://www.worldcubeassociation.org/persons/2013TAPP01) |
+| 2013 | 2 | #8 [Carlos Tapp](https://www.worldcubeassociation.org/persons/2013TAPP01) |
 | 2008 | 2 | #19 [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) |
-| 2025 | 1 | #37 [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01) |
-| 2020 | 1 | #5 [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) |
+| 2020 | 1 | #6 [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) |
 | 2009 | 1 | #61 [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) |
 
 ### 7x7x7 Cube
 
 | Año de debut | Competidores | Mejor clasificado |
 | :--: | ---: | :--- |
-| 2016 | 15 | #10 [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) |
-| 2017 | 12 | #7 [Daniel Rodríguez Espinosa](https://www.worldcubeassociation.org/persons/2017ESPI14) |
-| 2022 | 11 | #11 [Óscar Pérez Mengual](https://www.worldcubeassociation.org/persons/2022MENG02) |
+| 2016 | 15 | #11 [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) |
+| 2017 | 12 | #8 [Daniel Rodríguez Espinosa](https://www.worldcubeassociation.org/persons/2017ESPI14) |
+| 2022 | 11 | #10 [Óscar Pérez Mengual](https://www.worldcubeassociation.org/persons/2022MENG02) |
 | 2023 | 10 | #6 [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) |
 | 2015 | 8 | #15 [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
 | 2018 | 7 | #19 [Marcos Plaza Nocito](https://www.worldcubeassociation.org/persons/2018NOCI01) |
 | 2019 | 6 | #3 [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) |
 | 2024 | 5 | #16 [Mikel Manterola Zarraga](https://www.worldcubeassociation.org/persons/2024ZARR01) |
-| 2011 | 5 | #31 [Daniel Cofreces Jaureguizar](https://www.worldcubeassociation.org/persons/2011COFR01) |
+| 2011 | 5 | #21 [Daniel Cofreces Jaureguizar](https://www.worldcubeassociation.org/persons/2011COFR01) |
 | 2014 | 4 | #1 [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) |
-| 2013 | 3 | #4 [Carlos Tapp](https://www.worldcubeassociation.org/persons/2013TAPP01) |
+| 2013 | 3 | #5 [Carlos Tapp](https://www.worldcubeassociation.org/persons/2013TAPP01) |
 | 2012 | 3 | #2 [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) |
 | 2010 | 3 | #13 [Pablo Aguilar Dominguez](https://www.worldcubeassociation.org/persons/2010AGUI04) |
 | 2021 | 2 | #55 [Darío Pérez Melendo](https://www.worldcubeassociation.org/persons/2021PERE03) |
 | 2008 | 2 | #20 [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) |
 | 2026 | 1 | #64 [Ismael Gómez Castillo](https://www.worldcubeassociation.org/persons/2026CAST11) |
 | 2025 | 1 | #39 [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01) |
-| 2020 | 1 | #5 [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) |
+| 2020 | 1 | #4 [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) |
 | 2009 | 1 | #84 [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) |
 
 ### 3x3x3 Blindfolded
 
 | Año de debut | Competidores | Mejor clasificado |
 | :--: | ---: | :--- |
-| 2022 | 13 | #3 [Alejandro Jiménez Hernández](https://www.worldcubeassociation.org/persons/2022HERN16) |
-| 2023 | 10 | #7 [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) |
-| 2016 | 9 | #1 [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) |
+| 2022 | 14 | #3 [Alejandro Jiménez Hernández](https://www.worldcubeassociation.org/persons/2022HERN16) |
+| 2023 | 9 | #6 [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) |
 | 2018 | 8 | #4 [Jorge Rodón Leiva](https://www.worldcubeassociation.org/persons/2018LEIV03) |
+| 2016 | 8 | #1 [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) |
 | 2014 | 8 | #2 [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) |
-| 2013 | 6 | #37 [Victor Sanchez Redondo](https://www.worldcubeassociation.org/persons/2013REDO01) |
+| 2024 | 6 | #19 [Vidal Perea Cívico](https://www.worldcubeassociation.org/persons/2024CIVI01) |
+| 2013 | 6 | #39 [Victor Sanchez Redondo](https://www.worldcubeassociation.org/persons/2013REDO01) |
 | 2010 | 6 | #10 [Lucas Benito Rolando](https://www.worldcubeassociation.org/persons/2010BENI02) |
-| 2024 | 5 | #25 [Vidal Perea Cívico](https://www.worldcubeassociation.org/persons/2024CIVI01) |
-| 2015 | 5 | #6 [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
+| 2015 | 5 | #7 [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
 | 2008 | 5 | #16 [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) |
-| 2017 | 4 | #54 [Iago González Carballo](https://www.worldcubeassociation.org/persons/2017CARB01) |
-| 2011 | 4 | #24 [Jorge Castillo Matas](https://www.worldcubeassociation.org/persons/2011MATA01) |
+| 2017 | 4 | #56 [Iago González Carballo](https://www.worldcubeassociation.org/persons/2017CARB01) |
+| 2011 | 4 | #26 [Jorge Castillo Matas](https://www.worldcubeassociation.org/persons/2011MATA01) |
 | 2009 | 4 | #11 [Asier Cardoso Sánchez](https://www.worldcubeassociation.org/persons/2009SANC06) |
-| 2019 | 3 | #62 [Mario Lino Valencia](https://www.worldcubeassociation.org/persons/2019VALE18) |
-| 2012 | 3 | #20 [Blai Solernou Lòpez](https://www.worldcubeassociation.org/persons/2012LAPE01) |
-| 2007 | 3 | #30 [Manuel López Sheriff](https://www.worldcubeassociation.org/persons/2007LOPE01) |
-| 2025 | 2 | #58 [Diego Sanz Fernández-Regatillo](https://www.worldcubeassociation.org/persons/2025FERN42) |
-| 2005 | 1 | #83 [Carlos Angosto Hernández](https://www.worldcubeassociation.org/persons/2005ANGO01) |
+| 2019 | 3 | #63 [Mario Lino Valencia](https://www.worldcubeassociation.org/persons/2019VALE18) |
+| 2012 | 3 | #21 [Blai Solernou Lòpez](https://www.worldcubeassociation.org/persons/2012LAPE01) |
+| 2007 | 3 | #31 [Manuel López Sheriff](https://www.worldcubeassociation.org/persons/2007LOPE01) |
+| 2025 | 2 | #59 [Diego Sanz Fernández-Regatillo](https://www.worldcubeassociation.org/persons/2025FERN42) |
+| 2005 | 1 | #85 [Carlos Angosto Hernández](https://www.worldcubeassociation.org/persons/2005ANGO01) |
 
 ### 3x3x3 Fewest Moves
 
@@ -198,38 +198,38 @@
 | 2016 | 14 | #5 [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) |
 | 2022 | 12 | #36 [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) |
 | 2018 | 8 | #2 [Álvaro González Vizuete](https://www.worldcubeassociation.org/persons/2018VIZU01) |
+| 2024 | 7 | #1 [Mikel Manterola Zarraga](https://www.worldcubeassociation.org/persons/2024ZARR01) |
 | 2015 | 7 | #3 [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) |
-| 2024 | 6 | #1 [Mikel Manterola Zarraga](https://www.worldcubeassociation.org/persons/2024ZARR01) |
 | 2017 | 6 | #11 [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) |
 | 2014 | 6 | #16 [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) |
 | 2011 | 5 | #14 [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) |
-| 2013 | 4 | #10 [Borja Perez](https://www.worldcubeassociation.org/persons/2013PERE05) |
 | 2025 | 3 | #12 [Gael Galeote Flores](https://www.worldcubeassociation.org/persons/2025FLOR26) |
+| 2013 | 3 | #10 [Borja Perez](https://www.worldcubeassociation.org/persons/2013PERE05) |
 | 2012 | 2 | #41 [Rafael Rodriguez Santana](https://www.worldcubeassociation.org/persons/2012SANT12) |
 | 2010 | 2 | #4 [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) |
-| 2009 | 2 | #27 [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) |
+| 2009 | 2 | #28 [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) |
 | 2008 | 2 | #53 [Jorge Morata Carrasco](https://www.worldcubeassociation.org/persons/2008MORA02) |
-| 2007 | 2 | #91 [Nico Kupfer](https://www.worldcubeassociation.org/persons/2007KUPF01) |
+| 2007 | 2 | #93 [Nico Kupfer](https://www.worldcubeassociation.org/persons/2007KUPF01) |
 | 2020 | 1 | #50 [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) |
-| 2019 | 1 | #68 [José Miguel Beguiristain](https://www.worldcubeassociation.org/persons/2019BEGU01) |
+| 2019 | 1 | #70 [José Miguel Beguiristain](https://www.worldcubeassociation.org/persons/2019BEGU01) |
 
 ### Clock
 
 | Año de debut | Competidores | Mejor clasificado |
 | :--: | ---: | :--- |
 | 2023 | 26 | #1 [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) |
-| 2022 | 20 | #4 [Aitor Javier Rubio Pozuelo](https://www.worldcubeassociation.org/persons/2022POZU01) |
+| 2022 | 20 | #4 [Rodrigo Delgado Martínez](https://www.worldcubeassociation.org/persons/2022MART63) |
 | 2024 | 13 | #7 [Lucía González Garcia-Moya](https://www.worldcubeassociation.org/persons/2024GARC06) |
-| 2016 | 7 | #16 [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) |
-| 2025 | 6 | #11 [Alex Mora](https://www.worldcubeassociation.org/persons/2025MORA11) |
+| 2025 | 7 | #11 [Alex Mora](https://www.worldcubeassociation.org/persons/2025MORA11) |
+| 2016 | 7 | #17 [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) |
 | 2018 | 6 | #12 [Jaime Calzado Gomez](https://www.worldcubeassociation.org/persons/2018GOME06) |
 | 2019 | 5 | #43 [Marc Serra Torres](https://www.worldcubeassociation.org/persons/2019TORR29) |
 | 2017 | 5 | #19 [Raúl Serrano Martínez](https://www.worldcubeassociation.org/persons/2017MART16) |
 | 2015 | 3 | #36 [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |
 | 2009 | 3 | #44 [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) |
-| 2008 | 2 | #90 [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) |
+| 2008 | 2 | #91 [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) |
 | 2014 | 1 | #40 [Daniel Ortega Pastor](https://www.worldcubeassociation.org/persons/2014PAST03) |
-| 2012 | 1 | #88 [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) |
+| 2012 | 1 | #89 [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) |
 | 2010 | 1 | #28 [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) |
 | 2004 | 1 | #81 [Ernesto Fernández Regueira](https://www.worldcubeassociation.org/persons/2004FERN01) |
 
@@ -246,14 +246,14 @@
 | 2015 | 7 | #13 [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |
 | 2019 | 6 | #20 [Quirze Ricart i Besalú](https://www.worldcubeassociation.org/persons/2019BESA01) |
 | 2014 | 4 | #14 [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) |
-| 2011 | 4 | #31 [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) |
-| 2025 | 3 | #32 [Alex Mora](https://www.worldcubeassociation.org/persons/2025MORA11) |
+| 2011 | 4 | #32 [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) |
+| 2025 | 3 | #28 [Alex Mora](https://www.worldcubeassociation.org/persons/2025MORA11) |
 | 2012 | 3 | #6 [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) |
 | 2008 | 2 | #76 [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) |
 | 2021 | 1 | #52 [Darío Pérez Melendo](https://www.worldcubeassociation.org/persons/2021PERE03) |
 | 2020 | 1 | #2 [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) |
 | 2013 | 1 | #56 [Mar Gallego Vicente](https://www.worldcubeassociation.org/persons/2013VICE01) |
-| 2010 | 1 | #33 [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) |
+| 2010 | 1 | #34 [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) |
 | 2009 | 1 | #46 [Pau Vela García](https://www.worldcubeassociation.org/persons/2009GARC04) |
 | 2005 | 1 | #87 [Alexandre Toledo Guillén](https://www.worldcubeassociation.org/persons/2005TOLE01) |
 
@@ -264,20 +264,20 @@
 | 2023 | 27 | #3 [Asier Prieto Manzarraga](https://www.worldcubeassociation.org/persons/2023MANZ03) |
 | 2022 | 14 | #1 [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) |
 | 2016 | 10 | #3 [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) |
-| 2024 | 8 | #9 [Darío Ramírez Pino](https://www.worldcubeassociation.org/persons/2024PINO01) |
-| 2018 | 7 | #9 [Héctor Haro Guerrero](https://www.worldcubeassociation.org/persons/2018GUER09) |
-| 2017 | 7 | #25 [Mikel Pérez Iniesto](https://www.worldcubeassociation.org/persons/2017INIE02) |
-| 2015 | 7 | #18 [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |
-| 2025 | 3 | #57 [David Berenjeno Gonzalez](https://www.worldcubeassociation.org/persons/2025GONZ01) |
-| 2014 | 3 | #62 [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) |
-| 2020 | 2 | #45 [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) |
+| 2024 | 8 | #10 [Darío Ramírez Pino](https://www.worldcubeassociation.org/persons/2024PINO01) |
+| 2018 | 7 | #10 [Héctor Haro Guerrero](https://www.worldcubeassociation.org/persons/2018GUER09) |
+| 2017 | 7 | #27 [Mikel Pérez Iniesto](https://www.worldcubeassociation.org/persons/2017INIE02) |
+| 2015 | 7 | #20 [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |
+| 2025 | 3 | #58 [David Berenjeno Gonzalez](https://www.worldcubeassociation.org/persons/2025GONZ01) |
+| 2014 | 3 | #63 [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) |
+| 2020 | 2 | #47 [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) |
 | 2019 | 2 | #15 [Aurelio Sanchez Jimenez](https://www.worldcubeassociation.org/persons/2019JIME10) |
-| 2012 | 2 | #51 [Jorge Martín Espinosa](https://www.worldcubeassociation.org/persons/2012ESPI02) |
+| 2012 | 2 | #52 [Jorge Martín Espinosa](https://www.worldcubeassociation.org/persons/2012ESPI02) |
 | 2011 | 2 | #39 [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) |
-| 2010 | 2 | #56 [Gonzalo Orellana Barrasa](https://www.worldcubeassociation.org/persons/2010OREL02) |
+| 2010 | 2 | #57 [Gonzalo Orellana Barrasa](https://www.worldcubeassociation.org/persons/2010OREL02) |
 | 2021 | 1 | #2 [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) |
 | 2013 | 1 | #96 [Adrián Martínez Macías](https://www.worldcubeassociation.org/persons/2013MACI01) |
-| 2009 | 1 | #51 [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) |
+| 2009 | 1 | #52 [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) |
 | 2008 | 1 | #91 [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) |
 
 ### Skewb
@@ -288,7 +288,7 @@
 | 2022 | 15 | #31 [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) |
 | 2017 | 12 | #6 [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) |
 | 2016 | 12 | #8 [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) |
-| 2024 | 10 | #13 [Santiago Arias Ferreiro](https://www.worldcubeassociation.org/persons/2024FERR09) |
+| 2024 | 11 | #13 [Santiago Arias Ferreiro](https://www.worldcubeassociation.org/persons/2024FERR09) |
 | 2015 | 9 | #4 [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |
 | 2014 | 6 | #5 [Julio Perugorria Lorente](https://www.worldcubeassociation.org/persons/2014LORE02) |
 | 2019 | 4 | #59 [Alejandro Martín López](https://www.worldcubeassociation.org/persons/2019LOPE30) |
@@ -306,7 +306,7 @@
 | :--: | ---: | :--- |
 | 2023 | 20 | #6 [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) |
 | 2016 | 15 | #11 [Javier López Fernández](https://www.worldcubeassociation.org/persons/2016FERN07) |
-| 2022 | 14 | #2 [Samuel María Liñares](https://www.worldcubeassociation.org/persons/2022LINA04) |
+| 2022 | 14 | #1 [Samuel María Liñares](https://www.worldcubeassociation.org/persons/2022LINA04) |
 | 2024 | 9 | #4 [Arnau López García](https://www.worldcubeassociation.org/persons/2024GARC49) |
 | 2018 | 9 | #10 [Alejandro Soriano Compta](https://www.worldcubeassociation.org/persons/2018SORI06) |
 | 2017 | 7 | #3 [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) |
@@ -315,9 +315,9 @@
 | 2019 | 3 | #57 [José Miguel Beguiristain](https://www.worldcubeassociation.org/persons/2019BEGU01) |
 | 2014 | 3 | #19 [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) |
 | 2025 | 2 | #32 [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01) |
-| 2013 | 2 | #77 [Mar Gallego Vicente](https://www.worldcubeassociation.org/persons/2013VICE01) |
+| 2013 | 2 | #78 [Mar Gallego Vicente](https://www.worldcubeassociation.org/persons/2013VICE01) |
 | 2012 | 2 | #63 [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) |
-| 2010 | 2 | #1 [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) |
+| 2010 | 2 | #2 [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) |
 | 2026 | 1 | #59 [Ismael Gómez Castillo](https://www.worldcubeassociation.org/persons/2026CAST11) |
 | 2021 | 1 | #53 [Darío Pérez Melendo](https://www.worldcubeassociation.org/persons/2021PERE03) |
 | 2009 | 1 | #14 [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) |
@@ -348,15 +348,15 @@
 | Año de debut | Competidores | Mejor clasificado |
 | :--: | ---: | :--- |
 | 2023 | 4 | #1 [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) |
-| 2014 | 4 | #7 [Rodrigo Pueblas Núñez](https://www.worldcubeassociation.org/persons/2014NUNE05) |
-| 2013 | 4 | #11 [Sergio Torrijos Santano](https://www.worldcubeassociation.org/persons/2013SANT13) |
-| 2022 | 3 | #11 [Ot Caminals Aleu](https://www.worldcubeassociation.org/persons/2022ALEU01) |
-| 2018 | 3 | #5 [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) |
-| 2015 | 3 | #3 [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
-| 2016 | 2 | #2 [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) |
+| 2014 | 4 | #8 [Rodrigo Pueblas Núñez](https://www.worldcubeassociation.org/persons/2014NUNE05) |
+| 2013 | 4 | #12 [Sergio Torrijos Santano](https://www.worldcubeassociation.org/persons/2013SANT13) |
+| 2022 | 3 | #7 [Ot Caminals Aleu](https://www.worldcubeassociation.org/persons/2022ALEU01) |
+| 2018 | 3 | #6 [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) |
+| 2015 | 3 | #4 [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
+| 2016 | 2 | #2 [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) |
 | 2012 | 2 | #23 [Diego Millán Otón](https://www.worldcubeassociation.org/persons/2012OTAN01) |
-| 2008 | 2 | #8 [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) |
-| 2024 | 1 | #6 [Vidal Perea Cívico](https://www.worldcubeassociation.org/persons/2024CIVI01) |
+| 2008 | 2 | #9 [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) |
+| 2024 | 1 | #5 [Vidal Perea Cívico](https://www.worldcubeassociation.org/persons/2024CIVI01) |
 | 2009 | 1 | #26 [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) |
 
 ### 3x3x3 Multi-Blind
@@ -364,7 +364,7 @@
 | Año de debut | Competidores | Mejor clasificado |
 | :--: | ---: | :--- |
 | 2023 | 12 | #3 [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) |
-| 2022 | 9 | #18 [Marco Criado Gómez](https://www.worldcubeassociation.org/persons/2022GOME12) |
+| 2022 | 9 | #17 [Marco Criado Gómez](https://www.worldcubeassociation.org/persons/2022GOME12) |
 | 2010 | 9 | #16 [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) |
 | 2018 | 8 | #7 [Laura Freitas Martín](https://www.worldcubeassociation.org/persons/2018MART18) |
 | 2015 | 8 | #5 [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |

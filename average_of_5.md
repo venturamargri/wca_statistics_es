@@ -1,7 +1,7 @@
 ## Average de 5
 
 *Nota: Se consideran 5 intentos oficiales consecutivos. Solo se incluyen competidores del top 200 nacional en single.*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -39,7 +39,7 @@
 | Ao5 | Persona | Tiempos |
 | ---: | :--- | :--- |
 | 24.51 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | 24.69, 21.71, 34.49, 25.32, 23.51 |
-| 25.66 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 25.87, 22.32, 26.39, 27.49, 24.71 |
+| 25.46 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 31.20, 24.28, 25.16, 26.13, 25.10 |
 | 26.68 | [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | 27.11, 28.56, 24.37, 29.21, 23.93 |
 | 27.53 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | 34.90, 24.62, 26.51, 28.00, 28.09 |
 | 28.02 | [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) | 26.94, 28.35, 28.33, 37.25, 27.37 |
@@ -73,11 +73,11 @@
 | 1:31.39 | [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) | 1:27.14, 1:34.08, 1:32.94, 1:35.41, 1:26.15 |
 | 1:39.24 | [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) | 1:34.47, 1:44.49, 2:34.60, 1:29.77, 1:38.75 |
 | 1:39.37 | [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | 1:31.86, 1:48.70, 1:49.18, 1:32.51, 1:36.91 |
-| 1:43.43 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 1:53.60, 1:45.03, 1:43.48, 1:39.57, 1:41.79 |
+| 1:39.94 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 1:50.53, 1:36.44, 1:39.32, 1:33.64, 1:44.05 |
+| 1:45.87 | [Óscar Pérez Mengual](https://www.worldcubeassociation.org/persons/2022MENG02) | 1:49.46, 1:54.97, 1:44.41, 1:43.75, 1:37.48 |
 | 1:46.62 | [Carlos Tapp](https://www.worldcubeassociation.org/persons/2013TAPP01) | 1:42.46, 1:49.88, 1:47.53, 1:55.19, 1:42.35 |
 | 1:48.33 | [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) | 1:48.77, 1:45.93, 1:52.64, 1:50.29, 1:45.64 |
 | 1:50.38 | [José Miguel Beguiristain](https://www.worldcubeassociation.org/persons/2019BEGU01) | 1:51.12, 1:54.59, 1:46.69, 1:53.25, 1:46.77 |
-| 1:50.99 | [Óscar Pérez Mengual](https://www.worldcubeassociation.org/persons/2022MENG02) | 1:48.62, 2:05.26, 1:43.11, 1:54.88, 1:49.46 |
 
 ### 7x7x7 Cube
 
@@ -86,13 +86,13 @@
 | 2:05.69 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 2:00.23, 2:07.80, 2:15.25, 2:03.88, 2:05.38 |
 | 2:14.27 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 2:22.05, 2:12.30, 2:12.65, 2:14.50, 2:15.65 |
 | 2:18.66 | [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) | 2:19.54, 2:16.08, 2:34.30, 2:17.41, 2:19.03 |
+| 2:25.06 | [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) | 2:25.76, 2:41.75, 2:31.04, 2:17.91, 2:18.39 |
 | 2:25.36 | [Carlos Tapp](https://www.worldcubeassociation.org/persons/2013TAPP01) | 2:31.60, 2:22.00, 2:12.71, 2:40.45, 2:22.48 |
-| 2:28.60 | [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) | 2:25.86, 2:24.29, 2:35.65, 2:36.38, 2:18.34 |
 | 2:37.67 | [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | 2:46.33, 2:31.35, 2:35.34, 2:50.62, 2:28.76 |
 | 2:42.83 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 2:38.15, 2:47.92, 2:52.03, 2:33.76, 2:42.42 |
 | 2:44.68 | [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) | 2:43.28, 2:47.72, 2:43.05, 2:57.57, 2:41.40 |
 | 2:46.04 | [Daniel Rodríguez Espinosa](https://www.worldcubeassociation.org/persons/2017ESPI14) | 2:53.24, 2:40.21, 2:36.51, 4:02.37, 2:44.66 |
-| 2:48.87 | [José Miguel Beguiristain](https://www.worldcubeassociation.org/persons/2019BEGU01) | 2:52.17, 2:50.43, 2:44.99, 2:35.77, 2:51.18 |
+| 2:46.55 | [Óscar Pérez Mengual](https://www.worldcubeassociation.org/persons/2022MENG02) | 2:58.59, 2:40.13, 2:43.24, 2:56.27, 2:31.12 |
 
 ### 3x3x3 Blindfolded
 
@@ -137,7 +137,7 @@
 | 12.49 | [Pablo Aguilar Dominguez](https://www.worldcubeassociation.org/persons/2010AGUI04) | 13.32, 15.48, 9.45, 12.98, 11.18 |
 | 12.64 | [Marcos Juan López Barberá](https://www.worldcubeassociation.org/persons/2023BARB18) | 14.02, 13.57, 11.17, 11.36, 12.99 |
 | 12.83 | [Vidal Perea Cívico](https://www.worldcubeassociation.org/persons/2024CIVI01) | 12.52, 12.79, 13.17, 19.62, 12.05 |
-| 13.04 | [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) | 13.51, 15.13, 12.60, 12.17, 13.01 |
+| 12.97 | [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) | 13.03, 12.43, 13.08, 15.31, 12.81 |
 
 ### Megaminx
 
@@ -145,13 +145,13 @@
 | ---: | :--- | :--- |
 | 30.17 | [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | 31.27, 27.95, 35.67, 30.48, 28.77 |
 | 32.67 | [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) | 30.14, 31.89, 36.62, 35.33, 30.79 |
-| 35.20 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 32.91, 42.98, 35.83, 36.18, 33.58 |
+| 34.50 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 34.74, 36.18, 32.57, 34.91, 33.86 |
 | 35.49 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | 35.70, 37.23, 34.29, 35.46, 35.30 |
 | 35.70 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 39.35, 33.50, 32.74, 44.78, 34.25 |
 | 40.49 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 40.51, 43.95, 40.85, 40.11, 39.49 |
 | 40.67 | [Diego Garcia Pino](https://www.worldcubeassociation.org/persons/2022PINO01) | 36.87, 43.01, 40.35, 45.81, 38.64 |
 | 45.14 | [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) | 46.24, 42.73, 49.17, 44.57, 44.61 |
-| 46.12 | [Hugo Barjollo Morales](https://www.worldcubeassociation.org/persons/2024MORA08) | 44.73, 48.91, 51.19, 41.09, 44.73 |
+| 46.11 | [Hugo Barjollo Morales](https://www.worldcubeassociation.org/persons/2024MORA08) | 52.07, 45.25, 45.80, 47.28, 41.37 |
 | 46.25 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 53.75, 39.13, 41.69, 51.07, 46.00 |
 
 ### Pyraminx
@@ -164,9 +164,9 @@
 | 1.67 | [Asier Prieto Manzarraga](https://www.worldcubeassociation.org/persons/2023MANZ03) | 1.44, 1.77, 1.74, 4.67, 1.51 |
 | 1.79 | [Oriol Mas Alarcón](https://www.worldcubeassociation.org/persons/2023ALAR04) | 1.73, 1.93, 2.64, 1.51, 1.70 |
 | 1.81 | [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) | 1.48, 4.45, 1.62, 1.78, 2.02 |
+| 2.02 | [Lucas Campaniello González](https://www.worldcubeassociation.org/persons/2023GONZ90) | 1.83, 2.06, 1.99, 2.57, 2.01 |
 | 2.03 | [Aleix Foguet](https://www.worldcubeassociation.org/persons/2023FOGU01) | 4.77, 1.52, 1.53, 2.63, 1.94 |
 | 2.10 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 1.70, 2.73, 2.09, 2.42, 1.79 |
-| 2.11 | [Lucas Campaniello González](https://www.worldcubeassociation.org/persons/2023GONZ90) | 2.52, 1.68, 1.71, 4.07, 2.11 |
 | 2.11 | [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) | 2.14, 1.86, 2.35, 1.99, 2.19 |
 
 ### Clock
@@ -177,10 +177,10 @@
 | 2.84 | [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) | 2.86, 9.14, 2.30, 3.02, 2.63 |
 | 2.85 | [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) | 4.16, 1.99, 3.03, 2.70, 2.81 |
 | 3.33 | [Aitor Javier Rubio Pozuelo](https://www.worldcubeassociation.org/persons/2022POZU01) | 3.17, 3.39, 3.54, 3.43, 2.76 |
+| 3.34 | [Rodrigo Delgado Martínez](https://www.worldcubeassociation.org/persons/2022MART63) | 3.31, 2.84, 3.76, 7.47, 2.94 |
 | 3.71 | [Marcos Caballero Marsilla](https://www.worldcubeassociation.org/persons/2023MARS33) | 3.60, 9.98, 3.26, 4.28, 3.12 |
 | 3.74 | [Aleix Foguet](https://www.worldcubeassociation.org/persons/2023FOGU01) | 3.86, 3.40, DNF, 3.23, 3.95 |
 | 3.77 | [Francisco Javier García Góngora](https://www.worldcubeassociation.org/persons/2023GONG04) | 3.20, 3.70, DNF, 3.68, 3.94 |
-| 3.77 | [Rodrigo Delgado Martínez](https://www.worldcubeassociation.org/persons/2022MART63) | DNF, 3.82, 3.34, 3.44, 4.06 |
 | 3.93 | [Lucía González Garcia-Moya](https://www.worldcubeassociation.org/persons/2024GARC06) | 4.23, 4.39, 3.27, 4.28, 3.04 |
 | 3.95 | [Alex Mora](https://www.worldcubeassociation.org/persons/2025MORA11) | 3.14, 3.45, 5.88, 4.48, 3.91 |
 
@@ -203,8 +203,8 @@
 
 | Ao5 | Persona | Tiempos |
 | ---: | :--- | :--- |
-| 6.96 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 7.47, 6.26, 10.18, 5.56, 7.16 |
-| 7.14 | [Samuel María Liñares](https://www.worldcubeassociation.org/persons/2022LINA04) | 7.28, 7.50, 5.81, 9.59, 6.65 |
+| 6.88 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 12.21, 6.98, 6.34, 7.20, 6.45 |
+| 7.11 | [Samuel María Liñares](https://www.worldcubeassociation.org/persons/2022LINA04) | 6.05, 8.45, 7.34, 6.92, 7.08 |
 | 7.62 | [Arnau López García](https://www.worldcubeassociation.org/persons/2024GARC49) | 10.94, 6.70, 6.78, 8.28, 7.80 |
 | 8.03 | [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) | 7.78, 6.84, 10.36, 7.84, 8.47 |
 | 8.03 | [Oscar Sánchez Najarro](https://www.worldcubeassociation.org/persons/2017NAJA02) | 7.29, 8.62, 9.10, 6.45, 8.17 |
@@ -233,7 +233,7 @@
 
 | Ao5 | Persona | Tiempos |
 | ---: | :--- | :--- |
-| 7:43.28 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | DNF, 7:41.86, 6:30.26, 8:57.72, 4:55.20 |
+| 7:18.32 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 9:21.07, 6:28.84, 7:15.36, 8:10.77, 6:05.65 |
 | 24:19.33 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | DNF, 22:49.00, 22:12.00, 27:30.00, 22:39.00 |
 
 ### 3x3x3 With Feet

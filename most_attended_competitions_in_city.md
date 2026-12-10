@@ -1,7 +1,7 @@
 ## Más competiciones disputadas en una ciudad
 
 *Nota: Solo incluye competidores españoles y competiciones en España con resultados publicados.*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 
 ### Madrid
@@ -3208,6 +3208,42 @@ _Total competitions: 2_
 | [Ibai Nabarro Oyarzabal](https://www.worldcubeassociation.org/persons/2017OYAR02) | 1 |
 | [Ekaitz Rey González](https://www.worldcubeassociation.org/persons/2017GONZ50) | 1 |
 
+### Barakaldo, Bizkaia
+_Total competitions: 2_
+
+| Persona | Competiciones |
+| :--- | ---: |
+| [Izan Pozo Fernández](https://www.worldcubeassociation.org/persons/2026FERN06) | 2 |
+| [Ainhoa Sáez de Langarica Cordero](https://www.worldcubeassociation.org/persons/2026CORD01) | 2 |
+| [Gabriel de la Torre Agudo](https://www.worldcubeassociation.org/persons/2026AGUD02) | 2 |
+| [Uhaitz Nava](https://www.worldcubeassociation.org/persons/2025NAVA04) | 2 |
+| [Martina López de Biñaspre Jaureguibeitia](https://www.worldcubeassociation.org/persons/2025JAUR01) | 2 |
+| [Ekain Mosteiro Moreno](https://www.worldcubeassociation.org/persons/2024MORE43) | 2 |
+| [Peio López de Biñaspre Jaureguibeitia](https://www.worldcubeassociation.org/persons/2024JAUR02) | 2 |
+| [David Rosado De La Dehesa](https://www.worldcubeassociation.org/persons/2024DEHE01) | 2 |
+| [Ekai Arco Ceballos](https://www.worldcubeassociation.org/persons/2024CEBA01) | 2 |
+| [Alain Casas García del Valle](https://www.worldcubeassociation.org/persons/2023VALL06) | 2 |
+| [Asier Prieto Manzarraga](https://www.worldcubeassociation.org/persons/2023MANZ03) | 2 |
+| [Roberto Gastón Gervasini Lois](https://www.worldcubeassociation.org/persons/2023LOIS02) | 2 |
+| [Óscar Gervasini Lois](https://www.worldcubeassociation.org/persons/2023LOIS01) | 2 |
+| [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) | 2 |
+| [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 2 |
+| [Jorge Orrite De Alba](https://www.worldcubeassociation.org/persons/2015ORRI01) | 2 |
+| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 2 |
+| [Agus Wals](https://www.worldcubeassociation.org/persons/2016WALS01) | 2 |
+| [Ekaitz Rey González](https://www.worldcubeassociation.org/persons/2017GONZ50) | 2 |
+| [José Miguel Beguiristain](https://www.worldcubeassociation.org/persons/2019BEGU01) | 2 |
+| [Peio Calonge Aurtenetxe](https://www.worldcubeassociation.org/persons/2019CALO01) | 2 |
+| [Irene Rábago Bagüés](https://www.worldcubeassociation.org/persons/2022BAGU01) | 2 |
+| [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | 2 |
+| [Gabriel Rasines Rodríguez](https://www.worldcubeassociation.org/persons/2022RODR52) | 2 |
+| [Peru Iturriaga Arana](https://www.worldcubeassociation.org/persons/2023ARAN03) | 2 |
+| [Oier Murillo Díez](https://www.worldcubeassociation.org/persons/2023DIEZ01) | 2 |
+| [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | 2 |
+| [Vidal Perea Cívico](https://www.worldcubeassociation.org/persons/2024CIVI01) | 1 |
+| [Santiago Serrano Cernadas](https://www.worldcubeassociation.org/persons/2024CERN02) | 1 |
+| [Laia Malleiro Cellitti](https://www.worldcubeassociation.org/persons/2024CELL01) | 1 |
+
 ### Sant Boi de Llobregat, Barcelona
 _Total competitions: 2_
 
@@ -3559,42 +3595,6 @@ _Total competitions: 2_
 | [Laura Martínez Escribano](https://www.worldcubeassociation.org/persons/2025ESCR01) | 1 |
 | [Enrique Larriviere Teruel](https://www.worldcubeassociation.org/persons/2024TERU01) | 1 |
 
-### El Prat de Llobregat, Barcelona
-_Total competitions: 2_
-
-| Persona | Competiciones |
-| :--- | ---: |
-| [Josep Pedragosa Feliu](https://www.worldcubeassociation.org/persons/2022FELI06) | 2 |
-| [Karim Heljam Casanova](https://www.worldcubeassociation.org/persons/2022CASA01) | 2 |
-| [Sergi Reig Quiroga](https://www.worldcubeassociation.org/persons/2019QUIR01) | 2 |
-| [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) | 2 |
-| [Miquel Sánchez Najarro](https://www.worldcubeassociation.org/persons/2018NAJA04) | 2 |
-| [Ivan Ros Godia](https://www.worldcubeassociation.org/persons/2018GODI01) | 2 |
-| [Oscar Sánchez Najarro](https://www.worldcubeassociation.org/persons/2017NAJA02) | 2 |
-| [Erik Subirats](https://www.worldcubeassociation.org/persons/2016SUBI01) | 2 |
-| [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) | 2 |
-| [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) | 2 |
-| [Àlex Domingo Risco](https://www.worldcubeassociation.org/persons/2015RISC01) | 2 |
-| [Artur Miralles Hernàndez](https://www.worldcubeassociation.org/persons/2015HERN17) | 2 |
-| [Laura Tarrés Gimeno](https://www.worldcubeassociation.org/persons/2015GIME02) | 2 |
-| [Marcos Ameijeiras Moreno](https://www.worldcubeassociation.org/persons/2008MORE01) | 2 |
-| [Pau Vela García](https://www.worldcubeassociation.org/persons/2009GARC04) | 2 |
-| [Abril Núñez Molas](https://www.worldcubeassociation.org/persons/2022MOLA03) | 1 |
-| [Joel Casanova Soto](https://www.worldcubeassociation.org/persons/2022SOTO09) | 1 |
-| [Sofía Deza Treyster](https://www.worldcubeassociation.org/persons/2022TREY01) | 1 |
-| [Daniel Ortega Pastor](https://www.worldcubeassociation.org/persons/2014PAST03) | 1 |
-| [Diego García Martínez](https://www.worldcubeassociation.org/persons/2015MART35) | 1 |
-| [Joan Manuel Ciurlizza López-Caparrós](https://www.worldcubeassociation.org/persons/2020LOPE03) | 1 |
-| [Martí Esquerda Amézcua](https://www.worldcubeassociation.org/persons/2022AMEZ01) | 1 |
-| [Adrià Arcos](https://www.worldcubeassociation.org/persons/2022ARCO01) | 1 |
-| [Carla Domingo Buisán](https://www.worldcubeassociation.org/persons/2022BUIS01) | 1 |
-| [Alberto Pisa Ibarz](https://www.worldcubeassociation.org/persons/2022IBAR02) | 1 |
-| [Jose Granados Jiménez](https://www.worldcubeassociation.org/persons/2022JIME05) | 1 |
-| [Óscar Pérez Mengual](https://www.worldcubeassociation.org/persons/2022MENG02) | 1 |
-| [Oriol Mas Alarcón](https://www.worldcubeassociation.org/persons/2023ALAR04) | 1 |
-| [Xavier Sola Baena](https://www.worldcubeassociation.org/persons/2023BAEN01) | 1 |
-| [Fran León Blanco](https://www.worldcubeassociation.org/persons/2023BLAN05) | 1 |
-
 ### Leganés, Madrid
 _Total competitions: 2_
 
@@ -3630,6 +3630,42 @@ _Total competitions: 2_
 | [Pablo Corral Villa](https://www.worldcubeassociation.org/persons/2022VILL11) | 1 |
 | [Pablo Cano Barrajón](https://www.worldcubeassociation.org/persons/2023BARR20) | 1 |
 | [Lucas Campaniello González](https://www.worldcubeassociation.org/persons/2023GONZ90) | 1 |
+
+### El Prat de Llobregat, Barcelona
+_Total competitions: 2_
+
+| Persona | Competiciones |
+| :--- | ---: |
+| [Josep Pedragosa Feliu](https://www.worldcubeassociation.org/persons/2022FELI06) | 2 |
+| [Karim Heljam Casanova](https://www.worldcubeassociation.org/persons/2022CASA01) | 2 |
+| [Sergi Reig Quiroga](https://www.worldcubeassociation.org/persons/2019QUIR01) | 2 |
+| [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) | 2 |
+| [Miquel Sánchez Najarro](https://www.worldcubeassociation.org/persons/2018NAJA04) | 2 |
+| [Ivan Ros Godia](https://www.worldcubeassociation.org/persons/2018GODI01) | 2 |
+| [Oscar Sánchez Najarro](https://www.worldcubeassociation.org/persons/2017NAJA02) | 2 |
+| [Erik Subirats](https://www.worldcubeassociation.org/persons/2016SUBI01) | 2 |
+| [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) | 2 |
+| [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) | 2 |
+| [Àlex Domingo Risco](https://www.worldcubeassociation.org/persons/2015RISC01) | 2 |
+| [Artur Miralles Hernàndez](https://www.worldcubeassociation.org/persons/2015HERN17) | 2 |
+| [Laura Tarrés Gimeno](https://www.worldcubeassociation.org/persons/2015GIME02) | 2 |
+| [Marcos Ameijeiras Moreno](https://www.worldcubeassociation.org/persons/2008MORE01) | 2 |
+| [Pau Vela García](https://www.worldcubeassociation.org/persons/2009GARC04) | 2 |
+| [Abril Núñez Molas](https://www.worldcubeassociation.org/persons/2022MOLA03) | 1 |
+| [Joel Casanova Soto](https://www.worldcubeassociation.org/persons/2022SOTO09) | 1 |
+| [Sofía Deza Treyster](https://www.worldcubeassociation.org/persons/2022TREY01) | 1 |
+| [Daniel Ortega Pastor](https://www.worldcubeassociation.org/persons/2014PAST03) | 1 |
+| [Diego García Martínez](https://www.worldcubeassociation.org/persons/2015MART35) | 1 |
+| [Joan Manuel Ciurlizza López-Caparrós](https://www.worldcubeassociation.org/persons/2020LOPE03) | 1 |
+| [Martí Esquerda Amézcua](https://www.worldcubeassociation.org/persons/2022AMEZ01) | 1 |
+| [Adrià Arcos](https://www.worldcubeassociation.org/persons/2022ARCO01) | 1 |
+| [Carla Domingo Buisán](https://www.worldcubeassociation.org/persons/2022BUIS01) | 1 |
+| [Alberto Pisa Ibarz](https://www.worldcubeassociation.org/persons/2022IBAR02) | 1 |
+| [Jose Granados Jiménez](https://www.worldcubeassociation.org/persons/2022JIME05) | 1 |
+| [Óscar Pérez Mengual](https://www.worldcubeassociation.org/persons/2022MENG02) | 1 |
+| [Oriol Mas Alarcón](https://www.worldcubeassociation.org/persons/2023ALAR04) | 1 |
+| [Xavier Sola Baena](https://www.worldcubeassociation.org/persons/2023BAEN01) | 1 |
+| [Fran León Blanco](https://www.worldcubeassociation.org/persons/2023BLAN05) | 1 |
 
 ### Canet d'en Berenguer, Valencia
 _Total competitions: 2_
@@ -3739,42 +3775,6 @@ _Total competitions: 2_
 | [Amaia de Pablo](https://www.worldcubeassociation.org/persons/2012PABL01) | 1 |
 | [Izen Martínez Gutiérrez](https://www.worldcubeassociation.org/persons/2019GUTI08) | 1 |
 
-### Palencia
-_Total competitions: 1_
-
-| Persona | Competiciones |
-| :--- | ---: |
-| [Santiago Borrego Verde](https://www.worldcubeassociation.org/persons/2016VERD05) | 1 |
-| [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) | 1 |
-| [María Ángeles García Franco](https://www.worldcubeassociation.org/persons/2018FRAN17) | 1 |
-| [Bryant Borrego Alvarado](https://www.worldcubeassociation.org/persons/2019ALVA14) | 1 |
-| [Alejandro Jiménez Hernández](https://www.worldcubeassociation.org/persons/2022HERN16) | 1 |
-| [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | 1 |
-| [Samuel María Liñares](https://www.worldcubeassociation.org/persons/2022LINA04) | 1 |
-| [Irene Fraile Menéndez](https://www.worldcubeassociation.org/persons/2022MENE02) | 1 |
-| [Rodrigo de la Fuente Pelayo](https://www.worldcubeassociation.org/persons/2022PELA02) | 1 |
-| [Ero Domínguez Domínguez](https://www.worldcubeassociation.org/persons/2023DOMI12) | 1 |
-| [Daniel Olmedo Fraile](https://www.worldcubeassociation.org/persons/2023FRAI01) | 1 |
-| [Sergio Álvarez González](https://www.worldcubeassociation.org/persons/2023GONZ74) | 1 |
-| [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | 1 |
-| [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) | 1 |
-| [Óscar Gervasini Lois](https://www.worldcubeassociation.org/persons/2023LOIS01) | 1 |
-| [Jon Larruzea Marijuan](https://www.worldcubeassociation.org/persons/2023MARI07) | 1 |
-| [Pablo Fraile Menendez](https://www.worldcubeassociation.org/persons/2023MENE01) | 1 |
-| [Diego Rodríguez Villafañe](https://www.worldcubeassociation.org/persons/2023VILL80) | 1 |
-| [David Rosado De La Dehesa](https://www.worldcubeassociation.org/persons/2024DEHE01) | 1 |
-| [Naiara Gervasini Ramos](https://www.worldcubeassociation.org/persons/2024RAMO25) | 1 |
-| [Adrián Goncalves Romero](https://www.worldcubeassociation.org/persons/2024ROME25) | 1 |
-| [Adrián Velasco Álvarez](https://www.worldcubeassociation.org/persons/2025ALVA16) | 1 |
-| [Izaro Larrea Astiz](https://www.worldcubeassociation.org/persons/2025ASTI02) | 1 |
-| [Eduardo Sánchez Gómez](https://www.worldcubeassociation.org/persons/2025GOME06) | 1 |
-| [Guillermo Sánchez Gómez](https://www.worldcubeassociation.org/persons/2025GOME21) | 1 |
-| [Ismael Pérez Herrero](https://www.worldcubeassociation.org/persons/2025HERR07) | 1 |
-| [Leonardo De Bernardi Alonso](https://www.worldcubeassociation.org/persons/2026ALON01) | 1 |
-| [Alonso Velasco Álvarez](https://www.worldcubeassociation.org/persons/2026ALVA02) | 1 |
-| [Héctor García Carrera](https://www.worldcubeassociation.org/persons/2026CARR05) | 1 |
-| [Ainhoa Sáez de Langarica Cordero](https://www.worldcubeassociation.org/persons/2026CORD01) | 1 |
-
 ### Aspe, Alicante
 _Total competitions: 1_
 
@@ -3795,6 +3795,25 @@ _Total competitions: 1_
 | [Carlos Tapp](https://www.worldcubeassociation.org/persons/2013TAPP01) | 1 |
 | [Daniel Moreno Valero](https://www.worldcubeassociation.org/persons/2013VALE01) | 1 |
 | [Antonio López Valero](https://www.worldcubeassociation.org/persons/2013VALE04) | 1 |
+
+### Arrigorriaga, Bizkaia
+_Total competitions: 1_
+
+| Persona | Competiciones |
+| :--- | ---: |
+| [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 1 |
+| [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) | 1 |
+| [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 1 |
+| [Maider Arce López de Ipiña](https://www.worldcubeassociation.org/persons/2015ARCE04) | 1 |
+| [Jorge Orrite De Alba](https://www.worldcubeassociation.org/persons/2015ORRI01) | 1 |
+| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 1 |
+| [Agus Wals](https://www.worldcubeassociation.org/persons/2016WALS01) | 1 |
+| [Asier González Santocildes](https://www.worldcubeassociation.org/persons/2017GONZ24) | 1 |
+| [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) | 1 |
+| [Amaia Zabalza Garcia](https://www.worldcubeassociation.org/persons/2022GARC03) | 1 |
+| [Jon Alberdi Garde](https://www.worldcubeassociation.org/persons/2022GARD01) | 1 |
+| [Astrid Gómez Martin](https://www.worldcubeassociation.org/persons/2022MART26) | 1 |
+| [Gabriel Rasines Rodríguez](https://www.worldcubeassociation.org/persons/2022RODR52) | 1 |
 
 ### Orihuela, Alicante
 _Total competitions: 1_
@@ -3832,24 +3851,41 @@ _Total competitions: 1_
 | [Bruno Carrasco Bustamante](https://www.worldcubeassociation.org/persons/2024BUST09) | 1 |
 | [Adrián Camps](https://www.worldcubeassociation.org/persons/2024CAMP25) | 1 |
 
-### Arrigorriaga, Bizkaia
+### Piera, Barcelona
 _Total competitions: 1_
 
 | Persona | Competiciones |
 | :--- | ---: |
-| [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 1 |
-| [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) | 1 |
+| [Pau Vela García](https://www.worldcubeassociation.org/persons/2009GARC04) | 1 |
+| [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | 1 |
+| [Sergi Sabat](https://www.worldcubeassociation.org/persons/2010SABA01) | 1 |
+| [Daniel Cofreces Jaureguizar](https://www.worldcubeassociation.org/persons/2011COFR01) | 1 |
+| [Rafael Rodriguez Santana](https://www.worldcubeassociation.org/persons/2012SANT12) | 1 |
+| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 1 |
+| [David Ruscalleda Gómez](https://www.worldcubeassociation.org/persons/2013GOME02) | 1 |
+| [Sergio Torrijos Santano](https://www.worldcubeassociation.org/persons/2013SANT13) | 1 |
 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 1 |
-| [Maider Arce López de Ipiña](https://www.worldcubeassociation.org/persons/2015ARCE04) | 1 |
-| [Jorge Orrite De Alba](https://www.worldcubeassociation.org/persons/2015ORRI01) | 1 |
-| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 1 |
-| [Agus Wals](https://www.worldcubeassociation.org/persons/2016WALS01) | 1 |
-| [Asier González Santocildes](https://www.worldcubeassociation.org/persons/2017GONZ24) | 1 |
-| [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) | 1 |
-| [Amaia Zabalza Garcia](https://www.worldcubeassociation.org/persons/2022GARC03) | 1 |
-| [Jon Alberdi Garde](https://www.worldcubeassociation.org/persons/2022GARD01) | 1 |
-| [Astrid Gómez Martin](https://www.worldcubeassociation.org/persons/2022MART26) | 1 |
-| [Gabriel Rasines Rodríguez](https://www.worldcubeassociation.org/persons/2022RODR52) | 1 |
+| [Daniel Ortega Pastor](https://www.worldcubeassociation.org/persons/2014PAST03) | 1 |
+| [Laura Tarrés Gimeno](https://www.worldcubeassociation.org/persons/2015GIME02) | 1 |
+| [Artur Miralles Hernàndez](https://www.worldcubeassociation.org/persons/2015HERN17) | 1 |
+| [Àlex Domingo Risco](https://www.worldcubeassociation.org/persons/2015RISC01) | 1 |
+| [Alberto Romero Fernández](https://www.worldcubeassociation.org/persons/2015ROME03) | 1 |
+| [Pol González Sierras](https://www.worldcubeassociation.org/persons/2015SIER01) | 1 |
+| [Miguel Sánchez Escribano](https://www.worldcubeassociation.org/persons/2016ESCR01) | 1 |
+| [Juan González](https://www.worldcubeassociation.org/persons/2016GONZ38) | 1 |
+| [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) | 1 |
+| [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) | 1 |
+| [Javier Atienza Rodriguez](https://www.worldcubeassociation.org/persons/2016RODR48) | 1 |
+| [Erik Subirats](https://www.worldcubeassociation.org/persons/2016SUBI01) | 1 |
+| [Xènia Subirats](https://www.worldcubeassociation.org/persons/2016SUBI02) | 1 |
+| [Izan Gil Cánovas](https://www.worldcubeassociation.org/persons/2017CANO01) | 1 |
+| [Nadia Ghadban Gimeno](https://www.worldcubeassociation.org/persons/2017GIME01) | 1 |
+| [Oscar Sánchez Najarro](https://www.worldcubeassociation.org/persons/2017NAJA02) | 1 |
+| [Sofía Guerrero Neto](https://www.worldcubeassociation.org/persons/2017NETO02) | 1 |
+| [Judith Frank Arnaldo](https://www.worldcubeassociation.org/persons/2018ARNA01) | 1 |
+| [Ivan Ros Godia](https://www.worldcubeassociation.org/persons/2018GODI01) | 1 |
+| [Quirze Ricart i Besalú](https://www.worldcubeassociation.org/persons/2019BESA01) | 1 |
+| [Andrea Magro Canas](https://www.worldcubeassociation.org/persons/2019CANA02) | 1 |
 
 ### Lalín, Galicia
 _Total competitions: 1_
@@ -3994,42 +4030,6 @@ _Total competitions: 1_
 | [Enrique Olmedo Gómez](https://www.worldcubeassociation.org/persons/2026GOME30) | 1 |
 | [Izan Pradanos Hiniesta](https://www.worldcubeassociation.org/persons/2026HINI01) | 1 |
 | [Adrian Rey Jaramillo](https://www.worldcubeassociation.org/persons/2026JARA09) | 1 |
-
-### Piera, Barcelona
-_Total competitions: 1_
-
-| Persona | Competiciones |
-| :--- | ---: |
-| [Pau Vela García](https://www.worldcubeassociation.org/persons/2009GARC04) | 1 |
-| [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | 1 |
-| [Sergi Sabat](https://www.worldcubeassociation.org/persons/2010SABA01) | 1 |
-| [Daniel Cofreces Jaureguizar](https://www.worldcubeassociation.org/persons/2011COFR01) | 1 |
-| [Rafael Rodriguez Santana](https://www.worldcubeassociation.org/persons/2012SANT12) | 1 |
-| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 1 |
-| [David Ruscalleda Gómez](https://www.worldcubeassociation.org/persons/2013GOME02) | 1 |
-| [Sergio Torrijos Santano](https://www.worldcubeassociation.org/persons/2013SANT13) | 1 |
-| [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 1 |
-| [Daniel Ortega Pastor](https://www.worldcubeassociation.org/persons/2014PAST03) | 1 |
-| [Laura Tarrés Gimeno](https://www.worldcubeassociation.org/persons/2015GIME02) | 1 |
-| [Artur Miralles Hernàndez](https://www.worldcubeassociation.org/persons/2015HERN17) | 1 |
-| [Àlex Domingo Risco](https://www.worldcubeassociation.org/persons/2015RISC01) | 1 |
-| [Alberto Romero Fernández](https://www.worldcubeassociation.org/persons/2015ROME03) | 1 |
-| [Pol González Sierras](https://www.worldcubeassociation.org/persons/2015SIER01) | 1 |
-| [Miguel Sánchez Escribano](https://www.worldcubeassociation.org/persons/2016ESCR01) | 1 |
-| [Juan González](https://www.worldcubeassociation.org/persons/2016GONZ38) | 1 |
-| [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) | 1 |
-| [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) | 1 |
-| [Javier Atienza Rodriguez](https://www.worldcubeassociation.org/persons/2016RODR48) | 1 |
-| [Erik Subirats](https://www.worldcubeassociation.org/persons/2016SUBI01) | 1 |
-| [Xènia Subirats](https://www.worldcubeassociation.org/persons/2016SUBI02) | 1 |
-| [Izan Gil Cánovas](https://www.worldcubeassociation.org/persons/2017CANO01) | 1 |
-| [Nadia Ghadban Gimeno](https://www.worldcubeassociation.org/persons/2017GIME01) | 1 |
-| [Oscar Sánchez Najarro](https://www.worldcubeassociation.org/persons/2017NAJA02) | 1 |
-| [Sofía Guerrero Neto](https://www.worldcubeassociation.org/persons/2017NETO02) | 1 |
-| [Judith Frank Arnaldo](https://www.worldcubeassociation.org/persons/2018ARNA01) | 1 |
-| [Ivan Ros Godia](https://www.worldcubeassociation.org/persons/2018GODI01) | 1 |
-| [Quirze Ricart i Besalú](https://www.worldcubeassociation.org/persons/2019BESA01) | 1 |
-| [Andrea Magro Canas](https://www.worldcubeassociation.org/persons/2019CANA02) | 1 |
 
 ### Puerto Real, Cádiz
 _Total competitions: 1_
@@ -6198,6 +6198,42 @@ _Total competitions: 1_
 | [Samuel Nieto Cela](https://www.worldcubeassociation.org/persons/2026CELA01) | 1 |
 | [Abel Cabezudo Fernández](https://www.worldcubeassociation.org/persons/2026FERN01) | 1 |
 
+### Palencia
+_Total competitions: 1_
+
+| Persona | Competiciones |
+| :--- | ---: |
+| [Santiago Borrego Verde](https://www.worldcubeassociation.org/persons/2016VERD05) | 1 |
+| [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) | 1 |
+| [María Ángeles García Franco](https://www.worldcubeassociation.org/persons/2018FRAN17) | 1 |
+| [Bryant Borrego Alvarado](https://www.worldcubeassociation.org/persons/2019ALVA14) | 1 |
+| [Alejandro Jiménez Hernández](https://www.worldcubeassociation.org/persons/2022HERN16) | 1 |
+| [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | 1 |
+| [Samuel María Liñares](https://www.worldcubeassociation.org/persons/2022LINA04) | 1 |
+| [Irene Fraile Menéndez](https://www.worldcubeassociation.org/persons/2022MENE02) | 1 |
+| [Rodrigo de la Fuente Pelayo](https://www.worldcubeassociation.org/persons/2022PELA02) | 1 |
+| [Ero Domínguez Domínguez](https://www.worldcubeassociation.org/persons/2023DOMI12) | 1 |
+| [Daniel Olmedo Fraile](https://www.worldcubeassociation.org/persons/2023FRAI01) | 1 |
+| [Sergio Álvarez González](https://www.worldcubeassociation.org/persons/2023GONZ74) | 1 |
+| [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | 1 |
+| [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) | 1 |
+| [Óscar Gervasini Lois](https://www.worldcubeassociation.org/persons/2023LOIS01) | 1 |
+| [Jon Larruzea Marijuan](https://www.worldcubeassociation.org/persons/2023MARI07) | 1 |
+| [Pablo Fraile Menendez](https://www.worldcubeassociation.org/persons/2023MENE01) | 1 |
+| [Diego Rodríguez Villafañe](https://www.worldcubeassociation.org/persons/2023VILL80) | 1 |
+| [David Rosado De La Dehesa](https://www.worldcubeassociation.org/persons/2024DEHE01) | 1 |
+| [Naiara Gervasini Ramos](https://www.worldcubeassociation.org/persons/2024RAMO25) | 1 |
+| [Adrián Goncalves Romero](https://www.worldcubeassociation.org/persons/2024ROME25) | 1 |
+| [Adrián Velasco Álvarez](https://www.worldcubeassociation.org/persons/2025ALVA16) | 1 |
+| [Izaro Larrea Astiz](https://www.worldcubeassociation.org/persons/2025ASTI02) | 1 |
+| [Eduardo Sánchez Gómez](https://www.worldcubeassociation.org/persons/2025GOME06) | 1 |
+| [Guillermo Sánchez Gómez](https://www.worldcubeassociation.org/persons/2025GOME21) | 1 |
+| [Ismael Pérez Herrero](https://www.worldcubeassociation.org/persons/2025HERR07) | 1 |
+| [Leonardo De Bernardi Alonso](https://www.worldcubeassociation.org/persons/2026ALON01) | 1 |
+| [Alonso Velasco Álvarez](https://www.worldcubeassociation.org/persons/2026ALVA02) | 1 |
+| [Héctor García Carrera](https://www.worldcubeassociation.org/persons/2026CARR05) | 1 |
+| [Ainhoa Sáez de Langarica Cordero](https://www.worldcubeassociation.org/persons/2026CORD01) | 1 |
+
 ### Vall d'Uixó
 _Total competitions: 1_
 
@@ -6269,42 +6305,6 @@ _Total competitions: 1_
 | [Rafael Alejandro Bernabe](https://www.worldcubeassociation.org/persons/2023BERN15) | 1 |
 | [Andrey Chernov](https://www.worldcubeassociation.org/persons/2023CHER02) | 1 |
 | [Jose Antonio Pérez Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ23) | 1 |
-
-### Barakaldo, Bizkaia
-_Total competitions: 1_
-
-| Persona | Competiciones |
-| :--- | ---: |
-| [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 1 |
-| [Jorge Orrite De Alba](https://www.worldcubeassociation.org/persons/2015ORRI01) | 1 |
-| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 1 |
-| [Agus Wals](https://www.worldcubeassociation.org/persons/2016WALS01) | 1 |
-| [Ekaitz Rey González](https://www.worldcubeassociation.org/persons/2017GONZ50) | 1 |
-| [José Miguel Beguiristain](https://www.worldcubeassociation.org/persons/2019BEGU01) | 1 |
-| [Peio Calonge Aurtenetxe](https://www.worldcubeassociation.org/persons/2019CALO01) | 1 |
-| [Irene Rábago Bagüés](https://www.worldcubeassociation.org/persons/2022BAGU01) | 1 |
-| [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | 1 |
-| [Gabriel Rasines Rodríguez](https://www.worldcubeassociation.org/persons/2022RODR52) | 1 |
-| [Peru Iturriaga Arana](https://www.worldcubeassociation.org/persons/2023ARAN03) | 1 |
-| [Oier Murillo Díez](https://www.worldcubeassociation.org/persons/2023DIEZ01) | 1 |
-| [Iñigo López Elorriaga](https://www.worldcubeassociation.org/persons/2023ELOR01) | 1 |
-| [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | 1 |
-| [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) | 1 |
-| [Óscar Gervasini Lois](https://www.worldcubeassociation.org/persons/2023LOIS01) | 1 |
-| [Roberto Gastón Gervasini Lois](https://www.worldcubeassociation.org/persons/2023LOIS02) | 1 |
-| [Asier Prieto Manzarraga](https://www.worldcubeassociation.org/persons/2023MANZ03) | 1 |
-| [Alain Casas García del Valle](https://www.worldcubeassociation.org/persons/2023VALL06) | 1 |
-| [Ekai Arco Ceballos](https://www.worldcubeassociation.org/persons/2024CEBA01) | 1 |
-| [David Rosado De La Dehesa](https://www.worldcubeassociation.org/persons/2024DEHE01) | 1 |
-| [Peio López de Biñaspre Jaureguibeitia](https://www.worldcubeassociation.org/persons/2024JAUR02) | 1 |
-| [Ander Rodríguez Martín](https://www.worldcubeassociation.org/persons/2024MART23) | 1 |
-| [Ekain Mosteiro Moreno](https://www.worldcubeassociation.org/persons/2024MORE43) | 1 |
-| [Martina López de Biñaspre Jaureguibeitia](https://www.worldcubeassociation.org/persons/2025JAUR01) | 1 |
-| [Uhaitz Nava](https://www.worldcubeassociation.org/persons/2025NAVA04) | 1 |
-| [Gabriel de la Torre Agudo](https://www.worldcubeassociation.org/persons/2026AGUD02) | 1 |
-| [Miguel Ibeas Agudo](https://www.worldcubeassociation.org/persons/2026AGUD05) | 1 |
-| [Ainhoa Sáez de Langarica Cordero](https://www.worldcubeassociation.org/persons/2026CORD01) | 1 |
-| [Izan Pozo Fernández](https://www.worldcubeassociation.org/persons/2026FERN06) | 1 |
 
 ### Moratalla
 _Total competitions: 1_

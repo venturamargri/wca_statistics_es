@@ -1,7 +1,7 @@
 ## Más comunidades autónomas distintas con podios
 
 *Nota: Competidores españoles que han conseguido al menos un podio oficial en más comunidades o ciudades autónomas distintas de España.*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 | Persona | Comunidades | Comunidades autónomas |
 | :--- | ---: | :--- |
@@ -35,18 +35,19 @@
 | [Pau Vela García](https://www.worldcubeassociation.org/persons/2009GARC04) | 9 | Andalucía, Aragón, Cataluña, Comunidad Foral de Navarra, Comunidad de Madrid, Comunitat Valenciana, Illes Balears, País Vasco, Región de Murcia |
 | [Adrián Martínez Macías](https://www.worldcubeassociation.org/persons/2013MACI01) | 8 | Andalucía, Aragón, Canarias, Castilla-La Mancha, Comunidad Foral de Navarra, Comunidad de Madrid, País Vasco, Región de Murcia |
 | [Alejandro Riveiro Rodríguez](https://www.worldcubeassociation.org/persons/2008RODR01) | 8 | Cataluña, Comunidad Foral de Navarra, Comunidad de Madrid, Comunitat Valenciana, Galicia, País Vasco, Principado de Asturias, Región de Murcia |
+| [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | 8 | Andalucía, Castilla-La Mancha, Cataluña, Comunidad Foral de Navarra, Comunidad de Madrid, Comunitat Valenciana, País Vasco, Región de Murcia |
 | [Daniel Ortega Pastor](https://www.worldcubeassociation.org/persons/2014PAST03) | 8 | Andalucía, Canarias, Castilla-La Mancha, Cataluña, Comunidad de Madrid, Comunitat Valenciana, Galicia, La Rioja |
 | [Ernesto Fernández Regueira](https://www.worldcubeassociation.org/persons/2004FERN01) | 8 | Andalucía, Aragón, Cataluña, Comunidad de Madrid, Comunitat Valenciana, Galicia, País Vasco, Región de Murcia |
 | [Héctor Haro Guerrero](https://www.worldcubeassociation.org/persons/2018GUER09) | 8 | Cantabria, Castilla y León, Castilla-La Mancha, Cataluña, Comunidad Foral de Navarra, Comunidad de Madrid, Galicia, País Vasco |
 | [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) | 8 | Andalucía, Castilla-La Mancha, Cataluña, Comunidad de Madrid, Comunitat Valenciana, Galicia, País Vasco, Región de Murcia |
 | [Javier Cabezuelo Sánchez](https://www.worldcubeassociation.org/persons/2007SANC01) | 8 | Andalucía, Castilla-La Mancha, Cataluña, Comunidad Foral de Navarra, Comunidad de Madrid, Comunitat Valenciana, País Vasco, Región de Murcia |
+| [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 8 | Andalucía, Castilla-La Mancha, Cataluña, Comunidad Foral de Navarra, Comunidad de Madrid, Illes Balears, País Vasco, Región de Murcia |
 | [Laura Tarrés Gimeno](https://www.worldcubeassociation.org/persons/2015GIME02) | 8 | Andalucía, Cantabria, Cataluña, Comunidad de Madrid, Comunitat Valenciana, Illes Balears, País Vasco, Región de Murcia |
 | [Rafael Rodriguez Santana](https://www.worldcubeassociation.org/persons/2012SANT12) | 8 | Andalucía, Castilla-La Mancha, Cataluña, Comunidad Foral de Navarra, Comunidad de Madrid, Comunitat Valenciana, País Vasco, Región de Murcia |
 | [Samuel María Liñares](https://www.worldcubeassociation.org/persons/2022LINA04) | 8 | Andalucía, Cantabria, Castilla y León, Castilla-La Mancha, Cataluña, Comunidad de Madrid, Galicia, País Vasco |
 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 8 | Andalucía, Castilla y León, Castilla-La Mancha, Comunidad Foral de Navarra, Comunidad de Madrid, Comunitat Valenciana, País Vasco, Región de Murcia |
 | [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) | 7 | Aragón, Castilla y León, Castilla-La Mancha, Cataluña, Comunidad Foral de Navarra, La Rioja, País Vasco |
 | [Alejandro Aguado Barahona](https://www.worldcubeassociation.org/persons/2007AGUA01) | 7 | Aragón, Cataluña, Comunidad de Madrid, Comunitat Valenciana, Galicia, País Vasco, Región de Murcia |
-| [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | 7 | Andalucía, Castilla-La Mancha, Cataluña, Comunidad Foral de Navarra, Comunidad de Madrid, Comunitat Valenciana, Región de Murcia |
 | [Carlos Tapp](https://www.worldcubeassociation.org/persons/2013TAPP01) | 7 | Andalucía, Castilla-La Mancha, Cataluña, Comunidad Foral de Navarra, Comunidad de Madrid, Comunitat Valenciana, Región de Murcia |
 | [Daniel Borrajo Gutiérrez](https://www.worldcubeassociation.org/persons/2008BORR01) | 7 | Andalucía, Aragón, Cataluña, Comunidad de Madrid, Galicia, País Vasco, Región de Murcia |
 | [David Calvo Vivas](https://www.worldcubeassociation.org/persons/2005CALV02) | 7 | Aragón, Cataluña, Comunidad de Madrid, Comunitat Valenciana, Galicia, País Vasco, Región de Murcia |
@@ -55,7 +56,6 @@
 | [Guillermo Conde Gil](https://www.worldcubeassociation.org/persons/2008COND01) | 7 | Andalucía, Aragón, Cataluña, Comunidad Foral de Navarra, Comunidad de Madrid, Comunitat Valenciana, Región de Murcia |
 | [Ibai Tobar Argaiz](https://www.worldcubeassociation.org/persons/2018ARGA01) | 7 | Andalucía, Castilla-La Mancha, Cataluña, Comunidad Foral de Navarra, Comunidad de Madrid, Comunitat Valenciana, País Vasco |
 | [Ivan Ros Godia](https://www.worldcubeassociation.org/persons/2018GODI01) | 7 | Aragón, Cataluña, Comunidad Foral de Navarra, Comunidad de Madrid, Comunitat Valenciana, Illes Balears, Región de Murcia |
-| [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 7 | Andalucía, Castilla-La Mancha, Cataluña, Comunidad Foral de Navarra, Comunidad de Madrid, Illes Balears, Región de Murcia |
 | [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) | 7 | Andalucía, Castilla y León, Castilla-La Mancha, Comunidad de Madrid, Comunitat Valenciana, País Vasco, Región de Murcia |
 | [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) | 7 | Castilla y León, Castilla-La Mancha, Comunidad de Madrid, Comunitat Valenciana, Galicia, País Vasco, Región de Murcia |
 | [Oscar Sánchez Najarro](https://www.worldcubeassociation.org/persons/2017NAJA02) | 7 | Andalucía, Cataluña, Comunidad Foral de Navarra, Comunidad de Madrid, Comunitat Valenciana, País Vasco, Región de Murcia |
@@ -66,7 +66,9 @@
 | [Rodrigo Septién Rodríguez](https://www.worldcubeassociation.org/persons/2008SEPT01) | 7 | Aragón, Cataluña, Comunidad de Madrid, Comunitat Valenciana, Galicia, País Vasco, Región de Murcia |
 | [Alejandro Soriano Compta](https://www.worldcubeassociation.org/persons/2018SORI06) | 6 | Aragón, Castilla y León, Castilla-La Mancha, Comunidad Foral de Navarra, Comunidad de Madrid, País Vasco |
 | [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) | 6 | Andalucía, Castilla y León, Castilla-La Mancha, Cataluña, Comunidad de Madrid, Región de Murcia |
+| [Arnau López García](https://www.worldcubeassociation.org/persons/2024GARC49) | 6 | Andalucía, Castilla-La Mancha, Comunidad de Madrid, Comunitat Valenciana, País Vasco, Región de Murcia |
 | [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) | 6 | Andalucía, Cataluña, Comunidad Foral de Navarra, Comunidad de Madrid, País Vasco, Región de Murcia |
+| [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | 6 | Castilla y León, Castilla-La Mancha, Comunidad de Madrid, Comunitat Valenciana, Galicia, País Vasco |
 | [Asier Cardoso Sánchez](https://www.worldcubeassociation.org/persons/2009SANC06) | 6 | Andalucía, Comunidad Foral de Navarra, Comunidad de Madrid, Comunitat Valenciana, País Vasco, Región de Murcia |
 | [Blanca Hidalgo Domingo](https://www.worldcubeassociation.org/persons/2022DOMI02) | 6 | Andalucía, Castilla-La Mancha, Cataluña, Comunidad de Madrid, Comunitat Valenciana, Región de Murcia |
 | [Diego Millán Otón](https://www.worldcubeassociation.org/persons/2012OTAN01) | 6 | Andalucía, Cataluña, Comunidad de Madrid, Comunitat Valenciana, País Vasco, Región de Murcia |
@@ -87,10 +89,9 @@
 | [Victor Sanchez Redondo](https://www.worldcubeassociation.org/persons/2013REDO01) | 6 | Andalucía, Aragón, Cataluña, Comunidad de Madrid, País Vasco, Región de Murcia |
 | [Àlex Domingo Risco](https://www.worldcubeassociation.org/persons/2015RISC01) | 6 | Aragón, Cantabria, Cataluña, Comunitat Valenciana, Illes Balears, País Vasco |
 | [Ángel de Jaén Gotarredona](https://www.worldcubeassociation.org/persons/2007GOTA01) | 6 | Andalucía, Cataluña, Comunidad de Madrid, Galicia, País Vasco, Región de Murcia |
+| [Aitor Javier Rubio Pozuelo](https://www.worldcubeassociation.org/persons/2022POZU01) | 5 | Castilla y León, Castilla-La Mancha, Comunidad de Madrid, Comunitat Valenciana, País Vasco |
 | [Alberto Masó Molina](https://www.worldcubeassociation.org/persons/2011MOLI01) | 5 | Castilla-La Mancha, Cataluña, Comunidad de Madrid, Comunitat Valenciana, País Vasco |
-| [Arnau López García](https://www.worldcubeassociation.org/persons/2024GARC49) | 5 | Andalucía, Castilla-La Mancha, Comunidad de Madrid, Comunitat Valenciana, Región de Murcia |
 | [Artur Miralles Hernàndez](https://www.worldcubeassociation.org/persons/2015HERN17) | 5 | Aragón, Cataluña, Comunidad Foral de Navarra, Illes Balears, País Vasco |
-| [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | 5 | Castilla y León, Castilla-La Mancha, Comunidad de Madrid, Comunitat Valenciana, Galicia |
 | [Blai Solernou Lòpez](https://www.worldcubeassociation.org/persons/2012LAPE01) | 5 | Cataluña, Comunidad Foral de Navarra, Comunidad de Madrid, Comunitat Valenciana, País Vasco |
 | [Carlos Angosto Hernández](https://www.worldcubeassociation.org/persons/2005ANGO01) | 5 | Cataluña, Comunidad de Madrid, Comunitat Valenciana, Galicia, Región de Murcia |
 | [Diego Serrano Martínez](https://www.worldcubeassociation.org/persons/2016MART91) | 5 | Andalucía, Castilla-La Mancha, Comunidad de Madrid, Comunitat Valenciana, Región de Murcia |
@@ -104,7 +105,6 @@
 | [Jerónimo Ibarra Bernal](https://www.worldcubeassociation.org/persons/2010IBAR01) | 5 | Andalucía, Castilla-La Mancha, Comunidad de Madrid, Comunitat Valenciana, Región de Murcia |
 | [Jorge Alfageme Sotillos](https://www.worldcubeassociation.org/persons/2016SOTI01) | 5 | Andalucía, Castilla-La Mancha, Comunidad de Madrid, Comunitat Valenciana, Región de Murcia |
 | [Jorge Castillo Matas](https://www.worldcubeassociation.org/persons/2011MATA01) | 5 | Andalucía, Cataluña, Comunidad de Madrid, Comunitat Valenciana, Región de Murcia |
-| [José Miguel Lorente Pérez](https://www.worldcubeassociation.org/persons/2016PERE08) | 5 | Castilla-La Mancha, Cataluña, Comunidad de Madrid, Extremadura, Región de Murcia |
 
 
 <a href="https://github.com/venturamargri/wca_statistics_es" class="github-corner" aria-label="View source on Github"><svg width="80" height="80" viewBox="0 0 250 250" style="fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;" aria-hidden="true"><path d="M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z"></path><path d="M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2" fill="currentColor" style="transform-origin: 130px 106px;" class="octo-arm"></path><path d="M115.0,115.0 C114.9,115.1 118.7,116.5 119.8,115.4 L133.7,101.6 C136.9,99.2 139.9,98.4 142.2,98.6 C133.8,88.0 127.5,74.4 143.8,58.0 C148.5,53.4 154.0,51.2 159.7,51.0 C160.3,49.4 163.2,43.6 171.4,40.1 C171.4,40.1 176.1,42.5 178.8,56.2 C183.1,58.6 187.2,61.8 190.9,65.4 C194.5,69.0 197.7,73.2 200.1,77.6 C213.8,80.2 216.3,84.9 216.3,84.9 C212.7,93.1 206.9,96.0 205.4,96.6 C205.1,102.4 203.0,107.8 198.3,112.5 C181.9,128.9 168.3,122.5 157.7,114.1 C157.9,116.9 156.7,120.9 152.7,124.9 L141.0,136.5 C139.8,137.7 141.6,141.9 141.8,141.8 Z" fill="currentColor" class="octo-body"></path></svg></a><style>.github-corner:hover .octo-arm{animation:octocat-wave 560ms ease-in-out}@keyframes octocat-wave{0%,100%{transform:rotate(0)}20%,60%{transform:rotate(-25deg)}40%,80%{transform:rotate(10deg)}}@media (max-width:500px){.github-corner:hover .octo-arm{animation:none}.github-corner .octo-arm{animation:octocat-wave 560ms ease-in-out}}</style>

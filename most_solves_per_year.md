@@ -1,38 +1,38 @@
 ## Más resoluciones por año
 
 *Nota: Muestra los 25 competidores españoles con más resoluciones válidas cada año.*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 
 ### 2026
 
 | Válidas | Intentos | Persona |
 | ---: | ---: | :--- |
-| **2012** | 2081 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) |
-| **1927** | 2006 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) |
-| **1755** | 1941 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) |
-| **1440** | 1465 | [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) |
-| **1415** | 1485 | [Mikel Pérez Iniesto](https://www.worldcubeassociation.org/persons/2017INIE02) |
-| **1379** | 1490 | [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01) |
-| **1243** | 1259 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
-| **1239** | 1319 | [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) |
-| **1227** | 1247 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) |
-| **1214** | 1236 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) |
-| **1203** | 1276 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
-| **1196** | 1243 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |
-| **1117** | 1155 | [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) |
-| **1043** | 1068 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) |
-| **1040** | 1104 | [Víctor Tretyakov Timofeyeva](https://www.worldcubeassociation.org/persons/2023TIMO01) |
-| **998** | 1017 | [Lucía González Garcia-Moya](https://www.worldcubeassociation.org/persons/2024GARC06) |
-| **950** | 973 | [David Sánchez Peris](https://www.worldcubeassociation.org/persons/2017PERI05) |
-| **932** | 946 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) |
-| **932** | 985 | [Germán García Molina](https://www.worldcubeassociation.org/persons/2023MOLI01) |
-| **930** | 954 | [José Miguel Beguiristain](https://www.worldcubeassociation.org/persons/2019BEGU01) |
-| **911** | 947 | [Nuria Soria García](https://www.worldcubeassociation.org/persons/2022GARC12) |
-| **903** | 915 | [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) |
-| **894** | 1003 | [Javier Lizama Montoya](https://www.worldcubeassociation.org/persons/2022MONT31) |
-| **880** | 897 | [Rodrigo Delgado Martínez](https://www.worldcubeassociation.org/persons/2022MART63) |
-| **879** | 909 | [Ekaitz Rey González](https://www.worldcubeassociation.org/persons/2017GONZ50) |
+| **2104** | 2183 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) |
+| **2043** | 2125 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) |
+| **1814** | 2006 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) |
+| **1516** | 1592 | [Mikel Pérez Iniesto](https://www.worldcubeassociation.org/persons/2017INIE02) |
+| **1508** | 1534 | [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) |
+| **1461** | 1575 | [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01) |
+| **1347** | 1438 | [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) |
+| **1330** | 1382 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |
+| **1319** | 1339 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) |
+| **1290** | 1312 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) |
+| **1263** | 1279 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
+| **1244** | 1325 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
+| **1216** | 1255 | [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) |
+| **1113** | 1182 | [Víctor Tretyakov Timofeyeva](https://www.worldcubeassociation.org/persons/2023TIMO01) |
+| **1093** | 1118 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) |
+| **1085** | 1106 | [Lucía González Garcia-Moya](https://www.worldcubeassociation.org/persons/2024GARC06) |
+| **1027** | 1051 | [José Miguel Beguiristain](https://www.worldcubeassociation.org/persons/2019BEGU01) |
+| **1026** | 1041 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) |
+| **1013** | 1038 | [David Sánchez Peris](https://www.worldcubeassociation.org/persons/2017PERI05) |
+| **1012** | 1073 | [Germán García Molina](https://www.worldcubeassociation.org/persons/2023MOLI01) |
+| **999** | 1012 | [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) |
+| **982** | 1019 | [Nuria Soria García](https://www.worldcubeassociation.org/persons/2022GARC12) |
+| **962** | 993 | [Ekaitz Rey González](https://www.worldcubeassociation.org/persons/2017GONZ50) |
+| **958** | 1073 | [Javier Lizama Montoya](https://www.worldcubeassociation.org/persons/2022MONT31) |
+| **947** | 999 | [Miguel Ángel González-Herrero García](https://www.worldcubeassociation.org/persons/2016GARC47) |
 
 ### 2025
 

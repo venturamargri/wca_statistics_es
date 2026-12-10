@@ -1,7 +1,7 @@
 ## Mejor resultado fuera del podio
 
 *Nota: Solo se tienen en cuenta finales disputadas por competidores españoles en cualquier competición.*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -15,9 +15,9 @@
 | [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | 7.34 | **7.65** | [Spanish Championship 2023](https://www.worldcubeassociation.org/competitions/SpanishChampionship2023/results/all#e333_f) | 7 |
 | [Jaime Botello García](https://www.worldcubeassociation.org/persons/2016GARC52) | 6.56 | **7.70** | [Italian Championship 2025](https://www.worldcubeassociation.org/competitions/ItalianChampionship2025/results/all#e333_f) | 4 |
 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 6.45 | **7.81** | [Bilbao Goes Dark 2026](https://www.worldcubeassociation.org/competitions/BilbaoGoesDark2026/results/all#e333_f) | 5 |
+| [Miguel Martínez Montañes](https://www.worldcubeassociation.org/persons/2023MONT04) | 6.70 | **7.81** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#e333_f) | 4 |
 | [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) | 7.67 | **7.82** | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025/results/all#e333_f) | 9 |
 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | 7.66 | **7.83** | [Spanish Championship 2023](https://www.worldcubeassociation.org/competitions/SpanishChampionship2023/results/all#e333_f) | 9 |
-| [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 7.41 | **7.85** | [Gibraltar Open 2025](https://www.worldcubeassociation.org/competitions/GibraltarOpen2025/results/all#e333_f) | 4 |
 
 ### 2x2x2 Cube
 
@@ -25,44 +25,44 @@
 | :--- | ---: | ---: | :--- | :--: |
 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | 0.88 | **1.56** | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025/results/all#e222_f) | 4 |
 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | 1.28 | **1.58** | [Portugalete Open 2025](https://www.worldcubeassociation.org/competitions/PortugaleteOpen2025/results/all#e222_f) | 4 |
+| [Miguel Ángel González-Herrero García](https://www.worldcubeassociation.org/persons/2016GARC47) | 1.18 | **1.63** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#e222_f) | 4 |
 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 1.29 | **1.69** | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025/results/all#e222_f) | 5 |
 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | 1.30 | **1.72** | [All Rounders Katowice I 2026](https://www.worldcubeassociation.org/competitions/AllRoundersKatowiceI2026/results/all#e222_f) | 5 |
 | [Óscar Gervasini Lois](https://www.worldcubeassociation.org/persons/2023LOIS01) | 0.96 | **1.73** | [Gasteiz Open 2026](https://www.worldcubeassociation.org/competitions/GasteizOpen2026/results/all#e222_f) | 4 |
 | [Miguel Ángel González-Herrero García](https://www.worldcubeassociation.org/persons/2016GARC47) | 1.34 | **1.73** | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025/results/all#e222_f) | 6 |
+| [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | 1.35 | **1.73** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#e222_f) | 5 |
 | [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) | 1.32 | **1.74** | [Spanish Championship 2024](https://www.worldcubeassociation.org/competitions/SpanishChampionship2024/results/all#e222_f) | 4 |
 | [Miguel Martínez Montañes](https://www.worldcubeassociation.org/persons/2023MONT04) | 1.33 | **1.74** | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025/results/all#e222_f) | 7 |
-| [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) | 0.98 | **1.76** | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025/results/all#e222_f) | 8 |
-| [Marco Criado Gómez](https://www.worldcubeassociation.org/persons/2022GOME12) | 1.51 | **1.77** | [Gelves Open 2026](https://www.worldcubeassociation.org/competitions/GelvesOpen2026/results/all#e222_f) | 4 |
 
 ### 4x4x4 Cube
 
 | Persona | Single | Average | Competición | Puesto |
 | :--- | ---: | ---: | :--- | :--: |
 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | 21.71 | **27.77** | [WCA Euro 2018](https://www.worldcubeassociation.org/competitions/Euro2018/results/all#e444_f) | 5 |
+| [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | 26.67 | **28.24** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#e444_f) | 4 |
 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 24.64 | **28.26** | [Kewbz UK Championship 2026](https://www.worldcubeassociation.org/competitions/KewbzUKChampionship2026/results/all#e444_f) | 8 |
+| [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 26.25 | **28.44** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#e444_f) | 5 |
 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 23.37 | **28.82** | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025/results/all#e444_f) | 4 |
 | [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | 27.43 | **28.89** | [Amore Amorebieta Open 2026](https://www.worldcubeassociation.org/competitions/AmoreAmorebietaOpen2026/results/all#e444_f) | 5 |
+| [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) | 26.90 | **29.76** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#e444_f) | 6 |
 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | 26.68 | **30.32** | [World Championship 2017](https://www.worldcubeassociation.org/competitions/WC2017/results/all#e444_f) | 10 |
 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 28.29 | **30.45** | [WCA Euro 2018](https://www.worldcubeassociation.org/competitions/Euro2018/results/all#e444_f) | 10 |
 | [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | 26.41 | **30.71** | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025/results/all#e444_f) | 6 |
-| [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | 29.62 | **30.83** | [All Rounders Katowice I 2026](https://www.worldcubeassociation.org/competitions/AllRoundersKatowiceI2026/results/all#e444_f) | 7 |
-| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 28.25 | **30.90** | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025/results/all#e444_f) | 8 |
-| [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 29.34 | **31.23** | [WCA European Championship 2022](https://www.worldcubeassociation.org/competitions/Euro2022/results/all#e444_f) | 16 |
 
 ### 5x5x5 Cube
 
 | Persona | Single | Average | Competición | Puesto |
 | :--- | ---: | ---: | :--- | :--: |
 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 50.17 | **51.15** | [Kewbz UK Championship 2026](https://www.worldcubeassociation.org/competitions/KewbzUKChampionship2026/results/all#e555_f) | 9 |
+| [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) | 50.13 | **52.98** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#e555_f) | 4 |
+| [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 49.30 | **54.07** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#e555_f) | 7 |
+| [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) | 52.00 | **54.70** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#e555_f) | 8 |
 | [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) | 52.45 | **54.72** | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025/results/all#e555_f) | 5 |
+| [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | 51.80 | **55.50** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#e555_f) | 10 |
 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 52.58 | **55.99** | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025/results/all#e555_f) | 6 |
+| [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | 51.60 | **56.07** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#e555_f) | 11 |
 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | 51.45 | **56.13** | [World Championship 2017](https://www.worldcubeassociation.org/competitions/WC2017/results/all#e555_f) | 9 |
 | [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) | 51.84 | **56.48** | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025/results/all#e555_f) | 7 |
-| [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | 52.63 | **57.36** | [WCA Euro 2018](https://www.worldcubeassociation.org/competitions/Euro2018/results/all#e555_f) | 5 |
-| [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 53.44 | **58.08** | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025/results/all#e555_f) | 9 |
-| [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 50.87 | **58.16** | [WCA European Championship 2022](https://www.worldcubeassociation.org/competitions/Euro2022/results/all#e555_f) | 18 |
-| [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | 54.48 | **58.43** | [Spanish Championship 2024](https://www.worldcubeassociation.org/competitions/SpanishChampionship2024/results/all#e555_f) | 4 |
-| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 57.71 | **58.72** | [Spanish Championship 2024](https://www.worldcubeassociation.org/competitions/SpanishChampionship2024/results/all#e555_f) | 5 |
 
 ### 6x6x6 Cube
 
@@ -70,29 +70,29 @@
 | :--- | ---: | ---: | :--- | :--: |
 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 1:31.02 | **1:34.65** | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025/results/all#e666_f) | 4 |
 | [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) | 1:27.51 | **1:35.31** | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025/results/all#e666_f) | 5 |
+| [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) | 1:30.41 | **1:35.51** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#e666_f) | 4 |
 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 1:32.28 | **1:35.84** | [Kewbz UK Championship 2026](https://www.worldcubeassociation.org/competitions/KewbzUKChampionship2026/results/all#e666_f) | 7 |
 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 1:31.19 | **1:36.33** | [WCA European Championship 2024](https://www.worldcubeassociation.org/competitions/Euro2024/results/all#e666_f) | 13 |
 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 1:27.36 | **1:37.00** | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025/results/all#e666_f) | 6 |
 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 1:34.90 | **1:38.13** | [WCA European Championship 2024](https://www.worldcubeassociation.org/competitions/Euro2024/results/all#e666_f) | 16 |
+| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 1:33.64 | **1:39.00** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#e666_f) | 7 |
+| [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) | 1:39.30 | **1:42.38** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#e666_f) | 8 |
 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 1:37.97 | **1:43.69** | [WCA European Championship 2022](https://www.worldcubeassociation.org/competitions/Euro2022/results/all#e666_f) | 13 |
-| [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 1:41.11 | **1:45.34** | [Spanish Championship 2023](https://www.worldcubeassociation.org/competitions/SpanishChampionship2023/results/all#e666_f) | 5 |
-| [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | 1:39.87 | **1:46.71** | [Begastri Open 2026](https://www.worldcubeassociation.org/competitions/BegastriOpen2026/results/all#e666_f) | 4 |
-| [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) | 1:42.00 | **1:47.63** | [Spanish Championship 2024](https://www.worldcubeassociation.org/competitions/SpanishChampionship2024/results/all#e666_f) | 4 |
 
 ### 7x7x7 Cube
 
 | Persona | Single | Average | Competición | Puesto |
 | :--- | ---: | ---: | :--- | :--: |
 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 2:03.88 | **2:07.28** | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026/results/all#e777_f) | 10 |
+| [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) | 2:13.09 | **2:17.05** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#e777_f) | 4 |
 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 2:11.31 | **2:19.76** | [Kewbz UK Championship 2026](https://www.worldcubeassociation.org/competitions/KewbzUKChampionship2026/results/all#e777_f) | 6 |
+| [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) | 2:17.91 | **2:22.45** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#e777_f) | 5 |
 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 2:14.63 | **2:22.51** | [WCA European Championship 2024](https://www.worldcubeassociation.org/competitions/Euro2024/results/all#e777_f) | 9 |
 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 2:19.58 | **2:23.54** | [WCA European Championship 2022](https://www.worldcubeassociation.org/competitions/Euro2022/results/all#e777_f) | 5 |
 | [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) | 2:31.46 | **2:34.04** | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025/results/all#e777_f) | 5 |
 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 2:16.09 | **2:35.18** | [WCA European Championship 2024](https://www.worldcubeassociation.org/competitions/Euro2024/results/all#e777_f) | 18 |
-| [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 2:31.34 | **2:44.59** | [World Championship 2017](https://www.worldcubeassociation.org/competitions/WC2017/results/all#e777_f) | 5 |
-| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 2:37.08 | **2:45.42** | [Big Cubes Madrid 2026](https://www.worldcubeassociation.org/competitions/BigCubesMadrid2026/results/all#e777_c) | 4 |
-| [Carlos Tapp](https://www.worldcubeassociation.org/persons/2013TAPP01) | 2:38.34 | **2:46.08** | [World Championship 2017](https://www.worldcubeassociation.org/competitions/WC2017/results/all#e777_f) | 6 |
-| [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) | 2:37.08 | **2:46.84** | [Spanish Championship 2024](https://www.worldcubeassociation.org/competitions/SpanishChampionship2024/results/all#e777_f) | 4 |
+| [José Miguel Beguiristain](https://www.worldcubeassociation.org/persons/2019BEGU01) | 2:29.32 | **2:42.98** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#e777_f) | 9 |
+| [Óscar Pérez Mengual](https://www.worldcubeassociation.org/persons/2022MENG02) | 2:31.12 | **2:43.54** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#e777_f) | 10 |
 
 ### 3x3x3 Blindfolded
 
@@ -105,9 +105,9 @@
 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | **26.62** | 35.66 | [Warm Up Portugalete 2024](https://www.worldcubeassociation.org/competitions/WarmUpPortugalete2024/results/all#e333bf_f) | 12 |
 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | **26.80** | 30.47 | [Spanish Championship 2024](https://www.worldcubeassociation.org/competitions/SpanishChampionship2024/results/all#e333bf_f) | 4 |
 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | **27.82** | 34.90 | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025/results/all#e333bf_f) | 4 |
+| [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | **28.36** | 29.68 | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#e333bf_f) | 4 |
 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | **31.99** | DNF | [Kewbz UK Championship 2022](https://www.worldcubeassociation.org/competitions/KewbzUKChampionship2022/results/all#e333bf_f) | 9 |
 | [Jorge Rodón Leiva](https://www.worldcubeassociation.org/persons/2018LEIV03) | **32.62** | DNF | [Spanish Championship 2024](https://www.worldcubeassociation.org/competitions/SpanishChampionship2024/results/all#e333bf_f) | 6 |
-| [Ot Caminals Aleu](https://www.worldcubeassociation.org/persons/2022ALEU01) | **33.11** | DNF | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025/results/all#e333bf_f) | 5 |
 
 ### 3x3x3 Fewest Moves
 
@@ -129,30 +129,30 @@
 | Persona | Single | Average | Competición | Puesto |
 | :--- | ---: | ---: | :--- | :--: |
 | [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | 11.72 | **12.76** | [WCA European Championship 2022](https://www.worldcubeassociation.org/competitions/Euro2022/results/all#e333oh_f) | 12 |
+| [Mikel Manterola Zarraga](https://www.worldcubeassociation.org/persons/2024ZARR01) | 11.24 | **12.94** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#e333oh_f) | 4 |
+| [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | 10.87 | **13.18** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#e333oh_f) | 5 |
+| [Álvaro González Vizuete](https://www.worldcubeassociation.org/persons/2018VIZU01) | 11.38 | **13.21** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#e333oh_f) | 6 |
+| [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 12.43 | **13.36** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#e333oh_f) | 7 |
 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 10.92 | **13.50** | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025/results/all#e333oh_f) | 6 |
 | [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | 10.05 | **13.58** | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025/results/all#e333oh_f) | 7 |
 | [Marcos Juan López Barberá](https://www.worldcubeassociation.org/persons/2023BARB18) | 11.17 | **13.89** | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025/results/all#e333oh_f) | 8 |
 | [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) | 13.08 | **13.95** | [French Championship 2026](https://www.worldcubeassociation.org/competitions/FrenchChampionship2026/results/all#e333oh_f) | 14 |
-| [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 12.16 | **14.07** | [Baztan Open 2024](https://www.worldcubeassociation.org/competitions/BaztanOpen2024/results/all#e333oh_f) | 5 |
-| [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | 12.03 | **14.31** | [Spanish Championship 2024](https://www.worldcubeassociation.org/competitions/SpanishChampionship2024/results/all#e333oh_f) | 4 |
-| [Álvaro González Vizuete](https://www.worldcubeassociation.org/persons/2018VIZU01) | 12.10 | **14.35** | [Spanish Championship 2023](https://www.worldcubeassociation.org/competitions/SpanishChampionship2023/results/all#e333oh_f) | 6 |
-| [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 12.36 | **14.58** | [Kewbz UK Championship 2022](https://www.worldcubeassociation.org/competitions/KewbzUKChampionship2022/results/all#e333oh_f) | 13 |
-| [Marcos Plaza Nocito](https://www.worldcubeassociation.org/persons/2018NOCI01) | 11.96 | **14.60** | [Parets Open 2024](https://www.worldcubeassociation.org/competitions/ParetsOpen2024/results/all#e333oh_c) | 5 |
+| [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) | 13.13 | **14.00** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#e333oh_f) | 8 |
 
 ### Megaminx
 
 | Persona | Single | Average | Competición | Puesto |
 | :--- | ---: | ---: | :--- | :--: |
+| [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) | 31.23 | **33.85** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#eminx_f) | 4 |
 | [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | 32.40 | **34.73** | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026/results/all#eminx_f) | 12 |
 | [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) | 31.95 | **35.87** | [WCA European Championship 2024](https://www.worldcubeassociation.org/competitions/Euro2024/results/all#eminx_f) | 7 |
 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | 36.91 | **38.00** | [Kewbz UK Championship 2026](https://www.worldcubeassociation.org/competitions/KewbzUKChampionship2026/results/all#eminx_f) | 7 |
+| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 34.43 | **38.28** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#eminx_f) | 5 |
+| [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 36.12 | **38.93** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#eminx_f) | 6 |
 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | 37.80 | **39.35** | [Ciu La Mancha Open 2024](https://www.worldcubeassociation.org/competitions/CiuLaManchaOpen2024/results/all#eminx_f) | 4 |
 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | 35.60 | **39.36** | [Spanish Championship 2024](https://www.worldcubeassociation.org/competitions/SpanishChampionship2024/results/all#eminx_f) | 4 |
 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 33.79 | **39.59** | [Spanish Championship 2024](https://www.worldcubeassociation.org/competitions/SpanishChampionship2024/results/all#eminx_f) | 5 |
 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | 36.98 | **39.65** | [All Rounders Katowice I 2026](https://www.worldcubeassociation.org/competitions/AllRoundersKatowiceI2026/results/all#eminx_f) | 6 |
-| [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | 38.07 | **39.96** | [Spanish Championship 2024](https://www.worldcubeassociation.org/competitions/SpanishChampionship2024/results/all#eminx_f) | 6 |
-| [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 37.50 | **40.45** | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025/results/all#eminx_f) | 4 |
-| [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | 37.21 | **40.51** | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025/results/all#eminx_f) | 5 |
 
 ### Pyraminx
 
@@ -160,29 +160,29 @@
 | :--- | ---: | ---: | :--- | :--: |
 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | 1.28 | **1.82** | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026/results/all#epyram_f) | 4 |
 | [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) | 1.16 | **2.03** | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026/results/all#epyram_f) | 9 |
+| [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | 1.49 | **2.37** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#epyram_f) | 4 |
 | [Oriol Mas Alarcón](https://www.worldcubeassociation.org/persons/2023ALAR04) | 1.80 | **2.45** | [Santpedor Open 2025](https://www.worldcubeassociation.org/competitions/SantpedorOpen2025/results/all#epyram_f) | 4 |
+| [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | 1.63 | **2.47** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#epyram_f) | 6 |
 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | 2.13 | **2.49** | [WCA European Championship 2022](https://www.worldcubeassociation.org/competitions/Euro2022/results/all#epyram_f) | 5 |
 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | 2.00 | **2.52** | [WCA European Championship 2024](https://www.worldcubeassociation.org/competitions/Euro2024/results/all#epyram_f) | 7 |
 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | 1.84 | **2.61** | [Santpedor Open 2025](https://www.worldcubeassociation.org/competitions/SantpedorOpen2025/results/all#epyram_f) | 5 |
 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | 2.32 | **2.68** | [Spanish Championship 2023](https://www.worldcubeassociation.org/competitions/SpanishChampionship2023/results/all#epyram_f) | 4 |
 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | 2.05 | **2.75** | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025/results/all#epyram_f) | 4 |
-| [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | 2.18 | **2.79** | [Begastri Open 2026](https://www.worldcubeassociation.org/competitions/BegastriOpen2026/results/all#epyram_f) | 4 |
-| [Aleix Foguet](https://www.worldcubeassociation.org/persons/2023FOGU01) | 2.30 | **2.83** | [CubingVic 2025](https://www.worldcubeassociation.org/competitions/CubingVic2025/results/all#epyram_f) | 4 |
 
 ### Clock
 
 | Persona | Single | Average | Competición | Puesto |
 | :--- | ---: | ---: | :--- | :--: |
+| [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) | 2.51 | **3.86** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#eclock_f) | 4 |
 | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | 3.63 | **3.94** | [WCA European Championship 2024](https://www.worldcubeassociation.org/competitions/Euro2024/results/all#eclock_f) | 5 |
 | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | 2.09 | **4.00** | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026/results/all#eclock_f) | 9 |
 | [Alex Mora](https://www.worldcubeassociation.org/persons/2025MORA11) | 3.67 | **4.31** | [Arganda Open 2026](https://www.worldcubeassociation.org/competitions/ArgandaOpen2026/results/all#eclock_f) | 4 |
+| [Miguel Valero Olmo](https://www.worldcubeassociation.org/persons/2023VALE42) | 3.80 | **4.33** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#eclock_f) | 6 |
 | [Alex Mora](https://www.worldcubeassociation.org/persons/2025MORA11) | 4.17 | **4.59** | [Getafe Open 2026](https://www.worldcubeassociation.org/competitions/GetafeOpen2026/results/all#eclock_f) | 4 |
+| [Rodrigo Delgado Martínez](https://www.worldcubeassociation.org/persons/2022MART63) | 3.16 | **4.67** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#eclock_f) | 7 |
 | [Alex Mora](https://www.worldcubeassociation.org/persons/2025MORA11) | 3.99 | **4.78** | [X-Madrid Open 2026](https://www.worldcubeassociation.org/competitions/XMadridOpen2026/results/all#eclock_f) | 4 |
 | [Rodrigo Delgado Martínez](https://www.worldcubeassociation.org/persons/2022MART63) | 4.16 | **4.79** | [Getafe Open 2026](https://www.worldcubeassociation.org/competitions/GetafeOpen2026/results/all#eclock_f) | 5 |
 | [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) | 2.15 | **4.90** | [Arganda Open 2026](https://www.worldcubeassociation.org/competitions/ArgandaOpen2026/results/all#eclock_f) | 5 |
-| [Rodrigo Delgado Martínez](https://www.worldcubeassociation.org/persons/2022MART63) | 3.51 | **4.90** | [X-Madrid Open 2026](https://www.worldcubeassociation.org/competitions/XMadridOpen2026/results/all#eclock_f) | 5 |
-| [Hugo Barjollo Morales](https://www.worldcubeassociation.org/persons/2024MORA08) | 4.50 | **4.94** | [IndalOpen O'Clock 2026](https://www.worldcubeassociation.org/competitions/IndalOpenOClock2026/results/all#eclock_f) | 4 |
-| [Jaime Calzado Gomez](https://www.worldcubeassociation.org/persons/2018GOME06) | 3.94 | **4.97** | [Stevenage January 2025](https://www.worldcubeassociation.org/competitions/StevenageJanuary2025/results/all#eclock_f) | 4 |
 
 ### Skewb
 
@@ -223,11 +223,11 @@
 | [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) | **2:58.61** | DNF | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026/results/all#e444bf_f) | 18 |
 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | **3:25.85** | DNF | [WCA Euro 2018](https://www.worldcubeassociation.org/competitions/Euro2018/results/all#e444bf_f) | 10 |
 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | **3:52.40** | DNF | [Kewbz UK Championship 2022](https://www.worldcubeassociation.org/competitions/KewbzUKChampionship2022/results/all#e444bf_f) | 5 |
+| [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | **4:03.48** | DNF | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#e444bf_f) | 4 |
 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | **4:21.92** | DNF | [Spanish Championship 2022](https://www.worldcubeassociation.org/competitions/SpanishChampionship2022/results/all#e444bf_f) | 4 |
 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | **5:03.04** | DNF | [Spanish Championship 2024](https://www.worldcubeassociation.org/competitions/SpanishChampionship2024/results/all#e444bf_f) | 4 |
 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | **5:15.38** | DNF | [Cuarto Aldeilla Open 2024](https://www.worldcubeassociation.org/competitions/CuartoAldeillaOpen2024/results/all#e444bf_f) | 4 |
 | [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) | **5:26.27** | DNF | [Spanish Championship 2024](https://www.worldcubeassociation.org/competitions/SpanishChampionship2024/results/all#e444bf_f) | 5 |
-| [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | **5:40.53** | DNF | [Parets Open 2024](https://www.worldcubeassociation.org/competitions/ParetsOpen2024/results/all#e444bf_f) | 6 |
 
 ### 5x5x5 Blindfolded
 
@@ -236,13 +236,13 @@
 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | **6:11.34** | DNF | [Warm Up Portugalete 2024](https://www.worldcubeassociation.org/competitions/WarmUpPortugalete2024/results/all#e555bf_f) | 6 |
 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | **9:29.07** | 10:20.00 | [WCA European Championship 2024](https://www.worldcubeassociation.org/competitions/Euro2024/results/all#e555bf_f) | 15 |
 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | **10:02.00** | DNF | [Rubik's UK Championship 2023](https://www.worldcubeassociation.org/competitions/RubiksUKChampionship2023/results/all#e555bf_f) | 5 |
+| [Vidal Perea Cívico](https://www.worldcubeassociation.org/persons/2024CIVI01) | **12:05.00** | DNF | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#e555bf_f) | 4 |
 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | **13:19.00** | DNF | [Warm Up Portugalete 2024](https://www.worldcubeassociation.org/competitions/WarmUpPortugalete2024/results/all#e555bf_f) | 10 |
 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | **15:02.00** | DNF | [WCA Euro 2018](https://www.worldcubeassociation.org/competitions/Euro2018/results/all#e555bf_f) | 13 |
+| [Ot Caminals Aleu](https://www.worldcubeassociation.org/persons/2022ALEU01) | **15:40.00** | DNF | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#e555bf_f) | 5 |
+| [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | **16:37.00** | DNF | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#e555bf_f) | 6 |
 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | **18:02.00** | DNF | [Cuarto Aldeilla Open 2024](https://www.worldcubeassociation.org/competitions/CuartoAldeillaOpen2024/results/all#e555bf_f) | 4 |
 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | **18:15.00** | DNF | [Begastri Open 2025](https://www.worldcubeassociation.org/competitions/BegastriOpen2025/results/all#e555bf_f) | 4 |
-| [Sergio Chaparro Díaz-Cano](https://www.worldcubeassociation.org/persons/2023DIAZ45) | **20:16.00** | DNF | [Begastri Open 2025](https://www.worldcubeassociation.org/competitions/BegastriOpen2025/results/all#e555bf_f) | 5 |
-| [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) | **21:40.00** | DNF | [WCA Euro 2018](https://www.worldcubeassociation.org/competitions/Euro2018/results/all#e555bf_f) | 15 |
-| [Muxi Yan](https://www.worldcubeassociation.org/persons/2022YANM02) | **21:51.00** | DNF | [Mini Mental Milano III 2025](https://www.worldcubeassociation.org/competitions/MiniMentalMilanoIII2025/results/all#e555bf_f) | 7 |
 
 ### 3x3x3 Multi-Blind
 

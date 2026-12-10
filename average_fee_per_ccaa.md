@@ -1,7 +1,7 @@
 ## Cuota media de inscripción por comunidad autónoma
 
 *Nota: Comunidad o ciudad autónoma calculada a partir de las coordenadas de la competición (17 comunidades autónomas y 2 ciudades autónomas). Solo se incluyen competiciones en EUR.*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 
 ### 2026
@@ -15,11 +15,11 @@
 | Illes Balears | 15.00 € | 1 |
 | Castilla y León | 14.80 € | 5 |
 | Andalucía | 14.69 € | 16 |
+| País Vasco | 14.67 € | 12 |
 | Castilla-La Mancha | 14.57 € | 7 |
 | Comunitat Valenciana | 13.36 € | 7 |
 | Cataluña | 13.12 € | 8 |
 | Galicia | 12.60 € | 5 |
-| País Vasco | 12.36 € | 11 |
 | Comunidad de Madrid | 11.85 € | 20 |
 | Comunidad Foral de Navarra | 11.67 € | 6 |
 

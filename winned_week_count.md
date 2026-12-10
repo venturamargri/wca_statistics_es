@@ -1,7 +1,7 @@
 ## Más semanas ganadas
 
 *Nota: Número de semanas (de lunes a domingo) en las que el competidor logró el mejor single de todos los competidores españoles en esa categoría.*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -36,7 +36,7 @@
 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 43 |
 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 33 |
 | [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) | 31 |
-| [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) | 29 |
+| [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) | 30 |
 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 28 |
 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | 26 |
 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | 18 |
@@ -58,7 +58,7 @@
 
 | Persona | Semanas ganadas |
 | :--- | ---: |
-| [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 72 |
+| [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 73 |
 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | 32 |
 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | 28 |
 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 26 |
@@ -83,7 +83,7 @@
 
 | Persona | Semanas ganadas |
 | :--- | ---: |
-| [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 57 |
+| [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 58 |
 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | 28 |
 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | 25 |
 | [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) | 20 |
@@ -108,7 +108,7 @@
 
 | Persona | Semanas ganadas |
 | :--- | ---: |
-| [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 29 |
+| [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 30 |
 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | 29 |
 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 20 |
 | [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) | 12 |
@@ -133,7 +133,7 @@
 
 | Persona | Semanas ganadas |
 | :--- | ---: |
-| [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 43 |
+| [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 44 |
 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | 29 |
 | [Carlos Tapp](https://www.worldcubeassociation.org/persons/2013TAPP01) | 12 |
 | [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) | 11 |
@@ -160,7 +160,7 @@
 | :--- | ---: |
 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | 79 |
 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 47 |
-| [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) | 39 |
+| [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) | 40 |
 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) | 30 |
 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 26 |
 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | 18 |
@@ -209,8 +209,8 @@
 | Persona | Semanas ganadas |
 | :--- | ---: |
 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 57 |
+| [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | 26 |
 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | 26 |
-| [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | 25 |
 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | 24 |
 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | 17 |
 | [Pablo Aguilar Dominguez](https://www.worldcubeassociation.org/persons/2010AGUI04) | 16 |
@@ -236,7 +236,7 @@
 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 36 |
 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 32 |
 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | 28 |
-| [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | 25 |
+| [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | 26 |
 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 21 |
 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 18 |
 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) | 17 |
@@ -295,9 +295,9 @@
 | [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) | 10 |
 | [Raúl Serrano Martínez](https://www.worldcubeassociation.org/persons/2017MART16) | 9 |
 | [Ivan Ros Godia](https://www.worldcubeassociation.org/persons/2018GODI01) | 8 |
+| [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) | 8 |
 | [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) | 7 |
 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 7 |
-| [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) | 7 |
 | [Aleix Foguet](https://www.worldcubeassociation.org/persons/2023FOGU01) | 5 |
 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | 5 |
 | [Francisco Javier García Góngora](https://www.worldcubeassociation.org/persons/2023GONG04) | 5 |
@@ -308,7 +308,7 @@
 
 | Persona | Semanas ganadas |
 | :--- | ---: |
-| [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | 52 |
+| [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | 53 |
 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 47 |
 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 45 |
 | [Julio Perugorria Lorente](https://www.worldcubeassociation.org/persons/2014LORE02) | 31 |
@@ -342,7 +342,7 @@
 | [Artur Miralles Hernàndez](https://www.worldcubeassociation.org/persons/2015HERN17) | 16 |
 | [Javier López Fernández](https://www.worldcubeassociation.org/persons/2016FERN07) | 16 |
 | [Marcos Ameijeiras Moreno](https://www.worldcubeassociation.org/persons/2008MORE01) | 16 |
-| [Samuel María Liñares](https://www.worldcubeassociation.org/persons/2022LINA04) | 13 |
+| [Samuel María Liñares](https://www.worldcubeassociation.org/persons/2022LINA04) | 14 |
 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 11 |
 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 10 |
 | [Javier París](https://www.worldcubeassociation.org/persons/2005PARI01) | 9 |
@@ -365,9 +365,9 @@
 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) | 11 |
 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 9 |
 | [Javier Hernandez Requena](https://www.worldcubeassociation.org/persons/2012REQU01) | 8 |
+| [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | 6 |
 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | 6 |
 | [Rodrigo Pueblas Núñez](https://www.worldcubeassociation.org/persons/2014NUNE05) | 6 |
-| [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | 5 |
 | [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) | 5 |
 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 5 |
 | [Artur Miralles Hernàndez](https://www.worldcubeassociation.org/persons/2015HERN17) | 2 |
@@ -384,7 +384,7 @@
 | Persona | Semanas ganadas |
 | :--- | ---: |
 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 19 |
-| [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 15 |
+| [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 16 |
 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 8 |
 | [Diego Millán Otón](https://www.worldcubeassociation.org/persons/2012OTAN01) | 6 |
 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) | 3 |
@@ -413,8 +413,8 @@
 | [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) | 9 |
 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | 9 |
 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 9 |
+| [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | 8 |
 | [Asier Cardoso Sánchez](https://www.worldcubeassociation.org/persons/2009SANC06) | 8 |
-| [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | 7 |
 | [Manuel López Sheriff](https://www.worldcubeassociation.org/persons/2007LOPE01) | 5 |
 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | 5 |
 | [Blai Solernou Lòpez](https://www.worldcubeassociation.org/persons/2012LAPE01) | 4 |

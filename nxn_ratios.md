@@ -1,7 +1,7 @@
 ## Comparación de NxNxN entre cubos consecutivos
 
 *Nota: Menor proporción entre los averages oficiales (PB) de dos cubos NxNxN consecutivos. Es obligatorio tener average oficial en ambas categorías.*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 
 ### 7x7x7 / 6x6x6
@@ -20,14 +20,14 @@
 | [Daniel Rodríguez Espinosa](https://www.worldcubeassociation.org/persons/2017ESPI14) | 2:43.32 | 1:56.89 | 1.397 |
 | [Néstor Garrido](https://www.worldcubeassociation.org/persons/2019GARR09) | 4:14.52 | 3:02.04 | 1.398 |
 | [Jorge Castillo Matas](https://www.worldcubeassociation.org/persons/2011MATA01) | 3:38.38 | 2:36.04 | 1.400 |
+| [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 2:05.99 | 1:29.37 | 1.410 |
+| [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) | 2:22.45 | 1:40.93 | 1.411 |
 | [Joan Ferret Sonet](https://www.worldcubeassociation.org/persons/2023SONE02) | 7:10.29 | 5:02.26 | 1.424 |
-| [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 2:07.28 | 1:29.37 | 1.424 |
 | [Marc Serra Torres](https://www.worldcubeassociation.org/persons/2019TORR29) | 5:25.23 | 3:47.30 | 1.431 |
 | [Lía Medina Ortells](https://www.worldcubeassociation.org/persons/2022MEDI03) | 3:01.72 | 2:06.76 | 1.434 |
 | [Alberto Masó Molina](https://www.worldcubeassociation.org/persons/2011MOLI01) | 4:36.01 | 3:11.71 | 1.440 |
 | [Gabriel Rasines Rodríguez](https://www.worldcubeassociation.org/persons/2022RODR52) | 5:44.56 | 3:59.24 | 1.440 |
 | [David Sánchez Serrano](https://www.worldcubeassociation.org/persons/2016SERR09) | 3:45.84 | 2:36.58 | 1.442 |
-| [Leo Partinén Calvo](https://www.worldcubeassociation.org/persons/2015CALV04) | 4:34.72 | 3:10.01 | 1.446 |
 
 ### 6x6x6 / 5x5x5
 
@@ -40,15 +40,15 @@
 | [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01) | 2:15.57 | 1:20.29 | 1.689 |
 | [Pau Carbonell](https://www.worldcubeassociation.org/persons/2021CARB01) | 2:40.82 | 1:34.64 | 1.699 |
 | [David Aguilera Busselle](https://www.worldcubeassociation.org/persons/2017BUSS01) | 2:17.48 | 1:20.54 | 1.707 |
-| [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | 1:37.44 | 56.94 | 1.711 |
+| [Óscar Pérez Mengual](https://www.worldcubeassociation.org/persons/2022MENG02) | 1:41.88 | 59.63 | 1.709 |
 | [Daniel Rodríguez Espinosa](https://www.worldcubeassociation.org/persons/2017ESPI14) | 1:56.89 | 1:08.00 | 1.719 |
 | [Jaume Ramos Terrasa](https://www.worldcubeassociation.org/persons/2024TERR06) | 3:06.76 | 1:47.55 | 1.736 |
 | [Javier Tovar Castro](https://www.worldcubeassociation.org/persons/2016CAST23) | 2:09.06 | 1:14.13 | 1.741 |
+| [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | 1:37.44 | 55.50 | 1.756 |
 | [Vidal Perea Cívico](https://www.worldcubeassociation.org/persons/2024CIVI01) | 2:11.36 | 1:14.73 | 1.758 |
 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 4:28.96 | 2:31.93 | 1.770 |
 | [Irene Fraile Menéndez](https://www.worldcubeassociation.org/persons/2022MENE02) | 4:17.22 | 2:23.56 | 1.792 |
 | [Joan Ferret Sonet](https://www.worldcubeassociation.org/persons/2023SONE02) | 5:02.26 | 2:48.46 | 1.794 |
-| [Diego Garcia Pino](https://www.worldcubeassociation.org/persons/2022PINO01) | 2:09.87 | 1:12.25 | 1.798 |
 | [Gustavo Adolfo Hidalgo Chópite](https://www.worldcubeassociation.org/persons/2014HIDA02) | 2:26.37 | 1:20.91 | 1.809 |
 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | 2:04.86 | 1:08.97 | 1.810 |
 | [Juan González](https://www.worldcubeassociation.org/persons/2016GONZ38) | 2:46.84 | 1:32.11 | 1.811 |
@@ -73,11 +73,11 @@
 | [Louis Fernandez Lambert](https://www.worldcubeassociation.org/persons/2020LAMB01) | 1:33.66 | 59.62 | 1.571 |
 | [Javier Tovar Castro](https://www.worldcubeassociation.org/persons/2016CAST23) | 1:14.13 | 46.38 | 1.598 |
 | [Daniel Borges Hernández](https://www.worldcubeassociation.org/persons/2025HERN29) | 1:58.45 | 1:13.75 | 1.606 |
-| [Hansian Chen Bernardini](https://www.worldcubeassociation.org/persons/2026BERN13) | 1:34.69 | 58.61 | 1.616 |
 | [Jordi Borrell](https://www.worldcubeassociation.org/persons/2016BORR02) | 2:14.16 | 1:22.93 | 1.618 |
-| [Roberto Lloréns Dueñas](https://www.worldcubeassociation.org/persons/2024DUEN04) | 1:19.50 | 48.71 | 1.632 |
 | [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) | 49.85 | 30.52 | 1.633 |
 | [Adrián Noguera Guerra](https://www.worldcubeassociation.org/persons/2023GUER04) | 2:28.03 | 1:30.09 | 1.643 |
+| [Janot Alabert Planas](https://www.worldcubeassociation.org/persons/2015PLAN02) | 1:12.94 | 44.18 | 1.651 |
+| [Eki Gartzia González](https://www.worldcubeassociation.org/persons/2013GONZ05) | 1:40.14 | 1:00.64 | 1.651 |
 
 ### 4x4x4 / 3x3x3
 

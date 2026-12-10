@@ -1,7 +1,7 @@
 ## Menor diferencia entre el oro y la plata
 
 *Nota: Finales en cualquier competición donde el 1.º y el 2.º puesto fueron conseguidos por competidores españoles. Incluye empates exactos (0.00) resueltos por single o empatados en el 1.º puesto.*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -174,6 +174,7 @@
 | Diferencia | Oro | Marca oro | Plata | Marca plata | Competición |
 | ---: | :--- | ---: | :--- | ---: | :--- |
 | 0.02 | [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) | 5.58 | [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) | 5.60 | [Albacete Cubea y Vete 2025](https://www.worldcubeassociation.org/competitions/AlbaceteCubeayVete2025/results/all#eclock_f) |
+| 0.03 | [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) | 3.60 | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | 3.63 | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#eclock_f) |
 | 0.04 | [Jaime Calzado Gomez](https://www.worldcubeassociation.org/persons/2018GOME06) | 4.76 | [Aitor Javier Rubio Pozuelo](https://www.worldcubeassociation.org/persons/2022POZU01) | 4.80 | [Mirasierra Open 2024](https://www.worldcubeassociation.org/competitions/MirasierraOpen2024/results/all#eclock_f) |
 | 0.04 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 5.81 | [Lucía González Garcia-Moya](https://www.worldcubeassociation.org/persons/2024GARC06) | 5.85 | [Begastri Open 2026](https://www.worldcubeassociation.org/competitions/BegastriOpen2026/results/all#eclock_f) |
 | 0.05 | [Álvaro Jiménez Peña](https://www.worldcubeassociation.org/persons/2024PENA02) | 6.21 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 6.26 | [Puerto Real Camaleón Open 2025](https://www.worldcubeassociation.org/competitions/PuertoRealCamaleonOpen2025/results/all#eclock_f) |
@@ -182,7 +183,6 @@
 | 0.06 | [Samuel María Liñares](https://www.worldcubeassociation.org/persons/2022LINA04) | 7.60 | [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) | 7.66 | [Palencia con P de Pyraminx 2026](https://www.worldcubeassociation.org/competitions/PalenciaconPdePyraminx2026/results/all#eclock_f) |
 | 0.07 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 9.79 | [Pablo Serrano Santos](https://www.worldcubeassociation.org/persons/2017SANT63) | 9.86 | [UPM Open 2019](https://www.worldcubeassociation.org/competitions/UPMOpen2019/results/all#eclock_f) |
 | 0.09 | [Raúl Serrano Martínez](https://www.worldcubeassociation.org/persons/2017MART16) | 8.97 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | 9.06 | [Spain 2018](https://www.worldcubeassociation.org/competitions/Spain2018/results/all#eclock_f) |
-| 0.09 | [Jesús Masanet García](https://www.worldcubeassociation.org/persons/2004MASA01) | 11.38 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | 11.47 | [Castellon Open 2014](https://www.worldcubeassociation.org/competitions/CastellonOpen2014/results/all#eclock_f) |
 
 ### Skewb
 
@@ -233,6 +233,7 @@
 
 | Diferencia | Oro | Marca oro | Plata | Marca plata | Competición |
 | ---: | :--- | ---: | :--- | ---: | :--- |
+| 44.34 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 6:05.65 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | 6:49.99 | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#e555bf_f) |
 | 1:42.01 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 7:19.25 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 9:01.26 | [Baztan Side Events 2023](https://www.worldcubeassociation.org/competitions/BaztanSideEvents2023/results/all#e555bf_f) |
 | 1:53.00 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 16:44.00 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 18:37.00 | [Sum of Ranks Granada 2024](https://www.worldcubeassociation.org/competitions/SumofRanksGranada2024/results/all#e555bf_f) |
 | 1:59.96 | [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) | 9:28.04 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | 11:28.00 | [Perdiendo el Tiempo Granada 2025](https://www.worldcubeassociation.org/competitions/PerdiendoelTiempoenGranada2025/results/all#e555bf_f) |
@@ -242,7 +243,6 @@
 | 9:06.16 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 6:28.84 | [Vidal Perea Cívico](https://www.worldcubeassociation.org/persons/2024CIVI01) | 15:35.00 | [Alella Open 2026](https://www.worldcubeassociation.org/competitions/AlellaOpen2026/results/all#e555bf_f) |
 | 9:11.00 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 13:28.00 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 22:39.00 | [Archena 24 Horas 2022](https://www.worldcubeassociation.org/competitions/Archena24Horas2022/results/all#e555bf_f) |
 | 9:26.73 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 7:26.27 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 16:53.00 | [Primer Aldeilla Open 2024](https://www.worldcubeassociation.org/competitions/PrimerAldeillaOpen2024/results/all#e555bf_f) |
-| 9:42.90 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | 8:33.10 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 18:16.00 | [Costa de la Luz Open 2025](https://www.worldcubeassociation.org/competitions/CostadelaLuzOpen2025/results/all#e555bf_f) |
 
 ### 3x3x3 Multi-Blind
 

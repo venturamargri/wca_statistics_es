@@ -1,32 +1,32 @@
 ## Más puntos acumulados en 3x3x3 Multi-Blind
 
 *Nota: Suma histórica de los puntos netos (resueltos menos fallados) de todos los intentos válidos oficiales de 3x3x3 Multi-Blind.*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 | Puntos netos | Cubos resueltos | Intentos válidos | Persona |
 | ---: | ---: | ---: | :--- |
 | 1413 | 1790 | 100 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) |
 | 764 | 1047 | 71 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
-| 393 | 509 | 25 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) |
-| 355 | 461 | 73 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) |
+| 423 | 541 | 27 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) |
+| 366 | 476 | 75 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) |
 | 336 | 533 | 95 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) |
-| 262 | 340 | 17 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) |
-| 231 | 347 | 19 | [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) |
-| 207 | 281 | 37 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) |
+| 310 | 403 | 19 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) |
+| 250 | 369 | 21 | [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) |
+| 219 | 301 | 39 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) |
 | 188 | 307 | 43 | [Asier Cardoso Sánchez](https://www.worldcubeassociation.org/persons/2009SANC06) |
 | 149 | 203 | 31 | [David Ruscalleda Gómez](https://www.worldcubeassociation.org/persons/2013GOME02) |
 | 139 | 191 | 29 | [Javier Hernandez Requena](https://www.worldcubeassociation.org/persons/2012REQU01) |
-| 105 | 196 | 18 | [Sergio Chaparro Díaz-Cano](https://www.worldcubeassociation.org/persons/2023DIAZ45) |
+| 119 | 218 | 20 | [Sergio Chaparro Díaz-Cano](https://www.worldcubeassociation.org/persons/2023DIAZ45) |
 | 93 | 126 | 16 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) |
+| 81 | 123 | 11 | [Laura Freitas Martín](https://www.worldcubeassociation.org/persons/2018MART18) |
 | 78 | 97 | 15 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) |
-| 69 | 100 | 9 | [Laura Freitas Martín](https://www.worldcubeassociation.org/persons/2018MART18) |
 | 63 | 84 | 12 | [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) |
 | 52 | 84 | 13 | [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) |
 | 51 | 64 | 10 | [Blai Solernou Lòpez](https://www.worldcubeassociation.org/persons/2012LAPE01) |
 | 50 | 85 | 11 | [Muxi Yan](https://www.worldcubeassociation.org/persons/2022YANM02) |
+| 50 | 60 | 12 | [Marco Criado Gómez](https://www.worldcubeassociation.org/persons/2022GOME12) |
 | 42 | 60 | 15 | [Diego Millán Otón](https://www.worldcubeassociation.org/persons/2012OTAN01) |
 | 41 | 60 | 12 | [Ángel de Jaén Gotarredona](https://www.worldcubeassociation.org/persons/2007GOTA01) |
-| 41 | 51 | 11 | [Marco Criado Gómez](https://www.worldcubeassociation.org/persons/2022GOME12) |
 | 36 | 63 | 27 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) |
 | 34 | 38 | 10 | [Artur Miralles Hernàndez](https://www.worldcubeassociation.org/persons/2015HERN17) |
 | 26 | 50 | 10 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) |

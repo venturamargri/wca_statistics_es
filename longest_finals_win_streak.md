@@ -1,7 +1,7 @@
 ## Racha más larga invicto en finales de una categoría
 
 *Nota: Mayor número de finales consecutivas ganadas por un competidor español en la misma categoría (mínimo 2 victorias seguidas). Se muestra la mejor racha de cada persona por categoría.*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -10,14 +10,14 @@
 | ---: | :--- | :--- | :--- |
 | 10 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 8&nbsp;dic&nbsp;2017 | 10&nbsp;nov&nbsp;2018 |
 | 8 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | 3&nbsp;sep&nbsp;2016 | 22&nbsp;sep&nbsp;2017 |
-| 5 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | 20&nbsp;ago&nbsp;2026 | 7&nbsp;nov&nbsp;2026 (en curso) |
 | 5 | [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | 11&nbsp;oct&nbsp;2019 | 15&nbsp;feb&nbsp;2020 |
 | 5 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 4&nbsp;oct&nbsp;2014 | 2&nbsp;abr&nbsp;2016 |
+| 5 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | 28&nbsp;sep&nbsp;2024 | 9&nbsp;nov&nbsp;2024 |
 | 4 | [Marisa Revaliente Ruiz](https://www.worldcubeassociation.org/persons/2022RUIZ02) | 7&nbsp;jun&nbsp;2025 | 4&nbsp;oct&nbsp;2025 |
-| 3 | [David Sánchez Peris](https://www.worldcubeassociation.org/persons/2017PERI05) | 29&nbsp;ago&nbsp;2026 | 21&nbsp;nov&nbsp;2026 (en curso) |
 | 3 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 19&nbsp;oct&nbsp;2024 | 3&nbsp;may&nbsp;2025 |
 | 3 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | 26&nbsp;sep&nbsp;2026 | 24&nbsp;oct&nbsp;2026 |
 | 3 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | 12&nbsp;nov&nbsp;2016 | 8&nbsp;abr&nbsp;2017 |
+| 3 | [David Sánchez Peris](https://www.worldcubeassociation.org/persons/2017PERI05) | 29&nbsp;ago&nbsp;2026 | 21&nbsp;nov&nbsp;2026 |
 
 ### 2x2x2 Cube
 
@@ -25,8 +25,8 @@
 | ---: | :--- | :--- | :--- |
 | 18 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 7&nbsp;jul&nbsp;2012 | 5&nbsp;mar&nbsp;2016 |
 | 8 | [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) | 21&nbsp;abr&nbsp;2018 | 13&nbsp;abr&nbsp;2019 |
-| 6 | [Miguel Ángel González-Herrero García](https://www.worldcubeassociation.org/persons/2016GARC47) | 12&nbsp;sep&nbsp;2026 | 21&nbsp;nov&nbsp;2026 (en curso) |
 | 6 | [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) | 29&nbsp;mar&nbsp;2025 | 9&nbsp;ago&nbsp;2025 |
+| 6 | [Miguel Ángel González-Herrero García](https://www.worldcubeassociation.org/persons/2016GARC47) | 12&nbsp;sep&nbsp;2026 | 21&nbsp;nov&nbsp;2026 |
 | 6 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 5&nbsp;abr&nbsp;2025 | 24&nbsp;may&nbsp;2025 |
 | 5 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | 12&nbsp;jul&nbsp;2014 | 3&nbsp;oct&nbsp;2015 |
 | 4 | [Guillermo Cascales Ñíguez](https://www.worldcubeassociation.org/persons/2014NIGU02) | 10&nbsp;nov&nbsp;2018 | 13&nbsp;jul&nbsp;2019 |
@@ -46,8 +46,8 @@
 | 4 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | 5&nbsp;sep&nbsp;2026 | 26&nbsp;sep&nbsp;2026 |
 | 4 | [Jorge Castillo Matas](https://www.worldcubeassociation.org/persons/2011MATA01) | 26&nbsp;ene&nbsp;2013 | 24&nbsp;ago&nbsp;2013 |
 | 4 | [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) | 29&nbsp;jul&nbsp;2023 | 14&nbsp;oct&nbsp;2023 |
-| 3 | [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) | 29&nbsp;ago&nbsp;2026 | 21&nbsp;nov&nbsp;2026 (en curso) |
 | 3 | [Santiago Osorio Cristóbal](https://www.worldcubeassociation.org/persons/2015CRIS01) | 19&nbsp;jul&nbsp;2025 | 9&nbsp;may&nbsp;2026 (en curso) |
+| 3 | [Álvaro González Vizuete](https://www.worldcubeassociation.org/persons/2018VIZU01) | 13&nbsp;sep&nbsp;2025 | 24&nbsp;oct&nbsp;2026 (en curso) |
 
 ### 5x5x5 Cube
 
@@ -59,8 +59,8 @@
 | 5 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 11&nbsp;nov&nbsp;2017 | 12&nbsp;may&nbsp;2018 |
 | 4 | [Jorge Castillo Matas](https://www.worldcubeassociation.org/persons/2011MATA01) | 26&nbsp;ene&nbsp;2013 | 24&nbsp;ago&nbsp;2013 |
 | 4 | [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | 18&nbsp;ene&nbsp;2025 | 7&nbsp;jun&nbsp;2025 |
-| 3 | [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) | 20&nbsp;ago&nbsp;2026 | 7&nbsp;nov&nbsp;2026 (en curso) |
 | 3 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 6&nbsp;feb&nbsp;2016 | 28&nbsp;may&nbsp;2016 |
+| 3 | [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) | 20&nbsp;ago&nbsp;2026 | 7&nbsp;nov&nbsp;2026 |
 | 3 | [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | 1&nbsp;nov&nbsp;2025 | 22&nbsp;nov&nbsp;2025 |
 | 2 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 19&nbsp;sep&nbsp;2026 | 7&nbsp;nov&nbsp;2026 (en curso) |
 
@@ -75,9 +75,9 @@
 | 3 | [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) | 1&nbsp;jun&nbsp;2024 | 31&nbsp;ago&nbsp;2024 |
 | 3 | [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) | 29&nbsp;jul&nbsp;2023 | 1&nbsp;nov&nbsp;2023 |
 | 2 | [Daniel Rodríguez Espinosa](https://www.worldcubeassociation.org/persons/2017ESPI14) | 14&nbsp;sep&nbsp;2019 | 21&nbsp;sep&nbsp;2019 (en curso) |
-| 2 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 18&nbsp;sep&nbsp;2026 | 3&nbsp;oct&nbsp;2026 (en curso) |
-| 2 | [Óscar Pérez Mengual](https://www.worldcubeassociation.org/persons/2022MENG02) | 3&nbsp;oct&nbsp;2026 | 31&nbsp;oct&nbsp;2026 (en curso) |
 | 2 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) | 26&nbsp;ene&nbsp;2012 | 7&nbsp;jul&nbsp;2012 |
+| 2 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 2&nbsp;nov&nbsp;2019 | 16&nbsp;nov&nbsp;2019 |
+| 2 | [Jorge Castillo Matas](https://www.worldcubeassociation.org/persons/2011MATA01) | 11&nbsp;oct&nbsp;2013 | 17&nbsp;may&nbsp;2014 |
 
 ### 7x7x7 Cube
 
@@ -89,10 +89,10 @@
 | 3 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) | 18&nbsp;jun&nbsp;2016 | 23&nbsp;sep&nbsp;2016 |
 | 3 | [Carlos Tapp](https://www.worldcubeassociation.org/persons/2013TAPP01) | 7&nbsp;oct&nbsp;2016 | 3&nbsp;jun&nbsp;2017 |
 | 3 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | 30&nbsp;oct&nbsp;2010 | 30&nbsp;abr&nbsp;2011 |
-| 2 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 18&nbsp;sep&nbsp;2026 | 3&nbsp;oct&nbsp;2026 (en curso) |
-| 2 | [Óscar Pérez Mengual](https://www.worldcubeassociation.org/persons/2022MENG02) | 3&nbsp;oct&nbsp;2026 | 31&nbsp;oct&nbsp;2026 (en curso) |
+| 2 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 24&nbsp;jun&nbsp;2023 | 19&nbsp;ago&nbsp;2023 |
 | 2 | [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) | 8&nbsp;ago&nbsp;2026 | 20&nbsp;ago&nbsp;2026 |
 | 2 | [Guillermo Conde Gil](https://www.worldcubeassociation.org/persons/2008COND01) | 13&nbsp;mar&nbsp;2010 | 9&nbsp;jul&nbsp;2010 |
+| 2 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 23&nbsp;sep&nbsp;2023 | 7&nbsp;oct&nbsp;2023 |
 
 ### 3x3x3 Blindfolded
 
@@ -130,7 +130,7 @@
 | ---: | :--- | :--- | :--- |
 | 18 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | 26&nbsp;sep&nbsp;2014 | 21&nbsp;sep&nbsp;2019 |
 | 11 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 22&nbsp;nov&nbsp;2015 | 29&nbsp;jul&nbsp;2017 |
-| 6 | [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | 16&nbsp;may&nbsp;2026 | 31&nbsp;oct&nbsp;2026 (en curso) |
+| 6 | [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | 16&nbsp;may&nbsp;2026 | 31&nbsp;oct&nbsp;2026 |
 | 6 | [Nico Kupfer](https://www.worldcubeassociation.org/persons/2007KUPF01) | 14&nbsp;feb&nbsp;2009 | 9&nbsp;abr&nbsp;2010 |
 | 4 | [Jorge Morata Carrasco](https://www.worldcubeassociation.org/persons/2008MORA02) | 27&nbsp;nov&nbsp;2010 | 16&nbsp;dic&nbsp;2011 |
 | 4 | [Mikel Manterola Zarraga](https://www.worldcubeassociation.org/persons/2024ZARR01) | 14&nbsp;mar&nbsp;2026 | 8&nbsp;may&nbsp;2026 |
@@ -164,7 +164,7 @@
 | 7 | [Gonzalo Orellana Barrasa](https://www.worldcubeassociation.org/persons/2010OREL02) | 2&nbsp;abr&nbsp;2016 | 7&nbsp;oct&nbsp;2016 |
 | 5 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) | 4&nbsp;nov&nbsp;2017 | 3&nbsp;feb&nbsp;2018 |
 | 5 | [Jorge Castillo Matas](https://www.worldcubeassociation.org/persons/2011MATA01) | 5&nbsp;may&nbsp;2012 | 26&nbsp;ene&nbsp;2013 |
-| 4 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | 7&nbsp;ago&nbsp;2026 | 14&nbsp;nov&nbsp;2026 (en curso) |
+| 4 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | 7&nbsp;ago&nbsp;2026 | 14&nbsp;nov&nbsp;2026 |
 | 4 | [Alejandro Riveiro Rodríguez](https://www.worldcubeassociation.org/persons/2008RODR01) | 14&nbsp;feb&nbsp;2009 | 24&nbsp;abr&nbsp;2009 |
 | 4 | [Héctor Haro Guerrero](https://www.worldcubeassociation.org/persons/2018GUER09) | 29&nbsp;jul&nbsp;2023 | 30&nbsp;sep&nbsp;2023 |
 | 4 | [José María García Carrión](https://www.worldcubeassociation.org/persons/2016CARR02) | 25&nbsp;feb&nbsp;2017 | 23&nbsp;dic&nbsp;2017 |
@@ -174,7 +174,7 @@
 | Racha | Persona | Inicio | Fin |
 | ---: | :--- | :--- | :--- |
 | 17 | [Jaime Calzado Gomez](https://www.worldcubeassociation.org/persons/2018GOME06) | 17&nbsp;sep&nbsp;2022 | 11&nbsp;nov&nbsp;2023 |
-| 8 | [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) | 19&nbsp;jul&nbsp;2025 | 11&nbsp;jul&nbsp;2026 (en curso) |
+| 9 | [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) | 19&nbsp;jul&nbsp;2025 | 5&nbsp;dic&nbsp;2026 (en curso) |
 | 8 | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | 29&nbsp;nov&nbsp;2024 | 19&nbsp;jul&nbsp;2025 |
 | 8 | [Ernesto Fernández Regueira](https://www.worldcubeassociation.org/persons/2004FERN01) | 9&nbsp;dic&nbsp;2006 | 2&nbsp;may&nbsp;2008 |
 | 7 | [Blanca Hidalgo Domingo](https://www.worldcubeassociation.org/persons/2022DOMI02) | 6&nbsp;dic&nbsp;2024 | 7&nbsp;jun&nbsp;2025 |
@@ -218,10 +218,10 @@
 
 | Racha | Persona | Inicio | Fin |
 | ---: | :--- | :--- | :--- |
-| 5 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | 17&nbsp;may&nbsp;2025 | 17&nbsp;oct&nbsp;2026 (en curso) |
+| 5 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | 17&nbsp;may&nbsp;2025 | 17&nbsp;oct&nbsp;2026 |
 | 5 | [Diego Millán Otón](https://www.worldcubeassociation.org/persons/2012OTAN01) | 1&nbsp;mar&nbsp;2014 | 18&nbsp;jul&nbsp;2014 |
-| 4 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 14&nbsp;mar&nbsp;2026 | 31&nbsp;oct&nbsp;2026 (en curso) |
 | 4 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | 19&nbsp;nov&nbsp;2016 | 11&nbsp;mar&nbsp;2017 |
+| 4 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 6&nbsp;dic&nbsp;2024 | 1&nbsp;may&nbsp;2025 |
 | 3 | [Javier Hernandez Requena](https://www.worldcubeassociation.org/persons/2012REQU01) | 13&nbsp;feb&nbsp;2016 | 21&nbsp;may&nbsp;2016 |
 | 3 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 16&nbsp;feb&nbsp;2019 | 8&nbsp;jun&nbsp;2019 |
 | 2 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 16&nbsp;may&nbsp;2026 | 4&nbsp;jul&nbsp;2026 (en curso) |
@@ -243,16 +243,16 @@
 
 | Racha | Persona | Inicio | Fin |
 | ---: | :--- | :--- | :--- |
-| 7 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | 10&nbsp;may&nbsp;2025 | 17&nbsp;oct&nbsp;2026 (en curso) |
+| 8 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | 10&nbsp;may&nbsp;2025 | 5&nbsp;dic&nbsp;2026 (en curso) |
 | 7 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | 23&nbsp;sep&nbsp;2016 | 11&nbsp;feb&nbsp;2017 |
 | 5 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 13&nbsp;jul&nbsp;2019 | 11&nbsp;jun&nbsp;2022 |
 | 4 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) | 4&nbsp;abr&nbsp;2014 | 28&nbsp;jun&nbsp;2014 |
 | 4 | [Asier Cardoso Sánchez](https://www.worldcubeassociation.org/persons/2009SANC06) | 26&nbsp;sep&nbsp;2014 | 13&nbsp;dic&nbsp;2014 |
 | 3 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 13&nbsp;jul&nbsp;2013 | 11&nbsp;oct&nbsp;2013 |
-| 2 | [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) | 7&nbsp;mar&nbsp;2026 | 20&nbsp;jun&nbsp;2026 (en curso) |
-| 2 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 25&nbsp;jul&nbsp;2026 | 31&nbsp;oct&nbsp;2026 (en curso) |
 | 2 | [Diego Millán Otón](https://www.worldcubeassociation.org/persons/2012OTAN01) | 17&nbsp;may&nbsp;2014 | 12&nbsp;jul&nbsp;2014 |
+| 2 | [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) | 6&nbsp;dic&nbsp;2024 | 7&nbsp;jun&nbsp;2025 |
 | 2 | [Javier Espinosa García](https://www.worldcubeassociation.org/persons/2010ESPI01) | 27&nbsp;nov&nbsp;2010 | 17&nbsp;dic&nbsp;2010 |
+| 2 | [Javier Hernandez Requena](https://www.worldcubeassociation.org/persons/2012REQU01) | 2&nbsp;may&nbsp;2015 | 4&nbsp;jul&nbsp;2015 |
 
 ### 3x3x3 With Feet
 

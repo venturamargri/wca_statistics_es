@@ -1,7 +1,7 @@
 ## Peor resultado que logró victoria por año en competiciones en España
 
 *Nota: Solo finales de competidores españoles en competiciones celebradas en España. Se ignoran resultados donde la métrica principal sea DNF.*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 
 ### 2026
@@ -238,6 +238,7 @@
 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | **9:29.85** | DNF | [Cehegín Callao 2026](https://www.worldcubeassociation.org/competitions/CeheginCallao2026/results/podiums#e555bf) |
 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | **7:35.33** | 8:06.19 | [Parets Open 2026](https://www.worldcubeassociation.org/competitions/ParetsOpen2026/results/podiums#e555bf) |
 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | **6:28.84** | 7:28.03 | [Alella Open 2026](https://www.worldcubeassociation.org/competitions/AlellaOpen2026/results/podiums#e555bf) |
+| [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | **6:05.65** | 7:10.59 | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/podiums#e555bf) |
 
 #### 3x3x3 Multi-Blind
 
@@ -250,6 +251,7 @@
 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | **21/21 50:59** |  | [Mallorca Open 2026](https://www.worldcubeassociation.org/competitions/MallorcaOpen2026/results/podiums#e333mbf) |
 | [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) | **28/34 57:36** |  | [Blind Madrid 2026](https://www.worldcubeassociation.org/competitions/BlindMadrid2026/results/podiums#e333mbf) |
 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | **26/28 54:03** |  | [Granada Open 2026](https://www.worldcubeassociation.org/competitions/GranadaOpen2026/results/podiums#e333mbf) |
+| [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | **34/38 59:07** |  | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/podiums#e333mbf) |
 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | **35/36 57:13** |  | [Cehegín Callao 2026](https://www.worldcubeassociation.org/competitions/CeheginCallao2026/results/podiums#e333mbf) |
 
 ### 2025

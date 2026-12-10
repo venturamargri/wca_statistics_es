@@ -1,6 +1,6 @@
 ## Mayores rondas
 
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -12,11 +12,11 @@
 | 490 | [WCA European Championship 2024](https://www.worldcubeassociation.org/competitions/Euro2024) |
 | 396 | [WCA Euro 2018](https://www.worldcubeassociation.org/competitions/Euro2018) |
 | 297 | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025) |
+| 293 | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026) |
 | 280 | [Spanish Championship 2022](https://www.worldcubeassociation.org/competitions/SpanishChampionship2022) |
 | 221 | [Spanish Championship 2024](https://www.worldcubeassociation.org/competitions/SpanishChampionship2024) |
 | 220 | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025) |
 | 218 | [Spanish Championship 2023](https://www.worldcubeassociation.org/competitions/SpanishChampionship2023) |
-| 202 | [Warm Up Portugalete 2024](https://www.worldcubeassociation.org/competitions/WarmUpPortugalete2024) |
 
 ### 2x2x2 Cube
 
@@ -24,6 +24,7 @@
 | ---: | :--- |
 | 1041 | [WCA European Championship 2024](https://www.worldcubeassociation.org/competitions/Euro2024) |
 | 411 | [WCA Euro 2018](https://www.worldcubeassociation.org/competitions/Euro2018) |
+| 269 | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026) |
 | 263 | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025) |
 | 243 | [WCA European Championship 2024](https://www.worldcubeassociation.org/competitions/Euro2024) |
 | 233 | [Spanish Championship 2022](https://www.worldcubeassociation.org/competitions/SpanishChampionship2022) |
@@ -31,7 +32,6 @@
 | 198 | [WCA Euro 2018](https://www.worldcubeassociation.org/competitions/Euro2018) |
 | 192 | [Spanish Championship 2024](https://www.worldcubeassociation.org/competitions/SpanishChampionship2024) |
 | 186 | [Warm Up Portugalete 2024](https://www.worldcubeassociation.org/competitions/WarmUpPortugalete2024) |
-| 161 | [Spanish Championship 2017](https://www.worldcubeassociation.org/competitions/SpanishChampionship2017) |
 
 ### 4x4x4 Cube
 
@@ -40,13 +40,13 @@
 | 640 | [WCA European Championship 2024](https://www.worldcubeassociation.org/competitions/Euro2024) |
 | 271 | [WCA Euro 2018](https://www.worldcubeassociation.org/competitions/Euro2018) |
 | 228 | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025) |
+| 218 | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026) |
 | 181 | [Spanish Championship 2022](https://www.worldcubeassociation.org/competitions/SpanishChampionship2022) |
 | 169 | [Spanish Championship 2023](https://www.worldcubeassociation.org/competitions/SpanishChampionship2023) |
 | 165 | [Warm Up Portugalete 2024](https://www.worldcubeassociation.org/competitions/WarmUpPortugalete2024) |
 | 149 | [Spanish Championship 2024](https://www.worldcubeassociation.org/competitions/SpanishChampionship2024) |
 | 147 | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025) |
-| 125 | [Spanish Championship 2017](https://www.worldcubeassociation.org/competitions/SpanishChampionship2017) |
-| 101 | [Amore Amorebieta Open 2026](https://www.worldcubeassociation.org/competitions/AmoreAmorebietaOpen2026) |
+| 144 | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026) |
 
 ### 5x5x5 Cube
 
@@ -56,12 +56,12 @@
 | 232 | [WCA Euro 2018](https://www.worldcubeassociation.org/competitions/Euro2018) |
 | 159 | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025) |
 | 140 | [Warm Up Portugalete 2024](https://www.worldcubeassociation.org/competitions/WarmUpPortugalete2024) |
+| 136 | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026) |
 | 118 | [Spanish Championship 2023](https://www.worldcubeassociation.org/competitions/SpanishChampionship2023) |
 | 116 | [Spanish Championship 2022](https://www.worldcubeassociation.org/competitions/SpanishChampionship2022) |
 | 100 | [Spanish Championship 2024](https://www.worldcubeassociation.org/competitions/SpanishChampionship2024) |
 | 98 | [WCA Euro 2018](https://www.worldcubeassociation.org/competitions/Euro2018) |
 | 97 | [WCA European Championship 2024](https://www.worldcubeassociation.org/competitions/Euro2024) |
-| 85 | [Spanish Championship 2017](https://www.worldcubeassociation.org/competitions/SpanishChampionship2017) |
 
 ### 6x6x6 Cube
 
@@ -71,12 +71,12 @@
 | 122 | [WCA Euro 2018](https://www.worldcubeassociation.org/competitions/Euro2018) |
 | 109 | [Warm Up Portugalete 2024](https://www.worldcubeassociation.org/competitions/WarmUpPortugalete2024) |
 | 101 | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025) |
+| 94 | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026) |
 | 79 | [Spanish Championship 2023](https://www.worldcubeassociation.org/competitions/SpanishChampionship2023) |
 | 65 | [Spanish Championship 2022](https://www.worldcubeassociation.org/competitions/SpanishChampionship2022) |
 | 53 | [Parets Open 2026](https://www.worldcubeassociation.org/competitions/ParetsOpen2026) |
 | 53 | [Spanish Championship 2024](https://www.worldcubeassociation.org/competitions/SpanishChampionship2024) |
 | 45 | [Parets Open 2024](https://www.worldcubeassociation.org/competitions/ParetsOpen2024) |
-| 42 | [Fires de Girona 2024](https://www.worldcubeassociation.org/competitions/FiresdeGirona2024) |
 
 ### 7x7x7 Cube
 
@@ -86,12 +86,12 @@
 | 107 | [Warm Up Portugalete 2024](https://www.worldcubeassociation.org/competitions/WarmUpPortugalete2024) |
 | 92 | [WCA Euro 2018](https://www.worldcubeassociation.org/competitions/Euro2018) |
 | 91 | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025) |
+| 85 | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026) |
 | 69 | [Spanish Championship 2023](https://www.worldcubeassociation.org/competitions/SpanishChampionship2023) |
 | 51 | [Spanish Championship 2022](https://www.worldcubeassociation.org/competitions/SpanishChampionship2022) |
 | 50 | [Parets Open 2026](https://www.worldcubeassociation.org/competitions/ParetsOpen2026) |
 | 44 | [Spanish Championship 2024](https://www.worldcubeassociation.org/competitions/SpanishChampionship2024) |
 | 41 | [Parets Open 2024](https://www.worldcubeassociation.org/competitions/ParetsOpen2024) |
-| 39 | [Fires de Girona 2024](https://www.worldcubeassociation.org/competitions/FiresdeGirona2024) |
 
 ### 3x3x3 Blindfolded
 
@@ -103,10 +103,10 @@
 | 99 | [WCA European Championship 2024](https://www.worldcubeassociation.org/competitions/Euro2024) |
 | 90 | [WCA Euro 2018](https://www.worldcubeassociation.org/competitions/Euro2018) |
 | 76 | [Spanish Championship 2023](https://www.worldcubeassociation.org/competitions/SpanishChampionship2023) |
+| 75 | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026) |
 | 71 | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025) |
 | 52 | [Spanish Championship 2022](https://www.worldcubeassociation.org/competitions/SpanishChampionship2022) |
 | 49 | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025) |
-| 48 | [Euro 2008](https://www.worldcubeassociation.org/competitions/Euro2008) |
 
 ### 3x3x3 Fewest Moves
 
@@ -130,13 +130,13 @@
 | 508 | [WCA European Championship 2024](https://www.worldcubeassociation.org/competitions/Euro2024) |
 | 231 | [WCA Euro 2018](https://www.worldcubeassociation.org/competitions/Euro2018) |
 | 203 | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025) |
+| 185 | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026) |
 | 151 | [Spanish Championship 2023](https://www.worldcubeassociation.org/competitions/SpanishChampionship2023) |
 | 145 | [Warm Up Portugalete 2024](https://www.worldcubeassociation.org/competitions/WarmUpPortugalete2024) |
 | 122 | [WCA European Championship 2024](https://www.worldcubeassociation.org/competitions/Euro2024) |
 | 115 | [Spanish Championship 2024](https://www.worldcubeassociation.org/competitions/SpanishChampionship2024) |
 | 113 | [Spanish Championship 2022](https://www.worldcubeassociation.org/competitions/SpanishChampionship2022) |
 | 109 | [Spanish Championship 2017](https://www.worldcubeassociation.org/competitions/SpanishChampionship2017) |
-| 99 | [WCA Euro 2018](https://www.worldcubeassociation.org/competitions/Euro2018) |
 
 ### Megaminx
 
@@ -145,13 +145,13 @@
 | 335 | [WCA European Championship 2024](https://www.worldcubeassociation.org/competitions/Euro2024) |
 | 163 | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025) |
 | 158 | [WCA Euro 2018](https://www.worldcubeassociation.org/competitions/Euro2018) |
+| 132 | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026) |
 | 121 | [Warm Up Portugalete 2024](https://www.worldcubeassociation.org/competitions/WarmUpPortugalete2024) |
 | 100 | [Spanish Championship 2023](https://www.worldcubeassociation.org/competitions/SpanishChampionship2023) |
 | 99 | [WCA European Championship 2024](https://www.worldcubeassociation.org/competitions/Euro2024) |
 | 98 | [WCA Euro 2018](https://www.worldcubeassociation.org/competitions/Euro2018) |
 | 92 | [Spanish Championship 2022](https://www.worldcubeassociation.org/competitions/SpanishChampionship2022) |
 | 86 | [Spanish Championship 2024](https://www.worldcubeassociation.org/competitions/SpanishChampionship2024) |
-| 75 | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025) |
 
 ### Pyraminx
 
@@ -160,13 +160,13 @@
 | 899 | [WCA European Championship 2024](https://www.worldcubeassociation.org/competitions/Euro2024) |
 | 300 | [WCA Euro 2018](https://www.worldcubeassociation.org/competitions/Euro2018) |
 | 238 | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025) |
+| 208 | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026) |
 | 189 | [Spanish Championship 2022](https://www.worldcubeassociation.org/competitions/SpanishChampionship2022) |
 | 187 | [WCA Euro 2018](https://www.worldcubeassociation.org/competitions/Euro2018) |
 | 172 | [Spanish Championship 2024](https://www.worldcubeassociation.org/competitions/SpanishChampionship2024) |
 | 168 | [Spanish Championship 2023](https://www.worldcubeassociation.org/competitions/SpanishChampionship2023) |
 | 165 | [Warm Up Portugalete 2024](https://www.worldcubeassociation.org/competitions/WarmUpPortugalete2024) |
-| 135 | [Spanish Championship 2017](https://www.worldcubeassociation.org/competitions/SpanishChampionship2017) |
-| 134 | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025) |
+| 147 | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026) |
 
 ### Clock
 
@@ -175,13 +175,13 @@
 | 452 | [WCA European Championship 2024](https://www.worldcubeassociation.org/competitions/Euro2024) |
 | 173 | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025) |
 | 136 | [Warm Up Portugalete 2024](https://www.worldcubeassociation.org/competitions/WarmUpPortugalete2024) |
+| 116 | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026) |
 | 102 | [Spanish Championship 2024](https://www.worldcubeassociation.org/competitions/SpanishChampionship2024) |
 | 100 | [WCA European Championship 2024](https://www.worldcubeassociation.org/competitions/Euro2024) |
 | 99 | [Spanish Championship 2023](https://www.worldcubeassociation.org/competitions/SpanishChampionship2023) |
 | 99 | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025) |
 | 91 | [Spanish Championship 2022](https://www.worldcubeassociation.org/competitions/SpanishChampionship2022) |
 | 84 | [WCA Euro 2018](https://www.worldcubeassociation.org/competitions/Euro2018) |
-| 73 | [Spanish Championship 2024](https://www.worldcubeassociation.org/competitions/SpanishChampionship2024) |
 
 ### Skewb
 
@@ -190,13 +190,13 @@
 | 789 | [WCA European Championship 2024](https://www.worldcubeassociation.org/competitions/Euro2024) |
 | 277 | [WCA Euro 2018](https://www.worldcubeassociation.org/competitions/Euro2018) |
 | 212 | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025) |
+| 205 | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026) |
 | 193 | [WCA Euro 2018](https://www.worldcubeassociation.org/competitions/Euro2018) |
 | 158 | [Spanish Championship 2023](https://www.worldcubeassociation.org/competitions/SpanishChampionship2023) |
 | 157 | [Warm Up Portugalete 2024](https://www.worldcubeassociation.org/competitions/WarmUpPortugalete2024) |
 | 145 | [Spanish Championship 2024](https://www.worldcubeassociation.org/competitions/SpanishChampionship2024) |
 | 144 | [Spanish Championship 2022](https://www.worldcubeassociation.org/competitions/SpanishChampionship2022) |
 | 141 | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025) |
-| 125 | [WCA European Championship 2024](https://www.worldcubeassociation.org/competitions/Euro2024) |
 
 ### Square-1
 
@@ -207,11 +207,11 @@
 | 122 | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025) |
 | 115 | [Warm Up Portugalete 2024](https://www.worldcubeassociation.org/competitions/WarmUpPortugalete2024) |
 | 112 | [WCA Euro 2018](https://www.worldcubeassociation.org/competitions/Euro2018) |
+| 109 | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026) |
 | 94 | [Spanish Championship 2023](https://www.worldcubeassociation.org/competitions/SpanishChampionship2023) |
 | 85 | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025) |
 | 83 | [WCA Euro 2018](https://www.worldcubeassociation.org/competitions/Euro2018) |
 | 80 | [Spanish Championship 2022](https://www.worldcubeassociation.org/competitions/SpanishChampionship2022) |
-| 68 | [Spanish Championship 2024](https://www.worldcubeassociation.org/competitions/SpanishChampionship2024) |
 
 ### 4x4x4 Blindfolded
 
@@ -225,8 +225,8 @@
 | 17 | [Spanish Championship 2022](https://www.worldcubeassociation.org/competitions/SpanishChampionship2022) |
 | 17 | [Spanish Championship 2024](https://www.worldcubeassociation.org/competitions/SpanishChampionship2024) |
 | 17 | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025) |
+| 16 | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026) |
 | 15 | [Parets Open 2024](https://www.worldcubeassociation.org/competitions/ParetsOpen2024) |
-| 14 | [Euro 2008](https://www.worldcubeassociation.org/competitions/Euro2008) |
 
 ### 5x5x5 Blindfolded
 
@@ -235,13 +235,13 @@
 | 37 | [WCA European Championship 2024](https://www.worldcubeassociation.org/competitions/Euro2024) |
 | 35 | [WCA Euro 2018](https://www.worldcubeassociation.org/competitions/Euro2018) |
 | 23 | [Warm Up Portugalete 2024](https://www.worldcubeassociation.org/competitions/WarmUpPortugalete2024) |
+| 16 | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026) |
 | 15 | [Spanish Championship 2017](https://www.worldcubeassociation.org/competitions/SpanishChampionship2017) |
 | 13 | [Parets Open 2024](https://www.worldcubeassociation.org/competitions/ParetsOpen2024) |
 | 13 | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025) |
 | 13 | [Amore Amorebieta Open 2026](https://www.worldcubeassociation.org/competitions/AmoreAmorebietaOpen2026) |
 | 12 | [Begastri Open 2025](https://www.worldcubeassociation.org/competitions/BegastriOpen2025) |
 | 11 | [Fires de Girona 2024](https://www.worldcubeassociation.org/competitions/FiresdeGirona2024) |
-| 11 | [Spanish Championship 2024](https://www.worldcubeassociation.org/competitions/SpanishChampionship2024) |
 
 ### 3x3x3 Multi-Blind
 

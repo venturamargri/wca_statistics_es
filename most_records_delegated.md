@@ -1,34 +1,34 @@
 ## Más récords delegados
 
 *Nota: Récords oficiales batidos en competiciones donde figuraba como delegado un delegado español.*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 | Récords | WR | CR | NR | Delegado |
 | ---: | ---: | ---: | ---: | :--- |
-| 586 | 3 | 38 | 545 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
+| 591 | 3 | 38 | 550 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
 | 543 | 8 | 39 | 496 | [Luis J. Iáñez](https://www.worldcubeassociation.org/persons/2009PARE02) |
 | 375 | 4 | 15 | 356 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) |
-| 304 | 2 | 11 | 291 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
+| 309 | 2 | 11 | 296 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
+| 284 | 3 | 9 | 272 | [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) |
 | 282 | 0 | 3 | 279 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) |
-| 279 | 3 | 9 | 267 | [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) |
-| 264 | 2 | 7 | 255 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) |
+| 269 | 2 | 7 | 260 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) |
 | 232 | 1 | 3 | 228 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) |
-| 205 | 2 | 15 | 188 | [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) |
+| 210 | 2 | 15 | 193 | [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) |
 | 176 | 0 | 2 | 174 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) |
-| 171 | 1 | 10 | 160 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) |
+| 176 | 1 | 10 | 165 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) |
 | 140 | 2 | 9 | 129 | [David Calvo Vivas](https://www.worldcubeassociation.org/persons/2005CALV02) |
-| 114 | 2 | 5 | 107 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) |
+| 119 | 2 | 5 | 112 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) |
 | 102 | 0 | 3 | 99 | [Víctor Torrecilla Chicote](https://www.worldcubeassociation.org/persons/2008TORR02) |
 | 77 | 0 | 5 | 72 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) |
 | 68 | 1 | 4 | 63 | [Iván Brigidano Pérez](https://www.worldcubeassociation.org/persons/2016PERE44) |
 | 47 | 0 | 1 | 46 | [Leovigildo Sánchez Casado](https://www.worldcubeassociation.org/persons/2009CASA01) |
-| 37 | 0 | 1 | 36 | [Alberto Romero Fernández](https://www.worldcubeassociation.org/persons/2015ROME03) |
-| 33 | 0 | 2 | 31 | [Rocío Fernández Usero](https://www.worldcubeassociation.org/persons/2014USER01) |
+| 42 | 0 | 1 | 41 | [Alberto Romero Fernández](https://www.worldcubeassociation.org/persons/2015ROME03) |
+| 38 | 0 | 2 | 36 | [Rocío Fernández Usero](https://www.worldcubeassociation.org/persons/2014USER01) |
 | 21 | 0 | 1 | 20 | [Alberto Masó Molina](https://www.worldcubeassociation.org/persons/2011MOLI01) |
 | 15 | 0 | 5 | 10 | [Ernesto Fernández Regueira](https://www.worldcubeassociation.org/persons/2004FERN01) |
+| 9 | 0 | 0 | 9 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) |
 | 8 | 0 | 0 | 8 | [Antonio Gallego Zambrano](https://www.worldcubeassociation.org/persons/2004GALL01) |
 | 5 | 0 | 0 | 5 | [Alexandre Toledo Guillén](https://www.worldcubeassociation.org/persons/2005TOLE01) |
-| 4 | 0 | 0 | 4 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) |
 | 4 | 0 | 0 | 4 | [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01) |
 | 2 | 0 | 0 | 2 | [Pau Carbonell](https://www.worldcubeassociation.org/persons/2021CARB01) |
 | 1 | 0 | 0 | 1 | [Daniel Peñalver Mares](https://www.worldcubeassociation.org/persons/2022MARE04) |

@@ -1,13 +1,14 @@
 ## Mayor cuota de inscripción en competiciones
 
 *Nota: Solo se incluyen competiciones con cuota base en EUR.*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 
 ### 2026
 
 | Cuota | Competición | Fecha |
 | ---: | :--- | :--- |
+| 40.00 € | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026) | 2026-12-05 |
 | 20.00 € | [Lazarillo Salamanca Open 2026](https://www.worldcubeassociation.org/competitions/LazarilloSalamancaOpen2026) | 2026-07-04 |
 | 20.00 € | [Begastri Open 2026](https://www.worldcubeassociation.org/competitions/BegastriOpen2026) | 2026-08-20 |
 | 20.00 € | [Bilbao Open 2026](https://www.worldcubeassociation.org/competitions/BilbaoOpen2026) | 2026-09-05 |
@@ -17,7 +18,6 @@
 | 18.00 € | [Gasteiz Open 2026](https://www.worldcubeassociation.org/competitions/GasteizOpen2026) | 2026-04-18 |
 | 17.00 € | [Velilla Open 2026](https://www.worldcubeassociation.org/competitions/VelillaOpen2026) | 2026-02-14 |
 | 16.00 € | [Parets Open 2026](https://www.worldcubeassociation.org/competitions/ParetsOpen2026) | 2026-03-14 |
-| 16.00 € | [Tio Pep Cubeja 2026](https://www.worldcubeassociation.org/competitions/TioPepCubeja2026) | 2026-08-01 |
 
 ### 2025
 

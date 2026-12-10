@@ -1,7 +1,7 @@
 ## Más competiciones delegadas en una ciudad
 
 *Nota: Solo se incluyen delegados españoles y competiciones celebradas en España.*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 
 ### Madrid

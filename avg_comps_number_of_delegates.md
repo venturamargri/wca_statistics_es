@@ -1,7 +1,7 @@
 ## Media de competiciones previas de los delegados según número de delegados
 
 *Nota: Agrupa las competiciones según el número de delegados asignados y muestra aquellas con mayor media de competiciones disputadas por sus delegados hasta esa fecha.*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 
 ### 19 Delegates
@@ -9,6 +9,12 @@
 | Competición | Delegados | Media de competiciones de los delegados |
 | :--- | :--- | ---: |
 | [WCA European Championship 2024](https://www.worldcubeassociation.org/competitions/Euro2024) | [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01), [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01), [Anton Piau](https://www.worldcubeassociation.org/persons/2008PIAU01), [Callum James Goodyear-Jørgensen](https://www.worldcubeassociation.org/persons/2012GOOD02), [Daniel Vædele Egdal](https://www.worldcubeassociation.org/persons/2013EGDA01), [Daniel Wallin](https://www.worldcubeassociation.org/persons/2013WALL03), [Ioannis Papadopoulos](https://www.worldcubeassociation.org/persons/2013PAPA01), [Jernej Omulec](https://www.worldcubeassociation.org/persons/2010OMUL01), [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18), [Lina Weyer](https://www.worldcubeassociation.org/persons/2009TISS01), [Mary Hennessy](https://www.worldcubeassociation.org/persons/2015HENN02), [Matteo Provasi](https://www.worldcubeassociation.org/persons/2009PROV01), [Pauline Bonnaudet](https://www.worldcubeassociation.org/persons/2009BONN01), [Philippe Virouleau](https://www.worldcubeassociation.org/persons/2008VIRO01), [Przemysław Rogalski](https://www.worldcubeassociation.org/persons/2013ROGA02), [Ron van Bruchem](https://www.worldcubeassociation.org/persons/2003BRUC01), [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37), [Simone Cantarelli](https://www.worldcubeassociation.org/persons/2012CANT02), [Ulrik Bredland](https://www.worldcubeassociation.org/persons/2012BRED01) | 142.26 |
+
+### 13 Delegates
+
+| Competición | Delegados | Media de competiciones de los delegados |
+| :--- | :--- | ---: |
+| [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026) | [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01), [Alberto Romero Fernández](https://www.worldcubeassociation.org/persons/2015ROME03), [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01), [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01), [Ben Royce](https://www.worldcubeassociation.org/persons/2015ROYC01), [Guillaume Bernard](https://www.worldcubeassociation.org/persons/2024BERN05), [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08), [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18), [Pedro Azevedo](https://www.worldcubeassociation.org/persons/2018AZEV03), [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11), [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02), [Rocío Fernández Usero](https://www.worldcubeassociation.org/persons/2014USER01), [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 108.08 |
 
 ### 10 Delegates
 

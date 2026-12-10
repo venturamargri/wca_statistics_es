@@ -1,19 +1,19 @@
 ## Participación femenina en organización y delegación
 
 *Nota: Mujeres que más competiciones oficiales celebradas en España han organizado o delegado. El total cuenta competiciones distintas (si ejerció ambos roles en el mismo torneo, cuenta una sola vez).*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 | Persona | Organizadas | Delegadas | Total |
 | :--- | ---: | ---: | ---: |
-| [Rocío Fernández Usero](https://www.worldcubeassociation.org/persons/2014USER01) | 12 | 15 | 25 |
+| [Rocío Fernández Usero](https://www.worldcubeassociation.org/persons/2014USER01) | 12 | 16 | 26 |
 | [Laura Tarrés Gimeno](https://www.worldcubeassociation.org/persons/2015GIME02) | 15 | 0 | 15 |
 | [María Ángeles García Franco](https://www.worldcubeassociation.org/persons/2018FRAN17) | 11 | 2 | 12 |
 | [Mar Gallego Vicente](https://www.worldcubeassociation.org/persons/2013VICE01) | 12 | 0 | 12 |
 | [Gladys Garcés](https://www.worldcubeassociation.org/persons/2018NAYL01) | 11 | 0 | 11 |
 | [Sofía Guerrero Neto](https://www.worldcubeassociation.org/persons/2017NETO02) | 11 | 0 | 11 |
 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | 8 | 0 | 8 |
+| [Astrid Gómez Martin](https://www.worldcubeassociation.org/persons/2022MART26) | 7 | 0 | 7 |
 | [Ana Iglesias Arias](https://www.worldcubeassociation.org/persons/2022ARIA03) | 6 | 0 | 6 |
-| [Astrid Gómez Martin](https://www.worldcubeassociation.org/persons/2022MART26) | 6 | 0 | 6 |
 | [Nadia Ghadban Gimeno](https://www.worldcubeassociation.org/persons/2017GIME01) | 6 | 0 | 6 |
 | [Nuria Soria García](https://www.worldcubeassociation.org/persons/2022GARC12) | 6 | 0 | 6 |
 | [Jaione Bengoetxea Azurmendi](https://www.worldcubeassociation.org/persons/2023AZUR01) | 3 | 2 | 5 |

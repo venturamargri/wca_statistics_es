@@ -1,47 +1,49 @@
 ## Podios en el Campeonato de España por persona
 
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 | Persona | Oro | Plata | Bronce | Total |
 | :--- | :--: | :--: | :--: | :--: |
-| [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | **26** | 15 | 22 | 63 |
+| [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | **26** | 17 | 22 | 65 |
 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | **18** | 6 | 3 | 27 |
 | [David Calvo Vivas](https://www.worldcubeassociation.org/persons/2005CALV02) | **10** | 6 | 1 | 17 |
-| [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | **10** | 4 | 8 | 22 |
+| [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | **10** | 4 | 9 | 23 |
 | [Ernesto Fernández Regueira](https://www.worldcubeassociation.org/persons/2004FERN01) | **10** | 4 | 0 | 14 |
 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | **9** | 5 | 7 | 21 |
 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | **9** | 5 | 0 | 14 |
-| [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | **8** | 13 | 8 | 29 |
+| [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | **8** | 14 | 9 | 31 |
 | [Rodrigo Septién Rodríguez](https://www.worldcubeassociation.org/persons/2008SEPT01) | **7** | 5 | 2 | 14 |
-| [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | **7** | 3 | 5 | 15 |
+| [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | **7** | 4 | 7 | 18 |
 | [Jorge Castillo Matas](https://www.worldcubeassociation.org/persons/2011MATA01) | **6** | 11 | 11 | 28 |
 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) | **6** | 11 | 9 | 26 |
 | [Pablo Aguilar Dominguez](https://www.worldcubeassociation.org/persons/2010AGUI04) | **6** | 6 | 5 | 17 |
 | [Jorge Morata Carrasco](https://www.worldcubeassociation.org/persons/2008MORA02) | **6** | 3 | 3 | 12 |
 | [Carlos Tapp](https://www.worldcubeassociation.org/persons/2013TAPP01) | **6** | 2 | 3 | 11 |
 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | **5** | 9 | 2 | 16 |
-| [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | **5** | 7 | 10 | 22 |
+| [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | **5** | 7 | 11 | 23 |
+| [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | **5** | 2 | 2 | 9 |
 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) | **4** | 5 | 9 | 18 |
 | [Carlos Angosto Hernández](https://www.worldcubeassociation.org/persons/2005ANGO01) | **4** | 4 | 0 | 8 |
 | [Alejandro Riveiro Rodríguez](https://www.worldcubeassociation.org/persons/2008RODR01) | **4** | 3 | 8 | 15 |
 | [Ángel de Jaén Gotarredona](https://www.worldcubeassociation.org/persons/2007GOTA01) | **4** | 1 | 1 | 6 |
 | [Javier Cabezuelo Sánchez](https://www.worldcubeassociation.org/persons/2007SANC01) | **4** | 1 | 1 | 6 |
 | [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) | **4** | 0 | 3 | 7 |
-| [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | **4** | 0 | 2 | 6 |
+| [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | **3** | 5 | 4 | 12 |
 | [Marcos Aparicio Caro](https://www.worldcubeassociation.org/persons/2016CARO06) | **3** | 5 | 1 | 9 |
 | [Guillermo Conde Gil](https://www.worldcubeassociation.org/persons/2008COND01) | **3** | 4 | 3 | 10 |
 | [Jaime Calzado Gomez](https://www.worldcubeassociation.org/persons/2018GOME06) | **3** | 3 | 1 | 7 |
 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | **3** | 2 | 3 | 8 |
+| [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) | **3** | 2 | 1 | 6 |
 | [Alejandro Aguado Barahona](https://www.worldcubeassociation.org/persons/2007AGUA01) | **3** | 1 | 8 | 12 |
-| [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | **3** | 1 | 0 | 4 |
+| [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | **3** | 1 | 2 | 6 |
 | [Daniel Ortiga Villatoro](https://www.worldcubeassociation.org/persons/2007ORTI01) | **3** | 0 | 0 | 3 |
-| [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | **2** | 4 | 3 | 9 |
+| [Samuel María Liñares](https://www.worldcubeassociation.org/persons/2022LINA04) | **3** | 0 | 0 | 3 |
+| [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | **2** | 2 | 0 | 4 |
 | [Asier Cardoso Sánchez](https://www.worldcubeassociation.org/persons/2009SANC06) | **2** | 2 | 0 | 4 |
-| [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) | **2** | 2 | 0 | 4 |
 | [Manuel López Sheriff](https://www.worldcubeassociation.org/persons/2007LOPE01) | **2** | 1 | 3 | 6 |
 | [Rodrigo Pueblas Núñez](https://www.worldcubeassociation.org/persons/2014NUNE05) | **2** | 1 | 1 | 4 |
 | [Javier Vega Aramburu](https://www.worldcubeassociation.org/persons/2009ARAM01) | **2** | 1 | 0 | 3 |
-| [Samuel María Liñares](https://www.worldcubeassociation.org/persons/2022LINA04) | **2** | 0 | 0 | 2 |
+| [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) | **2** | 0 | 0 | 2 |
 | [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) | **1** | 7 | 3 | 11 |
 | [Marcos Ameijeiras Moreno](https://www.worldcubeassociation.org/persons/2008MORE01) | **1** | 5 | 2 | 8 |
 | [Javier París](https://www.worldcubeassociation.org/persons/2005PARI01) | **1** | 4 | 3 | 8 |
@@ -51,15 +53,17 @@
 | [Javier Hernandez Requena](https://www.worldcubeassociation.org/persons/2012REQU01) | **1** | 2 | 3 | 6 |
 | [Gonzalo Orellana Barrasa](https://www.worldcubeassociation.org/persons/2010OREL02) | **1** | 2 | 2 | 5 |
 | [Javier López Fernández](https://www.worldcubeassociation.org/persons/2016FERN07) | **1** | 2 | 2 | 5 |
-| [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | **1** | 2 | 0 | 3 |
+| [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) | **1** | 1 | 1 | 3 |
 | [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) | **1** | 1 | 0 | 2 |
 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | **1** | 1 | 0 | 2 |
+| [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | **1** | 1 | 0 | 2 |
 | [Diego Millán Otón](https://www.worldcubeassociation.org/persons/2012OTAN01) | **1** | 1 | 0 | 2 |
 | [Ismael Garcia Salgado](https://www.worldcubeassociation.org/persons/2010GARC06) | **1** | 1 | 0 | 2 |
 | [Julio Perugorria Lorente](https://www.worldcubeassociation.org/persons/2014LORE02) | **1** | 1 | 0 | 2 |
 | [Lucas Benito Rolando](https://www.worldcubeassociation.org/persons/2010BENI02) | **1** | 0 | 3 | 4 |
 | [Javier Espinosa García](https://www.worldcubeassociation.org/persons/2010ESPI01) | **1** | 0 | 2 | 3 |
-| [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | **1** | 0 | 0 | 1 |
+| [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | **1** | 0 | 1 | 2 |
+| [Asier Prieto Manzarraga](https://www.worldcubeassociation.org/persons/2023MANZ03) | **1** | 0 | 0 | 1 |
 | [Blai Solernou Lòpez](https://www.worldcubeassociation.org/persons/2012LAPE01) | **1** | 0 | 0 | 1 |
 | [Daniel Prieto Paz](https://www.worldcubeassociation.org/persons/2008PRIE01) | **1** | 0 | 0 | 1 |
 | [Eki Gartzia González](https://www.worldcubeassociation.org/persons/2013GONZ05) | **1** | 0 | 0 | 1 |
@@ -68,9 +72,7 @@
 | [Isabel Casado Cascajo](https://www.worldcubeassociation.org/persons/2008CASC01) | **1** | 0 | 0 | 1 |
 | [Jorge Marín Segovia](https://www.worldcubeassociation.org/persons/2016SEGO02) | **1** | 0 | 0 | 1 |
 | [José María García Carrión](https://www.worldcubeassociation.org/persons/2016CARR02) | **1** | 0 | 0 | 1 |
-| [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | **1** | 0 | 0 | 1 |
 | [Raúl Serrano Martínez](https://www.worldcubeassociation.org/persons/2017MART16) | **1** | 0 | 0 | 1 |
-| [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) | **1** | 0 | 0 | 1 |
 | [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) | **0** | 4 | 1 | 5 |
 | [Daniel Borrajo Gutiérrez](https://www.worldcubeassociation.org/persons/2008BORR01) | **0** | 2 | 3 | 5 |
 | [Jesús Masanet García](https://www.worldcubeassociation.org/persons/2004MASA01) | **0** | 2 | 3 | 5 |
@@ -78,17 +80,17 @@
 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | **0** | 2 | 2 | 4 |
 | [Alberto Rubio](https://www.worldcubeassociation.org/persons/2005RUBI01) | **0** | 2 | 1 | 3 |
 | [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) | **0** | 2 | 1 | 3 |
+| [Ibai Tobar Argaiz](https://www.worldcubeassociation.org/persons/2018ARGA01) | **0** | 2 | 1 | 3 |
 | [Pau Vela García](https://www.worldcubeassociation.org/persons/2009GARC04) | **0** | 2 | 1 | 3 |
 | [Ignacio Soto Bustos](https://www.worldcubeassociation.org/persons/2008SOTO01) | **0** | 2 | 0 | 2 |
 | [Rafael Rodriguez Santana](https://www.worldcubeassociation.org/persons/2012SANT12) | **0** | 1 | 6 | 7 |
 | [Alejandro Lamas Pérez](https://www.worldcubeassociation.org/persons/2006LAMA01) | **0** | 1 | 2 | 3 |
-| [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) | **0** | 1 | 1 | 2 |
+| [Aitor Javier Rubio Pozuelo](https://www.worldcubeassociation.org/persons/2022POZU01) | **0** | 1 | 1 | 2 |
 | [Arnau Mora Tarragona](https://www.worldcubeassociation.org/persons/2010TARR01) | **0** | 1 | 1 | 2 |
-| [Ibai Tobar Argaiz](https://www.worldcubeassociation.org/persons/2018ARGA01) | **0** | 1 | 1 | 2 |
 | [Jaume Martínez Vanaclocha](https://www.worldcubeassociation.org/persons/2010MART02) | **0** | 1 | 1 | 2 |
 | [José Antonio Domínguez Miguel](https://www.worldcubeassociation.org/persons/2004ANTO01) | **0** | 1 | 1 | 2 |
 | [Sergi Sabat](https://www.worldcubeassociation.org/persons/2010SABA01) | **0** | 1 | 1 | 2 |
-| [Aitor Javier Rubio Pozuelo](https://www.worldcubeassociation.org/persons/2022POZU01) | **0** | 1 | 0 | 1 |
+| [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | **0** | 1 | 0 | 1 |
 | [Alejandro Jiménez Hernández](https://www.worldcubeassociation.org/persons/2022HERN16) | **0** | 1 | 0 | 1 |
 | [Álvaro González Vizuete](https://www.worldcubeassociation.org/persons/2018VIZU01) | **0** | 1 | 0 | 1 |
 | [Antoni Guiscafrè Rosselló](https://www.worldcubeassociation.org/persons/2017ROSS03) | **0** | 1 | 0 | 1 |
@@ -110,6 +112,7 @@
 | [Jorge Orrite De Alba](https://www.worldcubeassociation.org/persons/2015ORRI01) | **0** | 0 | 2 | 2 |
 | [Alberto Cuesta](https://www.worldcubeassociation.org/persons/2005CUES01) | **0** | 0 | 1 | 1 |
 | [Alejandro Soriano Compta](https://www.worldcubeassociation.org/persons/2018SORI06) | **0** | 0 | 1 | 1 |
+| [Arnau López García](https://www.worldcubeassociation.org/persons/2024GARC49) | **0** | 0 | 1 | 1 |
 | [Artur Miralles Hernàndez](https://www.worldcubeassociation.org/persons/2015HERN17) | **0** | 0 | 1 | 1 |
 | [Hugo Barjollo Morales](https://www.worldcubeassociation.org/persons/2024MORA08) | **0** | 0 | 1 | 1 |
 | [Ismael Lorente](https://www.worldcubeassociation.org/persons/2016LORE02) | **0** | 0 | 1 | 1 |
@@ -122,6 +125,7 @@
 | [Mikel Manterola Zarraga](https://www.worldcubeassociation.org/persons/2024ZARR01) | **0** | 0 | 1 | 1 |
 | [Muxi Yan](https://www.worldcubeassociation.org/persons/2022YANM02) | **0** | 0 | 1 | 1 |
 | [Nerea Irasuegui](https://www.worldcubeassociation.org/persons/2007IRAS02) | **0** | 0 | 1 | 1 |
+| [Oriol Mas Alarcón](https://www.worldcubeassociation.org/persons/2023ALAR04) | **0** | 0 | 1 | 1 |
 | [Oscar Sánchez Najarro](https://www.worldcubeassociation.org/persons/2017NAJA02) | **0** | 0 | 1 | 1 |
 | [Pedro Luis Muñoz Yañez](https://www.worldcubeassociation.org/persons/2004LUIS03) | **0** | 0 | 1 | 1 |
 | [Ricardo Bayona Salvador](https://www.worldcubeassociation.org/persons/2014SALV02) | **0** | 0 | 1 | 1 |

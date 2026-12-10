@@ -1,7 +1,7 @@
 ## Cuota media de inscripción por provincia
 
 *Nota: Provincia o ciudad autónoma calculada a partir de las coordenadas de la competición (50 provincias y 2 ciudades autónomas). Solo se incluyen competiciones en EUR.*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 
 ### 2026
@@ -27,6 +27,7 @@
 | Sevilla | 15.00 € | 6 |
 | Murcia | 15.00 € | 3 |
 | Málaga | 15.00 € | 3 |
+| Bizkaia/Vizcaya | 14.12 € | 8 |
 | Toledo | 14.00 € | 3 |
 | A Coruña | 13.50 € | 2 |
 | Barcelona | 13.12 € | 8 |
@@ -35,7 +36,6 @@
 | Pontevedra | 12.00 € | 2 |
 | Madrid | 11.85 € | 20 |
 | Navarra | 11.67 € | 6 |
-| Bizkaia/Vizcaya | 10.43 € | 7 |
 | Huelva | 10.00 € | 1 |
 | Palencia | 10.00 € | 1 |
 

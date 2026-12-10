@@ -1,24 +1,24 @@
 ## Tiempo medio de envío de resultados por delegados
 
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 | Delegado | Tiempo medio | Total delegadas |
 | ---: | :--- | ---: |
 | [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01) | 10.76h | 3 |
-| [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 12.26h | 62 |
-| [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 12.67h | 53 |
-| [Rocío Fernández Usero](https://www.worldcubeassociation.org/persons/2014USER01) | 13.15h | 16 |
-| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 13.43h | 13 |
+| [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 12.80h | 63 |
+| [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 13.28h | 54 |
 | [Jaione Bengoetxea Azurmendi](https://www.worldcubeassociation.org/persons/2023AZUR01) | 13.59h | 2 |
-| [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 14.79h | 79 |
-| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 1d 2.85h | 97 |
+| [Rocío Fernández Usero](https://www.worldcubeassociation.org/persons/2014USER01) | 15.09h | 17 |
+| [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 15.18h | 80 |
+| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 15.76h | 14 |
+| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 1d 3.05h | 98 |
 | [Daniel Peñalver Mares](https://www.worldcubeassociation.org/persons/2022MARE04) | 1d 7.14h | 10 |
 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 1d 8.69h | 31 |
-| [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) | 1d 9.93h | 56 |
-| [Alberto Romero Fernández](https://www.worldcubeassociation.org/persons/2015ROME03) | 1d 12.61h | 35 |
-| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 1d 12.96h | 84 |
+| [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) | 1d 10.14h | 57 |
+| [Alberto Romero Fernández](https://www.worldcubeassociation.org/persons/2015ROME03) | 1d 12.87h | 36 |
+| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 1d 13.07h | 85 |
 | [Iván Brigidano Pérez](https://www.worldcubeassociation.org/persons/2016PERE44) | 1d 14.66h | 37 |
-| [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) | 1d 19.10h | 53 |
+| [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) | 1d 19.15h | 54 |
 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) | 1d 23.09h | 39 |
 | [María Ángeles García Franco](https://www.worldcubeassociation.org/persons/2018FRAN17) | 2d 14.80h | 2 |
 | [Pau Carbonell](https://www.worldcubeassociation.org/persons/2021CARB01) | 2d 19.12h | 4 |

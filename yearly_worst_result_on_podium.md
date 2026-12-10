@@ -1,7 +1,7 @@
 ## Peor resultado que logró podio por año en competiciones en España
 
 *Nota: Solo finales de competidores españoles en competiciones celebradas en España. Se ignoran resultados donde la métrica principal sea DNF.*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 
 ### 2026
@@ -248,9 +248,9 @@
 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | **15:13.00** | DNF | [No Veas Ocaña 2026](https://www.worldcubeassociation.org/competitions/NoVeasOcana2026/results/podiums#e555bf) | 1 |
 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | **14:34.00** | DNF | [Begastri Open 2026](https://www.worldcubeassociation.org/competitions/BegastriOpen2026/results/podiums#e555bf) | 2 |
 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | **14:21.00** | DNF | [Amore Amorebieta Open 2026](https://www.worldcubeassociation.org/competitions/AmoreAmorebietaOpen2026/results/podiums#e555bf) | 3 |
+| [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | **10:25.00** | DNF | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/podiums#e555bf) | 3 |
 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | **9:29.85** | DNF | [Cehegín Callao 2026](https://www.worldcubeassociation.org/competitions/CeheginCallao2026/results/podiums#e555bf) | 1 |
 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | **7:35.33** | 8:06.19 | [Parets Open 2026](https://www.worldcubeassociation.org/competitions/ParetsOpen2026/results/podiums#e555bf) | 1 |
-| [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | **6:28.84** | 7:28.03 | [Alella Open 2026](https://www.worldcubeassociation.org/competitions/AlellaOpen2026/results/podiums#e555bf) | 1 |
 
 #### 3x3x3 Multi-Blind
 

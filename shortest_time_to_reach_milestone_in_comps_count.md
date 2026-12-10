@@ -1,6 +1,6 @@
 ## Menor tiempo en alcanzar hitos de competiciones
 
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 
 ### 150 competiciones
@@ -78,9 +78,9 @@
 | 575 | [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) |
 | 596 | [Claudia Insua Conesa](https://www.worldcubeassociation.org/persons/2024CONE01) |
 | 610 | [Miguel Sánchez Escribano](https://www.worldcubeassociation.org/persons/2016ESCR01) |
-| 617 | [Jacobo Vélez Gómez](https://www.worldcubeassociation.org/persons/2024GOME34) |
-| 617 | [Sergio Chaparro Díaz-Cano](https://www.worldcubeassociation.org/persons/2023DIAZ45) |
 | 617 | [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) |
+| 617 | [Sergio Chaparro Díaz-Cano](https://www.worldcubeassociation.org/persons/2023DIAZ45) |
+| 617 | [Jacobo Vélez Gómez](https://www.worldcubeassociation.org/persons/2024GOME34) |
 | 652 | [Víctor Tretyakov Timofeyeva](https://www.worldcubeassociation.org/persons/2023TIMO01) |
 | 658 | [Enzo Perez De Sousa](https://www.worldcubeassociation.org/persons/2023SOUS01) |
 | 673 | [Nur Navarro Figueras](https://www.worldcubeassociation.org/persons/2024FIGU06) |
@@ -99,8 +99,8 @@
 | 225 | [Joel de Villelongue Stingaci](https://www.worldcubeassociation.org/persons/2024STIN01) |
 | 225 | [David Rosado De La Dehesa](https://www.worldcubeassociation.org/persons/2024DEHE01) |
 | 232 | [Jan Budzowski Perdomo](https://www.worldcubeassociation.org/persons/2024PERD02) |
-| 239 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) |
 | 239 | [Sara Herrero Vela](https://www.worldcubeassociation.org/persons/2023VELA28) |
+| 239 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) |
 | 239 | [Rafa Diranzo Argatu](https://www.worldcubeassociation.org/persons/2024ARGA01) |
 | 239 | [Diego Sanz Fernández-Regatillo](https://www.worldcubeassociation.org/persons/2025FERN42) |
 | 239 | [Izan Pozo Fernández](https://www.worldcubeassociation.org/persons/2026FERN06) |
@@ -114,25 +114,25 @@
 
 | Días | Persona |
 | ---: | :--- |
-| 57 | [Emma Vazquez Maldonado](https://www.worldcubeassociation.org/persons/2026MALD01) |
 | 57 | [Ainhoa Sáez de Langarica Cordero](https://www.worldcubeassociation.org/persons/2026CORD01) |
-| 64 | [Andres Mellado Luna](https://www.worldcubeassociation.org/persons/2026LUNA02) |
+| 57 | [Emma Vazquez Maldonado](https://www.worldcubeassociation.org/persons/2026MALD01) |
 | 64 | [Laura Martínez Duque](https://www.worldcubeassociation.org/persons/2026DUQU02) |
+| 64 | [Andres Mellado Luna](https://www.worldcubeassociation.org/persons/2026LUNA02) |
 | 71 | [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01) |
 | 77 | [Arnau Sales Rodríguez](https://www.worldcubeassociation.org/persons/2024RODR91) |
-| 78 | [David Rosado De La Dehesa](https://www.worldcubeassociation.org/persons/2024DEHE01) |
 | 78 | [Luis Palomar París](https://www.worldcubeassociation.org/persons/2018PARI11) |
+| 78 | [David Rosado De La Dehesa](https://www.worldcubeassociation.org/persons/2024DEHE01) |
 | 85 | [Ricard Albí Bros](https://www.worldcubeassociation.org/persons/2016BROS02) |
 | 85 | [Ander López Garrués](https://www.worldcubeassociation.org/persons/2024GARR09) |
 | 86 | [Alejandro José Piguave Illescas](https://www.worldcubeassociation.org/persons/2024ILLE02) |
 | 92 | [Iris Valverde Blanco](https://www.worldcubeassociation.org/persons/2022BLAN01) |
 | 97 | [Javier Álvarez Suárez](https://www.worldcubeassociation.org/persons/2017SUAR04) |
+| 99 | [Jon Larruzea Marijuan](https://www.worldcubeassociation.org/persons/2023MARI07) |
+| 99 | [Antonio Fernández Bernal](https://www.worldcubeassociation.org/persons/2024BERN23) |
 | 99 | [Jaime Olivé](https://www.worldcubeassociation.org/persons/2022OLIV01) |
 | 99 | [Adriel Kachappilly Pandary](https://www.worldcubeassociation.org/persons/2026PAND02) |
-| 99 | [Antonio Fernández Bernal](https://www.worldcubeassociation.org/persons/2024BERN23) |
-| 99 | [Jon Larruzea Marijuan](https://www.worldcubeassociation.org/persons/2023MARI07) |
-| 106 | [Miguel Sánchez Escribano](https://www.worldcubeassociation.org/persons/2016ESCR01) |
 | 106 | [Federico Tomás Cazorla Alcalde](https://www.worldcubeassociation.org/persons/2025ALCA01) |
+| 106 | [Miguel Sánchez Escribano](https://www.worldcubeassociation.org/persons/2016ESCR01) |
 | 107 | [Daniel Ruiz Tapia](https://www.worldcubeassociation.org/persons/2025TAPI12) |
 
 

@@ -1,11 +1,11 @@
 ## Más aciertos N/N en 3x3x3 Multi-Blind
 
 *Nota: Intentos de 3x3x3 Multi-Blind con todos los cubos resueltos (0 fallos). Mínimo 3 aciertos N/N.*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 | Persona | Aciertos N/N | Desglose |
 | :--- | ---: | :--- |
-| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 20 | 3/3, 5/5, 6/6 (8), 7/7, 8/8 (4), 9/9 (2), 10/10 (2), 11/11 |
+| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 21 | 3/3, 5/5, 6/6 (8), 7/7, 8/8 (4), 9/9 (3), 10/10 (2), 11/11 |
 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | 14 | 2/2, 3/3, 5/5 (4), 12/12, 14/14, 15/15, 16/16, 19/19, 23/23, 26/26 (2) |
 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) | 14 | 2/2, 3/3, 4/4 (2), 5/5 (8), 8/8, 9/9 |
 | [David Ruscalleda Gómez](https://www.worldcubeassociation.org/persons/2013GOME02) | 7 | 2/2, 3/3, 7/7, 8/8, 9/9 (2), 10/10 |
@@ -15,10 +15,10 @@
 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | 6 | 2/2 (2), 3/3 (2), 4/4 (2) |
 | [Javier Hernandez Requena](https://www.worldcubeassociation.org/persons/2012REQU01) | 5 | 5/5 (2), 7/7, 9/9, 10/10 |
 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 5 | 4/4, 6/6, 7/7 (2), 10/10 |
+| [Marco Criado Gómez](https://www.worldcubeassociation.org/persons/2022GOME12) | 5 | 4/4, 6/6, 7/7, 8/8, 9/9 |
 | [Ángel de Jaén Gotarredona](https://www.worldcubeassociation.org/persons/2007GOTA01) | 4 | 3/3, 4/4, 5/5, 8/8 |
 | [Diego Millán Otón](https://www.worldcubeassociation.org/persons/2012OTAN01) | 4 | 3/3, 4/4, 7/7, 8/8 |
 | [Iago González Carballo](https://www.worldcubeassociation.org/persons/2017CARB01) | 4 | 2/2, 3/3, 6/6, 8/8 |
-| [Marco Criado Gómez](https://www.worldcubeassociation.org/persons/2022GOME12) | 4 | 4/4, 6/6, 7/7, 8/8 |
 | [Jaime Calzado Gomez](https://www.worldcubeassociation.org/persons/2018GOME06) | 4 | 2/2 (2), 4/4, 5/5 |
 | [Manuel López Sheriff](https://www.worldcubeassociation.org/persons/2007LOPE01) | 4 | 3/3 (2), 5/5 (2) |
 | [Marcos Plaza Nocito](https://www.worldcubeassociation.org/persons/2018NOCI01) | 4 | 2/2, 3/3, 4/4, 5/5 |

@@ -1,7 +1,7 @@
 ## Mejor primer average
 
 *Nota: Mejor average conseguido la primera vez que se participa oficialmente en cada categoría.*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -153,8 +153,8 @@
 | ---: | :--- |
 | 4.52 | [Andrés Arenas Sánchez](https://www.worldcubeassociation.org/persons/2022SANC04) |
 | 5.66 | [Héctor Sanchis Miedes](https://www.worldcubeassociation.org/persons/2022MIED01) |
-| 5.74 | [Asier Martín Poves](https://www.worldcubeassociation.org/persons/2023POVE01) |
 | 5.74 | [Marcos Saborido Rey](https://www.worldcubeassociation.org/persons/2016REYM01) |
+| 5.74 | [Asier Martín Poves](https://www.worldcubeassociation.org/persons/2023POVE01) |
 | 5.97 | [Nicolas Cano Bolado](https://www.worldcubeassociation.org/persons/2022BOLA03) |
 | 6.07 | [Ángel González Benedicto](https://www.worldcubeassociation.org/persons/2023BENE02) |
 | 6.19 | [Darío Ramírez Pino](https://www.worldcubeassociation.org/persons/2024PINO01) |
@@ -188,8 +188,8 @@
 | 6.47 | [Jan Banegas i Ruiz](https://www.worldcubeassociation.org/persons/2023RUIZ31) |
 | 6.59 | [Jorge Sampedro Saiz](https://www.worldcubeassociation.org/persons/2019SAIZ01) |
 | 6.65 | [Andrés Arenas Sánchez](https://www.worldcubeassociation.org/persons/2022SANC04) |
-| 6.75 | [Ekain Bengoetxea Olano](https://www.worldcubeassociation.org/persons/2025OLAN01) |
 | 6.75 | [Jorge Ruiz Mejía](https://www.worldcubeassociation.org/persons/2017MEJI04) |
+| 6.75 | [Ekain Bengoetxea Olano](https://www.worldcubeassociation.org/persons/2025OLAN01) |
 | 6.81 | [Pablo Ortega Rubio](https://www.worldcubeassociation.org/persons/2016RUBI02) |
 
 ### Square-1

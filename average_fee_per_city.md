@@ -1,13 +1,14 @@
 ## Cuota media de inscripción por ciudad
 
 *Nota: Solo se incluyen competiciones en EUR con al menos 2 ediciones en el mismo año.*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 
 ### 2026
 
 | Ciudad | Cuota media | Competiciones |
 | :--- | ---: | ---: |
+| Barakaldo, Bizkaia | 22.50 € | 2 |
 | Cehegín, Murcia | 15.00 € | 2 |
 | Ocaña, Toledo | 15.00 € | 2 |
 | Urnieta, Gipuzkoa | 15.00 € | 2 |

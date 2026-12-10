@@ -1,7 +1,7 @@
 ## Competiciones disputadas por provincia
 
 *Nota: Provincia o ciudad autónoma calculada a partir de las coordenadas de la competición (50 provincias y 2 ciudades autónomas).*
-*Actualizado el 7 de diciembre de 2026*
+*Actualizado el 10 de diciembre de 2026*
 
 
 ### Madrid
@@ -41,40 +41,40 @@ _Total de competiciones: 101_
 | [Rafael Alférez Robisco](https://www.worldcubeassociation.org/persons/2015ROBI03) | 33 |
 
 ### Bizkaia/Vizcaya
-_Total de competiciones: 56_
+_Total de competiciones: 57_
 
 | Persona | Competiciones |
 | :--- | ---: |
-| [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 45 |
-| [Jorge Orrite De Alba](https://www.worldcubeassociation.org/persons/2015ORRI01) | 41 |
-| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 40 |
-| [Maider Arce López de Ipiña](https://www.worldcubeassociation.org/persons/2015ARCE04) | 33 |
-| [Roberto Carmona Goikoetxea](https://www.worldcubeassociation.org/persons/2015GOIK01) | 31 |
-| [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) | 28 |
-| [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) | 28 |
-| [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | 27 |
-| [Irene Rábago Bagüés](https://www.worldcubeassociation.org/persons/2022BAGU01) | 26 |
+| [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 46 |
+| [Jorge Orrite De Alba](https://www.worldcubeassociation.org/persons/2015ORRI01) | 42 |
+| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 41 |
+| [Maider Arce López de Ipiña](https://www.worldcubeassociation.org/persons/2015ARCE04) | 34 |
+| [Roberto Carmona Goikoetxea](https://www.worldcubeassociation.org/persons/2015GOIK01) | 32 |
+| [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) | 29 |
+| [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) | 29 |
+| [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | 28 |
+| [Irene Rábago Bagüés](https://www.worldcubeassociation.org/persons/2022BAGU01) | 27 |
+| [Peio Calonge Aurtenetxe](https://www.worldcubeassociation.org/persons/2019CALO01) | 26 |
 | [Erik Román Pérez](https://www.worldcubeassociation.org/persons/2010PERE05) | 26 |
-| [Peio Calonge Aurtenetxe](https://www.worldcubeassociation.org/persons/2019CALO01) | 25 |
-| [Agus Wals](https://www.worldcubeassociation.org/persons/2016WALS01) | 25 |
-| [Asier González Santocildes](https://www.worldcubeassociation.org/persons/2017GONZ24) | 25 |
-| [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | 24 |
-| [Gabriel Rasines Rodríguez](https://www.worldcubeassociation.org/persons/2022RODR52) | 24 |
+| [Agus Wals](https://www.worldcubeassociation.org/persons/2016WALS01) | 26 |
+| [Asier González Santocildes](https://www.worldcubeassociation.org/persons/2017GONZ24) | 26 |
+| [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | 25 |
+| [Gabriel Rasines Rodríguez](https://www.worldcubeassociation.org/persons/2022RODR52) | 25 |
+| [Unai Castillo Erro](https://www.worldcubeassociation.org/persons/2017ERRO01) | 23 |
 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) | 23 |
-| [Unai Castillo Erro](https://www.worldcubeassociation.org/persons/2017ERRO01) | 22 |
-| [Ekaitz Rey González](https://www.worldcubeassociation.org/persons/2017GONZ50) | 21 |
-| [Ibai Tobar Argaiz](https://www.worldcubeassociation.org/persons/2018ARGA01) | 21 |
+| [Ekaitz Rey González](https://www.worldcubeassociation.org/persons/2017GONZ50) | 22 |
+| [Ibai Tobar Argaiz](https://www.worldcubeassociation.org/persons/2018ARGA01) | 22 |
 | [Javier Santos](https://www.worldcubeassociation.org/persons/2006SANT01) | 21 |
-| [Eki Gartzia González](https://www.worldcubeassociation.org/persons/2013GONZ05) | 20 |
+| [Jon Larruzea Marijuan](https://www.worldcubeassociation.org/persons/2023MARI07) | 21 |
 | [Julio Perugorria Lorente](https://www.worldcubeassociation.org/persons/2014LORE02) | 20 |
-| [Jon Larruzea Marijuan](https://www.worldcubeassociation.org/persons/2023MARI07) | 20 |
-| [Óscar Gervasini Lois](https://www.worldcubeassociation.org/persons/2023LOIS01) | 19 |
-| [Astrid Gómez Martin](https://www.worldcubeassociation.org/persons/2022MART26) | 19 |
+| [Astrid Gómez Martin](https://www.worldcubeassociation.org/persons/2022MART26) | 20 |
+| [Eki Gartzia González](https://www.worldcubeassociation.org/persons/2013GONZ05) | 20 |
+| [Óscar Gervasini Lois](https://www.worldcubeassociation.org/persons/2023LOIS01) | 20 |
+| [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | 19 |
+| [Roberto Gastón Gervasini Lois](https://www.worldcubeassociation.org/persons/2023LOIS02) | 18 |
 | [Luis Palomar París](https://www.worldcubeassociation.org/persons/2018PARI11) | 18 |
-| [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | 18 |
-| [Roberto Gastón Gervasini Lois](https://www.worldcubeassociation.org/persons/2023LOIS02) | 17 |
-| [Asier Prieto Manzarraga](https://www.worldcubeassociation.org/persons/2023MANZ03) | 17 |
-| [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) | 16 |
+| [Asier Prieto Manzarraga](https://www.worldcubeassociation.org/persons/2023MANZ03) | 18 |
+| [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) | 17 |
 
 ### Barcelona
 _Total de competiciones: 56_
