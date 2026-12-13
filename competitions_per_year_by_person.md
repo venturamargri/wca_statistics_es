@@ -1,107 +1,107 @@
 ## Competiciones por año por persona
 
-*Actualizado el 10 de diciembre de 2026*
+*Actualizado el 13 de diciembre de 2026*
 
 | Competiciones/año | Competiciones | Años | Persona |
 | ---: | ---: | ---: | :--- |
-| 23.13 | 43 | 1.86 | [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01) |
-| 22.14 | 84 | 3.79 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) |
-| 20.43 | 65 | 3.18 | [Sergio Chaparro Díaz-Cano](https://www.worldcubeassociation.org/persons/2023DIAZ45) |
-| 20.31 | 72 | 3.55 | [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) |
-| 18.90 | 79 | 4.18 | [Javier Lizama Montoya](https://www.worldcubeassociation.org/persons/2022MONT31) |
-| 18.66 | 78 | 4.18 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) |
-| 18.42 | 77 | 4.18 | [Arturo Lizama Montoya](https://www.worldcubeassociation.org/persons/2022MONT30) |
-| 18.34 | 71 | 3.87 | [Víctor Tretyakov Timofeyeva](https://www.worldcubeassociation.org/persons/2023TIMO01) |
-| 16.59 | 55 | 3.32 | [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) |
-| 16.57 | 27 | 1.63 | [Alex Mora](https://www.worldcubeassociation.org/persons/2025MORA11) |
+| 23.10 | 43 | 1.86 | [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01) |
+| 22.12 | 84 | 3.80 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) |
+| 20.41 | 65 | 3.18 | [Sergio Chaparro Díaz-Cano](https://www.worldcubeassociation.org/persons/2023DIAZ45) |
+| 20.29 | 72 | 3.55 | [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) |
+| 18.88 | 79 | 4.18 | [Javier Lizama Montoya](https://www.worldcubeassociation.org/persons/2022MONT31) |
+| 18.65 | 78 | 4.18 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) |
+| 18.41 | 77 | 4.18 | [Arturo Lizama Montoya](https://www.worldcubeassociation.org/persons/2022MONT30) |
+| 18.33 | 71 | 3.87 | [Víctor Tretyakov Timofeyeva](https://www.worldcubeassociation.org/persons/2023TIMO01) |
+| 16.57 | 55 | 3.32 | [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) |
+| 16.55 | 27 | 1.63 | [Alex Mora](https://www.worldcubeassociation.org/persons/2025MORA11) |
 | 16.34 | 181 | 11.08 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
-| 16.09 | 62 | 3.85 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) |
-| 15.55 | 59 | 3.79 | [Jon Larruzea Marijuan](https://www.worldcubeassociation.org/persons/2023MARI07) |
-| 15.51 | 22 | 1.42 | [Marcos Mora Prieto](https://www.worldcubeassociation.org/persons/2025PRIE04) |
-| 15.39 | 67 | 4.35 | [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) |
-| 14.94 | 67 | 4.48 | [Astrid Gómez Martin](https://www.worldcubeassociation.org/persons/2022MART26) |
-| 14.72 | 57 | 3.87 | [Germán García Molina](https://www.worldcubeassociation.org/persons/2023MOLI01) |
-| 14.72 | 66 | 4.48 | [Nuria Soria García](https://www.worldcubeassociation.org/persons/2022GARC12) |
-| 14.46 | 51 | 3.53 | [Leny De Pablo Hosty](https://www.worldcubeassociation.org/persons/2023HOST01) |
-| 14.27 | 35 | 2.45 | [Jacobo Vélez Gómez](https://www.worldcubeassociation.org/persons/2024GOME34) |
-| 14.06 | 45 | 3.20 | [Sara Herrero Vela](https://www.worldcubeassociation.org/persons/2023VELA28) |
+| 16.08 | 62 | 3.85 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) |
+| 15.54 | 59 | 3.80 | [Jon Larruzea Marijuan](https://www.worldcubeassociation.org/persons/2023MARI07) |
+| 15.48 | 22 | 1.42 | [Marcos Mora Prieto](https://www.worldcubeassociation.org/persons/2025PRIE04) |
+| 15.38 | 67 | 4.36 | [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) |
+| 14.93 | 67 | 4.49 | [Astrid Gómez Martin](https://www.worldcubeassociation.org/persons/2022MART26) |
+| 14.71 | 57 | 3.87 | [Germán García Molina](https://www.worldcubeassociation.org/persons/2023MOLI01) |
+| 14.71 | 66 | 4.49 | [Nuria Soria García](https://www.worldcubeassociation.org/persons/2022GARC12) |
+| 14.45 | 51 | 3.53 | [Leny De Pablo Hosty](https://www.worldcubeassociation.org/persons/2023HOST01) |
+| 14.25 | 35 | 2.46 | [Jacobo Vélez Gómez](https://www.worldcubeassociation.org/persons/2024GOME34) |
 | 14.06 | 142 | 10.10 | [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) |
+| 14.05 | 45 | 3.20 | [Sara Herrero Vela](https://www.worldcubeassociation.org/persons/2023VELA28) |
 | 13.95 | 123 | 8.82 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) |
-| 13.86 | 34 | 2.45 | [David Rosado De La Dehesa](https://www.worldcubeassociation.org/persons/2024DEHE01) |
-| 13.73 | 30 | 2.18 | [Claudia Insua Conesa](https://www.worldcubeassociation.org/persons/2024CONE01) |
-| 13.58 | 44 | 3.24 | [Yago Malleiro Cellitti](https://www.worldcubeassociation.org/persons/2023CELL01) |
-| 13.57 | 39 | 2.87 | [Lucía González Garcia-Moya](https://www.worldcubeassociation.org/persons/2024GARC06) |
+| 13.84 | 34 | 2.46 | [David Rosado De La Dehesa](https://www.worldcubeassociation.org/persons/2024DEHE01) |
+| 13.71 | 30 | 2.19 | [Claudia Insua Conesa](https://www.worldcubeassociation.org/persons/2024CONE01) |
+| 13.57 | 44 | 3.24 | [Yago Malleiro Cellitti](https://www.worldcubeassociation.org/persons/2023CELL01) |
+| 13.55 | 39 | 2.88 | [Lucía González Garcia-Moya](https://www.worldcubeassociation.org/persons/2024GARC06) |
 | 13.48 | 139 | 10.31 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
-| 13.23 | 35 | 2.64 | [Nur Navarro Figueras](https://www.worldcubeassociation.org/persons/2024FIGU06) |
-| 13.17 | 54 | 4.10 | [Irene Fraile Menéndez](https://www.worldcubeassociation.org/persons/2022MENE02) |
-| 12.90 | 23 | 1.78 | [Alberto Martínez Rocasolano](https://www.worldcubeassociation.org/persons/2025ROCA01) |
-| 12.88 | 117 | 9.08 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) |
-| 12.82 | 14 | 1.09 | [Diego Sanz Fernández-Regatillo](https://www.worldcubeassociation.org/persons/2025FERN42) |
-| 12.75 | 44 | 3.45 | [Leonardo Jiménez Arias](https://www.worldcubeassociation.org/persons/2023ARIA06) |
-| 12.72 | 39 | 3.07 | [Marcos Caballero Marsilla](https://www.worldcubeassociation.org/persons/2023MARS33) |
+| 13.22 | 35 | 2.65 | [Nur Navarro Figueras](https://www.worldcubeassociation.org/persons/2024FIGU06) |
+| 13.16 | 54 | 4.10 | [Irene Fraile Menéndez](https://www.worldcubeassociation.org/persons/2022MENE02) |
+| 12.88 | 23 | 1.79 | [Alberto Martínez Rocasolano](https://www.worldcubeassociation.org/persons/2025ROCA01) |
+| 12.88 | 117 | 9.09 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) |
+| 12.78 | 14 | 1.10 | [Diego Sanz Fernández-Regatillo](https://www.worldcubeassociation.org/persons/2025FERN42) |
+| 12.74 | 44 | 3.45 | [Leonardo Jiménez Arias](https://www.worldcubeassociation.org/persons/2023ARIA06) |
+| 12.71 | 39 | 3.07 | [Marcos Caballero Marsilla](https://www.worldcubeassociation.org/persons/2023MARS33) |
 | 12.70 | 112 | 8.82 | [Laura Freitas Martín](https://www.worldcubeassociation.org/persons/2018MART18) |
-| 12.68 | 35 | 2.76 | [Maria Luisa Menéndez Atarés](https://www.worldcubeassociation.org/persons/2024ATAR01) |
+| 12.67 | 35 | 2.76 | [Maria Luisa Menéndez Atarés](https://www.worldcubeassociation.org/persons/2024ATAR01) |
 | 12.66 | 140 | 11.06 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) |
 | 12.62 | 97 | 7.69 | [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) |
-| 12.47 | 38 | 3.05 | [Lucas Campaniello González](https://www.worldcubeassociation.org/persons/2023GONZ90) |
-| 12.45 | 26 | 2.09 | [José María Pernas Herrera](https://www.worldcubeassociation.org/persons/2024HERR16) |
-| 12.44 | 52 | 4.18 | [Rodrigo Delgado Martínez](https://www.worldcubeassociation.org/persons/2022MART63) |
-| 12.42 | 35 | 2.82 | [Mikel Manterola Zarraga](https://www.worldcubeassociation.org/persons/2024ZARR01) |
-| 12.22 | 26 | 2.13 | [Adrián Goncalves Romero](https://www.worldcubeassociation.org/persons/2024ROME25) |
-| 12.21 | 55 | 4.50 | [Blanca Hidalgo Domingo](https://www.worldcubeassociation.org/persons/2022DOMI02) |
-| 12.20 | 54 | 4.43 | [Eduardo Lucas Muñoz de Lucas](https://www.worldcubeassociation.org/persons/2022LUCA04) |
-| 12.13 | 43 | 3.55 | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) |
-| 12.02 | 159 | 13.22 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) |
-| 12.00 | 46 | 3.83 | [Enzo Perez De Sousa](https://www.worldcubeassociation.org/persons/2023SOUS01) |
-| 11.99 | 34 | 2.84 | [Hugo Barjollo Morales](https://www.worldcubeassociation.org/persons/2024MORA08) |
-| 11.77 | 53 | 4.50 | [Marco Criado Gómez](https://www.worldcubeassociation.org/persons/2022GOME12) |
+| 12.46 | 38 | 3.05 | [Lucas Campaniello González](https://www.worldcubeassociation.org/persons/2023GONZ90) |
+| 12.43 | 26 | 2.09 | [José María Pernas Herrera](https://www.worldcubeassociation.org/persons/2024HERR16) |
+| 12.43 | 52 | 4.18 | [Rodrigo Delgado Martínez](https://www.worldcubeassociation.org/persons/2022MART63) |
+| 12.41 | 35 | 2.82 | [Mikel Manterola Zarraga](https://www.worldcubeassociation.org/persons/2024ZARR01) |
+| 12.21 | 26 | 2.13 | [Adrián Goncalves Romero](https://www.worldcubeassociation.org/persons/2024ROME25) |
+| 12.20 | 55 | 4.51 | [Blanca Hidalgo Domingo](https://www.worldcubeassociation.org/persons/2022DOMI02) |
+| 12.19 | 54 | 4.43 | [Eduardo Lucas Muñoz de Lucas](https://www.worldcubeassociation.org/persons/2022LUCA04) |
+| 12.12 | 43 | 3.55 | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) |
+| 12.02 | 159 | 13.23 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) |
+| 11.99 | 46 | 3.84 | [Enzo Perez De Sousa](https://www.worldcubeassociation.org/persons/2023SOUS01) |
+| 11.98 | 34 | 2.84 | [Hugo Barjollo Morales](https://www.worldcubeassociation.org/persons/2024MORA08) |
+| 11.76 | 53 | 4.51 | [Marco Criado Gómez](https://www.worldcubeassociation.org/persons/2022GOME12) |
 | 11.75 | 41 | 3.49 | [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) |
-| 11.72 | 31 | 2.64 | [Cristina Ruiz Fernández](https://www.worldcubeassociation.org/persons/2024FERN23) |
+| 11.71 | 31 | 2.65 | [Cristina Ruiz Fernández](https://www.worldcubeassociation.org/persons/2024FERN23) |
 | 11.65 | 44 | 3.78 | [Pablo Fraile Menendez](https://www.worldcubeassociation.org/persons/2023MENE01) |
-| 11.56 | 39 | 3.37 | [Arabel•la Puig Villacorta](https://www.worldcubeassociation.org/persons/2023VILL48) |
-| 11.36 | 54 | 4.75 | [Carlos Cascos González](https://www.worldcubeassociation.org/persons/2022GONZ04) |
-| 11.34 | 30 | 2.64 | [Ander Colmenero Briones](https://www.worldcubeassociation.org/persons/2024BRIO03) |
-| 11.33 | 28 | 2.47 | [Arnau López García](https://www.worldcubeassociation.org/persons/2024GARC49) |
-| 11.23 | 31 | 2.76 | [Andoni Colmenero Briones](https://www.worldcubeassociation.org/persons/2024BRIO01) |
-| 11.08 | 24 | 2.17 | [Axel Saúl Meza Saldarriaga](https://www.worldcubeassociation.org/persons/2024SALD06) |
-| 10.80 | 126 | 11.67 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |
-| 10.76 | 40 | 3.72 | [Javier Fraile Menendez](https://www.worldcubeassociation.org/persons/2023MENE02) |
-| 10.72 | 23 | 2.15 | [Haru Paracuellos Shiraishi](https://www.worldcubeassociation.org/persons/2024SHIR05) |
-| 10.60 | 26 | 2.45 | [Carlos Meza Peraza](https://www.worldcubeassociation.org/persons/2024PERA02) |
-| 10.53 | 45 | 4.27 | [Imanol Azurmendi Huici](https://www.worldcubeassociation.org/persons/2022HUIC01) |
+| 11.55 | 39 | 3.38 | [Arabel•la Puig Villacorta](https://www.worldcubeassociation.org/persons/2023VILL48) |
+| 11.36 | 54 | 4.76 | [Carlos Cascos González](https://www.worldcubeassociation.org/persons/2022GONZ04) |
+| 11.33 | 30 | 2.65 | [Ander Colmenero Briones](https://www.worldcubeassociation.org/persons/2024BRIO03) |
+| 11.31 | 28 | 2.48 | [Arnau López García](https://www.worldcubeassociation.org/persons/2024GARC49) |
+| 11.22 | 31 | 2.76 | [Andoni Colmenero Briones](https://www.worldcubeassociation.org/persons/2024BRIO01) |
+| 11.07 | 24 | 2.17 | [Axel Saúl Meza Saldarriaga](https://www.worldcubeassociation.org/persons/2024SALD06) |
+| 10.79 | 126 | 11.67 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |
+| 10.75 | 40 | 3.72 | [Javier Fraile Menendez](https://www.worldcubeassociation.org/persons/2023MENE02) |
+| 10.70 | 23 | 2.15 | [Haru Paracuellos Shiraishi](https://www.worldcubeassociation.org/persons/2024SHIR05) |
+| 10.59 | 26 | 2.46 | [Carlos Meza Peraza](https://www.worldcubeassociation.org/persons/2024PERA02) |
+| 10.52 | 45 | 4.28 | [Imanol Azurmendi Huici](https://www.worldcubeassociation.org/persons/2022HUIC01) |
 | 10.40 | 127 | 12.21 | [Francisco Montañés Barbudo](https://www.worldcubeassociation.org/persons/2014BARB07) |
 | 10.30 | 47 | 4.56 | [Aitor Javier Rubio Pozuelo](https://www.worldcubeassociation.org/persons/2022POZU01) |
-| 10.24 | 31 | 3.03 | [Miguel Valero Olmo](https://www.worldcubeassociation.org/persons/2023VALE42) |
-| 10.11 | 92 | 9.10 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) |
-| 10.09 | 98 | 9.72 | [Sofía Guerrero Neto](https://www.worldcubeassociation.org/persons/2017NETO02) |
-| 10.07 | 22 | 2.18 | [David Landero Villalón](https://www.worldcubeassociation.org/persons/2024VILL48) |
-| 9.97 | 17 | 1.71 | [Pilar Mesa Blanco](https://www.worldcubeassociation.org/persons/2025BLAN03) |
-| 9.93 | 47 | 4.73 | [Arturo García Sánchez](https://www.worldcubeassociation.org/persons/2022SANC05) |
-| 9.92 | 27 | 2.72 | [Vidal Perea Cívico](https://www.worldcubeassociation.org/persons/2024CIVI01) |
+| 10.23 | 31 | 3.03 | [Miguel Valero Olmo](https://www.worldcubeassociation.org/persons/2023VALE42) |
+| 10.10 | 92 | 9.11 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) |
+| 10.08 | 98 | 9.72 | [Sofía Guerrero Neto](https://www.worldcubeassociation.org/persons/2017NETO02) |
+| 10.06 | 22 | 2.19 | [David Landero Villalón](https://www.worldcubeassociation.org/persons/2024VILL48) |
+| 9.95 | 17 | 1.71 | [Pilar Mesa Blanco](https://www.worldcubeassociation.org/persons/2025BLAN03) |
+| 9.92 | 47 | 4.74 | [Arturo García Sánchez](https://www.worldcubeassociation.org/persons/2022SANC05) |
+| 9.91 | 27 | 2.72 | [Vidal Perea Cívico](https://www.worldcubeassociation.org/persons/2024CIVI01) |
 | 9.90 | 82 | 8.28 | [Luis Palomar París](https://www.worldcubeassociation.org/persons/2018PARI11) |
-| 9.84 | 43 | 4.37 | [Irene Rábago Bagüés](https://www.worldcubeassociation.org/persons/2022BAGU01) |
-| 9.82 | 32 | 3.26 | [Liberto Ventura Mesa](https://www.worldcubeassociation.org/persons/2023MESA04) |
-| 9.78 | 24 | 2.45 | [Israel Morales Muñoz](https://www.worldcubeassociation.org/persons/2024MUNO17) |
+| 9.83 | 43 | 4.37 | [Irene Rábago Bagüés](https://www.worldcubeassociation.org/persons/2022BAGU01) |
+| 9.81 | 32 | 3.26 | [Liberto Ventura Mesa](https://www.worldcubeassociation.org/persons/2023MESA04) |
+| 9.77 | 24 | 2.46 | [Israel Morales Muñoz](https://www.worldcubeassociation.org/persons/2024MUNO17) |
 | 9.77 | 50 | 5.12 | [Pau Carbonell](https://www.worldcubeassociation.org/persons/2021CARB01) |
-| 9.69 | 13 | 1.34 | [Gael Galeote Flores](https://www.worldcubeassociation.org/persons/2025FLOR26) |
 | 9.68 | 36 | 3.72 | [Jaione Bengoetxea Azurmendi](https://www.worldcubeassociation.org/persons/2023AZUR01) |
+| 9.67 | 13 | 1.34 | [Gael Galeote Flores](https://www.worldcubeassociation.org/persons/2025FLOR26) |
 | 9.66 | 40 | 4.14 | [Josep Pedragosa Feliu](https://www.worldcubeassociation.org/persons/2022FELI06) |
-| 9.65 | 44 | 4.56 | [Joel Santamaría Arriola](https://www.worldcubeassociation.org/persons/2022ARRI02) |
-| 9.59 | 140 | 14.60 | [Rafael Rodriguez Santana](https://www.worldcubeassociation.org/persons/2012SANT12) |
-| 9.54 | 17 | 1.78 | [Andoni Colmenero Martin](https://www.worldcubeassociation.org/persons/2025MART20) |
-| 9.50 | 83 | 8.74 | [Jaime Calzado Gomez](https://www.worldcubeassociation.org/persons/2018GOME06) |
-| 9.28 | 32 | 3.45 | [Aleix Foguet](https://www.worldcubeassociation.org/persons/2023FOGU01) |
-| 9.23 | 23 | 2.49 | [Patxi Griffiths](https://www.worldcubeassociation.org/persons/2024GRIF09) |
-| 9.23 | 122 | 13.22 | [Sergio Torrijos Santano](https://www.worldcubeassociation.org/persons/2013SANT13) |
-| 9.21 | 12 | 1.30 | [Juan Pablo Ceballos Arenas](https://www.worldcubeassociation.org/persons/2025AREN05) |
-| 9.17 | 39 | 4.25 | [Fernando Granado Torres](https://www.worldcubeassociation.org/persons/2022TORR12) |
-| 9.15 | 10 | 1.09 | [Daniel Ruiz Tapia](https://www.worldcubeassociation.org/persons/2025TAPI12) |
+| 9.64 | 44 | 4.56 | [Joel Santamaría Arriola](https://www.worldcubeassociation.org/persons/2022ARRI02) |
+| 9.58 | 140 | 14.61 | [Rafael Rodriguez Santana](https://www.worldcubeassociation.org/persons/2012SANT12) |
+| 9.52 | 17 | 1.79 | [Andoni Colmenero Martin](https://www.worldcubeassociation.org/persons/2025MART20) |
+| 9.49 | 83 | 8.74 | [Jaime Calzado Gomez](https://www.worldcubeassociation.org/persons/2018GOME06) |
+| 9.27 | 32 | 3.45 | [Aleix Foguet](https://www.worldcubeassociation.org/persons/2023FOGU01) |
+| 9.22 | 122 | 13.23 | [Sergio Torrijos Santano](https://www.worldcubeassociation.org/persons/2013SANT13) |
+| 9.22 | 23 | 2.49 | [Patxi Griffiths](https://www.worldcubeassociation.org/persons/2024GRIF09) |
+| 9.19 | 12 | 1.31 | [Juan Pablo Ceballos Arenas](https://www.worldcubeassociation.org/persons/2025AREN05) |
+| 9.16 | 39 | 4.26 | [Fernando Granado Torres](https://www.worldcubeassociation.org/persons/2022TORR12) |
+| 9.13 | 10 | 1.10 | [Daniel Ruiz Tapia](https://www.worldcubeassociation.org/persons/2025TAPI12) |
 | 9.09 | 88 | 9.68 | [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) |
 | 9.00 | 92 | 10.22 | [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) |
 | 9.00 | 92 | 10.22 | [Mauro Moises López](https://www.worldcubeassociation.org/persons/2016LOPE44) |
-| 9.00 | 85 | 9.45 | [Mikel Pérez Iniesto](https://www.worldcubeassociation.org/persons/2017INIE02) |
+| 8.99 | 85 | 9.45 | [Mikel Pérez Iniesto](https://www.worldcubeassociation.org/persons/2017INIE02) |
 | 8.89 | 100 | 11.25 | [Laura Tarrés Gimeno](https://www.worldcubeassociation.org/persons/2015GIME02) |
-| 8.85 | 37 | 4.18 | [Daniel Peñalver Mares](https://www.worldcubeassociation.org/persons/2022MARE04) |
+| 8.84 | 37 | 4.18 | [Daniel Peñalver Mares](https://www.worldcubeassociation.org/persons/2022MARE04) |
 | 8.80 | 42 | 4.77 | [Almudena Gómez-Sancha López-Barajas](https://www.worldcubeassociation.org/persons/2022GOME03) |
 | 8.79 | 45 | 5.12 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) |
 

@@ -1,7 +1,7 @@
 ## Mayor distancia recorrida entre competiciones
 
 *Nota: Calculada como la suma de distancias en línea recta entre competiciones consecutivas disputadas.*
-*Actualizado el 10 de diciembre de 2026*
+*Actualizado el 13 de diciembre de 2026*
 
 | Persona | Distancia |
 | :--- | ---: |

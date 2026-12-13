@@ -1,7 +1,7 @@
 ## Mayores competiciones
 
 *Nota: Se cuenta a todo competidor con al menos un resultado, independientemente de su nacionalidad.*
-*Actualizado el 10 de diciembre de 2026*
+*Actualizado el 13 de diciembre de 2026*
 
 | Competidores | Competición |
 | ---: | :--- |

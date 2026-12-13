@@ -1,6 +1,6 @@
 ## Tiempo medio de envío de resultados por delegados
 
-*Actualizado el 10 de diciembre de 2026*
+*Actualizado el 13 de diciembre de 2026*
 
 | Delegado | Tiempo medio | Total delegadas |
 | ---: | :--- | ---: |
