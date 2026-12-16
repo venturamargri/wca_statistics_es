@@ -1,7 +1,7 @@
 ## Ciudades con más competiciones cada año
 
 *Nota: Se muestran las 20 ciudades con más competiciones cada año.*
-*Actualizado el 13 de diciembre de 2026*
+*Actualizado el 14 de diciembre de 2026*
 
 
 ### 2026

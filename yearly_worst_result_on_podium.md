@@ -1,7 +1,7 @@
 ## Peor resultado que logró podio por año en competiciones en España
 
 *Nota: Solo finales de competidores españoles en competiciones celebradas en España. Se ignoran resultados donde la métrica principal sea DNF.*
-*Actualizado el 13 de diciembre de 2026*
+*Actualizado el 14 de diciembre de 2026*
 
 
 ### 2026

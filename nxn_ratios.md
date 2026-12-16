@@ -1,7 +1,7 @@
 ## Comparación de NxNxN entre cubos consecutivos
 
 *Nota: Menor proporción entre los averages oficiales (PB) de dos cubos NxNxN consecutivos. Es obligatorio tener average oficial en ambas categorías.*
-*Actualizado el 13 de diciembre de 2026*
+*Actualizado el 14 de diciembre de 2026*
 
 
 ### 7x7x7 / 6x6x6

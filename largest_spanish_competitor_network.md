@@ -1,59 +1,59 @@
 ## Mayor red de competidores españoles distintos
 
 *Nota: Competidores españoles que han coincidido en competición (en cualquier país) con el mayor número de otros competidores españoles distintos, junto al porcentaje sobre el censo histórico español.*
-*Actualizado el 13 de diciembre de 2026*
+*Actualizado el 14 de diciembre de 2026*
 
 | Persona | Españoles distintos | % del histórico |
 | :--- | ---: | ---: |
-| [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 2687 | 47.94% |
-| [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 2499 | 44.59% |
+| [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 2687 | 47.93% |
+| [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 2499 | 44.58% |
 | [Rafael Rodriguez Santana](https://www.worldcubeassociation.org/persons/2012SANT12) | 2342 | 41.78% |
-| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 2322 | 41.43% |
-| [Pedro Luis Muñoz Yañez](https://www.worldcubeassociation.org/persons/2004LUIS03) | 2256 | 40.25% |
-| [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) | 2200 | 39.25% |
+| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 2322 | 41.42% |
+| [Pedro Luis Muñoz Yañez](https://www.worldcubeassociation.org/persons/2004LUIS03) | 2256 | 40.24% |
+| [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) | 2200 | 39.24% |
 | [Jesús Masanet García](https://www.worldcubeassociation.org/persons/2004MASA01) | 2199 | 39.23% |
 | [Rubén Moreno Martinez](https://www.worldcubeassociation.org/persons/2013MART02) | 2190 | 39.07% |
 | [Sergio Torrijos Santano](https://www.worldcubeassociation.org/persons/2013SANT13) | 2161 | 38.55% |
 | [Marcos Ameijeiras Moreno](https://www.worldcubeassociation.org/persons/2008MORE01) | 2153 | 38.41% |
-| [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 2146 | 38.29% |
-| [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 2145 | 38.27% |
+| [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 2146 | 38.28% |
+| [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 2145 | 38.26% |
 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | 2130 | 38.00% |
 | [Pau Vela García](https://www.worldcubeassociation.org/persons/2009GARC04) | 2130 | 38.00% |
 | [Rocío Fernández Usero](https://www.worldcubeassociation.org/persons/2014USER01) | 2101 | 37.48% |
-| [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | 1996 | 35.61% |
+| [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | 1996 | 35.60% |
 | [Francisco Montañés Barbudo](https://www.worldcubeassociation.org/persons/2014BARB07) | 1954 | 34.86% |
-| [Miguel Sánchez Escribano](https://www.worldcubeassociation.org/persons/2016ESCR01) | 1951 | 34.81% |
+| [Miguel Sánchez Escribano](https://www.worldcubeassociation.org/persons/2016ESCR01) | 1951 | 34.80% |
 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) | 1939 | 34.59% |
 | [Mar Gallego Vicente](https://www.worldcubeassociation.org/persons/2013VICE01) | 1935 | 34.52% |
 | [Laura Freitas Martín](https://www.worldcubeassociation.org/persons/2018MART18) | 1897 | 33.84% |
-| [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | 1891 | 33.74% |
-| [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 1835 | 32.74% |
+| [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | 1891 | 33.73% |
+| [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 1835 | 32.73% |
 | [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) | 1824 | 32.54% |
-| [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 1821 | 32.49% |
-| [Laura Tarrés Gimeno](https://www.worldcubeassociation.org/persons/2015GIME02) | 1808 | 32.26% |
+| [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 1821 | 32.48% |
+| [Laura Tarrés Gimeno](https://www.worldcubeassociation.org/persons/2015GIME02) | 1808 | 32.25% |
 | [Daniel Ortega Pastor](https://www.worldcubeassociation.org/persons/2014PAST03) | 1777 | 31.70% |
 | [Jorge Martín Espinosa](https://www.worldcubeassociation.org/persons/2012ESPI02) | 1777 | 31.70% |
-| [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | 1715 | 30.60% |
+| [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | 1715 | 30.59% |
 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 1713 | 30.56% |
 | [Pablo Aguilar Dominguez](https://www.worldcubeassociation.org/persons/2010AGUI04) | 1653 | 29.49% |
-| [Alberto Romero Fernández](https://www.worldcubeassociation.org/persons/2015ROME03) | 1650 | 29.44% |
+| [Alberto Romero Fernández](https://www.worldcubeassociation.org/persons/2015ROME03) | 1650 | 29.43% |
 | [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | 1647 | 29.38% |
 | [Miguel Ángel González-Herrero García](https://www.worldcubeassociation.org/persons/2016GARC47) | 1638 | 29.22% |
 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 1635 | 29.17% |
 | [Sergi Sabat](https://www.worldcubeassociation.org/persons/2010SABA01) | 1633 | 29.13% |
 | [Sofía Guerrero Neto](https://www.worldcubeassociation.org/persons/2017NETO02) | 1630 | 29.08% |
-| [Iván Brigidano Pérez](https://www.worldcubeassociation.org/persons/2016PERE44) | 1603 | 28.60% |
+| [Iván Brigidano Pérez](https://www.worldcubeassociation.org/persons/2016PERE44) | 1603 | 28.59% |
 | [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) | 1592 | 28.40% |
-| [Luis Palomar París](https://www.worldcubeassociation.org/persons/2018PARI11) | 1586 | 28.30% |
+| [Luis Palomar París](https://www.worldcubeassociation.org/persons/2018PARI11) | 1586 | 28.29% |
 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 1573 | 28.06% |
-| [Julio Perugorria Lorente](https://www.worldcubeassociation.org/persons/2014LORE02) | 1566 | 27.94% |
+| [Julio Perugorria Lorente](https://www.worldcubeassociation.org/persons/2014LORE02) | 1566 | 27.93% |
 | [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) | 1564 | 27.90% |
-| [Luis J. Iáñez](https://www.worldcubeassociation.org/persons/2009PARE02) | 1520 | 27.12% |
+| [Luis J. Iáñez](https://www.worldcubeassociation.org/persons/2009PARE02) | 1520 | 27.11% |
 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) | 1504 | 26.83% |
 | [Pi Sevilla Hernández](https://www.worldcubeassociation.org/persons/2013HENA01) | 1504 | 26.83% |
-| [Diego Serrano Martínez](https://www.worldcubeassociation.org/persons/2016MART91) | 1501 | 26.78% |
+| [Diego Serrano Martínez](https://www.worldcubeassociation.org/persons/2016MART91) | 1501 | 26.77% |
 | [Mikel Pérez Iniesto](https://www.worldcubeassociation.org/persons/2017INIE02) | 1494 | 26.65% |
-| [Héctor Haro Guerrero](https://www.worldcubeassociation.org/persons/2018GUER09) | 1484 | 26.48% |
+| [Héctor Haro Guerrero](https://www.worldcubeassociation.org/persons/2018GUER09) | 1484 | 26.47% |
 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | 1476 | 26.33% |
 
 

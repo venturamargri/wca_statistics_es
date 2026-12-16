@@ -1,6 +1,6 @@
 ## Mejor single que cuenta en un average de 5
 
-*Actualizado el 13 de diciembre de 2026*
+*Actualizado el 14 de diciembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -9,8 +9,8 @@
 | ---: | :--- | :--- |
 | 4.92 | [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | [Granollers Open 2026](https://www.worldcubeassociation.org/competitions/GranollersOpen2026/results/by_person#2015GONZ08) |
 | 5.80 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | [Mejorada Open 2026](https://www.worldcubeassociation.org/competitions/MejoradaOpen2026/results/by_person#2017KRAS05) |
-| 5.83 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025/results/by_person#2017KRAS05) |
 | 5.83 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | [Albacete Cubea y Vete 2025](https://www.worldcubeassociation.org/competitions/AlbaceteCubeayVete2025/results/by_person#2017KRAS05) |
+| 5.83 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025/results/by_person#2017KRAS05) |
 | 5.85 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | [Nexta Andorra Championship 2026](https://www.worldcubeassociation.org/competitions/NextaAndorraChampionship2026/results/by_person#2017KRAS05) |
 | 5.86 | [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | [Madrid Norte Open 2025](https://www.worldcubeassociation.org/competitions/MadridNorteOpen2025/results/by_person#2015GONZ08) |
 | 5.87 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | [Madrid Norte Open 2025](https://www.worldcubeassociation.org/competitions/MadridNorteOpen2025/results/by_person#2017KRAS05) |
@@ -44,8 +44,8 @@
 | 24.56 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | [Ciu Open 2022](https://www.worldcubeassociation.org/competitions/CiuOpen2022/results/by_person#2012GONZ10) |
 | 24.88 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | [Urnieta Open 2025](https://www.worldcubeassociation.org/competitions/UrnietaOpen2025/results/by_person#2012GONZ10) |
 | 24.96 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | [Kewbz UK Championship 2026](https://www.worldcubeassociation.org/competitions/KewbzUKChampionship2026/results/by_person#2012GONZ10) |
-| 25.10 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/by_person#2012GONZ10) |
 | 25.10 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | [Baztan Open 2024](https://www.worldcubeassociation.org/competitions/BaztanOpen2024/results/by_person#2012GONZ10) |
+| 25.10 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/by_person#2012GONZ10) |
 | 25.12 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | [Nhood Alcalá Mystery Open 2023](https://www.worldcubeassociation.org/competitions/NhoodAlcalaMysteryOpen2023/results/by_person#2012GONZ10) |
 
 ### 5x5x5 Cube
@@ -103,10 +103,10 @@
 | 1.28 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | [Esprit Cube Labenne 2026](https://www.worldcubeassociation.org/competitions/EspritCubeLabenne2026/results/by_person#2022LARR02) |
 | 1.29 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | [Durango Open 2026](https://www.worldcubeassociation.org/competitions/DurangoOpen2026/results/by_person#2022LARR02) |
 | 1.29 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026/results/by_person#2022LARR02) |
-| 1.30 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | [Sarriguren Open 2025](https://www.worldcubeassociation.org/competitions/SarrigurenOpen2025/results/by_person#2022LARR02) |
 | 1.30 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | [Basauri Open 2026](https://www.worldcubeassociation.org/competitions/BasauriOpen2026/results/by_person#2022LARR02) |
+| 1.30 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | [Sarriguren Open 2025](https://www.worldcubeassociation.org/competitions/SarrigurenOpen2025/results/by_person#2022LARR02) |
 | 1.33 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | [Warm Up Lent 2026](https://www.worldcubeassociation.org/competitions/WarmUpLent2026/results/by_person#2022LARR02) |
-| 1.37 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | [CubingVic 2025](https://www.worldcubeassociation.org/competitions/CubingVic2025/results/by_person#2022LARR02) |
+| 1.37 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | [Portugalete Open 2025](https://www.worldcubeassociation.org/competitions/PortugaleteOpen2025/results/by_person#2022LARR02) |
 
 ### Clock
 

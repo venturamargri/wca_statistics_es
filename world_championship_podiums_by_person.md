@@ -1,6 +1,6 @@
 ## Podios en el Campeonato del Mundo por persona
 
-*Actualizado el 13 de diciembre de 2026*
+*Actualizado el 14 de diciembre de 2026*
 
 | Persona | Oro | Plata | Bronce | Total |
 | :--- | :--: | :--: | :--: | :--: |
