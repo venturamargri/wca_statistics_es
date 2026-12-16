@@ -1,6 +1,6 @@
 ## Mayor tiempo desde la primera competición hasta delegar una
 
-*Actualizado el 14 de diciembre de 2026*
+*Actualizado el 16 de diciembre de 2026*
 
 | Días | Persona | Primera competición | Primera delegada |
 | ---: | :--- | :--- | :--- |

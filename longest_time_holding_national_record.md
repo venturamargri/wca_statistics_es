@@ -1,7 +1,7 @@
 ## Mayor tiempo ostentando un récord nacional
 
 *Nota: Tiempo ininterrumpido manteniendo un récord nacional de España (mejorar tu propio récord mantiene la racha; que lo bata otra persona la corta).*
-*Actualizado el 14 de diciembre de 2026*
+*Actualizado el 16 de diciembre de 2026*
 
 | Persona | Categoría | Tipo | Récords | Mejor marca | Inicio | Fin | Días |
 | :--- | :--- | :--- | ---: | ---: | :--- | :--- | ---: |

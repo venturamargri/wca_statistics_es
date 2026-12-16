@@ -1,7 +1,7 @@
 ## Más competiciones organizadas sin competir
 
 *Nota: Competidores españoles que figuran como organizadores de competiciones ya celebradas en las que no registraron ningún resultado propio.*
-*Actualizado el 14 de diciembre de 2026*
+*Actualizado el 16 de diciembre de 2026*
 
 | Sin competir | Total organizadas | Persona |
 | ---: | ---: | :--- |

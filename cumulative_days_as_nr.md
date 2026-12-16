@@ -1,7 +1,7 @@
 ## Tiempo acumulado siendo Récord Nacional (NR)
 
 *Nota: Días acumulados ostentando el Récord Nacional de España vigente en cada una de las 17 categorías actuales (Single y Average). En caso de empate exacto del NR, ambos competidores suman días; los récords actuales cuentan hasta hoy.*
-*Actualizado el 14 de diciembre de 2026*
+*Actualizado el 16 de diciembre de 2026*
 
 
 ### 3x3x3 Cube - Single

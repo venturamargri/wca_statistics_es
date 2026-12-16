@@ -1,6 +1,6 @@
 ## Más récords en una misma competición
 
-*Actualizado el 14 de diciembre de 2026*
+*Actualizado el 16 de diciembre de 2026*
 
 
 ### Mundial

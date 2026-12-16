@@ -1,6 +1,6 @@
 ## Menor tiempo en alcanzar hitos de resoluciones
 
-*Actualizado el 14 de diciembre de 2026*
+*Actualizado el 16 de diciembre de 2026*
 
 
 ### 10000 resoluciones

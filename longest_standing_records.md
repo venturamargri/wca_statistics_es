@@ -1,7 +1,7 @@
 ## Récords nacionales más longevos
 
 *Nota: Récords nacionales de España (incluidos ER y WR batidos por españoles) ordenados por su duración. Los récords vigentes cuentan hasta hoy.*
-*Actualizado el 14 de diciembre de 2026*
+*Actualizado el 16 de diciembre de 2026*
 
 | Persona | Categoría | Tipo | Resultado | Inicio | Fin | Días | Competición |
 | :--- | :--- | :--- | ---: | :--- | :--- | ---: | :--- |
