@@ -1,6 +1,6 @@
 ## Más días potencialmente pasados en competiciones
 
-*Actualizado el 16 de diciembre de 2026*
+*Actualizado el 19 de diciembre de 2026*
 
 | Días | Persona | Competiciones |
 | ---: | :--- | ---: |
@@ -10,7 +10,7 @@
 | 283 | [Jesús Masanet García](https://www.worldcubeassociation.org/persons/2004MASA01) | 137 |
 | 281 | [Rafael Rodriguez Santana](https://www.worldcubeassociation.org/persons/2012SANT12) | 140 |
 | 279 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 140 |
-| 276 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 139 |
+| 278 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 140 |
 | 276 | [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) | 142 |
 | 255 | [Francisco Montañés Barbudo](https://www.worldcubeassociation.org/persons/2014BARB07) | 127 |
 | 252 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 126 |

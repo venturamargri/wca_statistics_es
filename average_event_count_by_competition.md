@@ -1,7 +1,7 @@
 ## Media de categorías por competidor en cada competición
 
 *Nota: Número medio de categorías en las que participó cada competidor en la competición.*
-*Actualizado el 16 de diciembre de 2026*
+*Actualizado el 19 de diciembre de 2026*
 
 | Competición | Media de categorías | Competidores |
 | :--- | ---: | ---: |

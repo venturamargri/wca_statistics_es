@@ -1,7 +1,7 @@
 ## Mejor primer average
 
 *Nota: Mejor average conseguido la primera vez que se participa oficialmente en cada categoría.*
-*Actualizado el 16 de diciembre de 2026*
+*Actualizado el 19 de diciembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -172,8 +172,8 @@
 | 10.28 | [Adrián López Rojo](https://www.worldcubeassociation.org/persons/2024ROJO01) |
 | 10.30 | [Vidal Perea Cívico](https://www.worldcubeassociation.org/persons/2024CIVI01) |
 | 10.68 | [Adriano Pallares](https://www.worldcubeassociation.org/persons/2018PALL03) |
-| 10.76 | [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) |
 | 10.76 | [Álvaro Jiménez Peña](https://www.worldcubeassociation.org/persons/2024PENA02) |
+| 10.76 | [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) |
 | 10.79 | [Federico Alfaro](https://www.worldcubeassociation.org/persons/2024ALFA08) |
 | 10.87 | [Alejandro Martín López](https://www.worldcubeassociation.org/persons/2019LOPE30) |
 

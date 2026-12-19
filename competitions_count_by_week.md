@@ -1,7 +1,7 @@
 ## Número de competiciones por semana
 
 *Nota: Las semanas comienzan en lunes y terminan en domingo.*
-*Actualizado el 16 de diciembre de 2026*
+*Actualizado el 19 de diciembre de 2026*
 
 | Competiciones | Inicio semana | Fin semana | Lista en WCA |
 | :--: | ---: | ---: | :--: |
@@ -113,6 +113,7 @@
 | 2 | 29 Aug 2016 |  4 Sep 2016 | [List](https://www.worldcubeassociation.org/competitions?state=custom&from_date=2016-09-03&to_date=2016-09-03) |
 | 2 | 27 Jun 2016 |  3 Jul 2016 | [List](https://www.worldcubeassociation.org/competitions?state=custom&from_date=2016-07-02&to_date=2016-07-03) |
 | 2 | 29 Jun 2015 |  5 Jul 2015 | [List](https://www.worldcubeassociation.org/competitions?state=custom&from_date=2015-07-04&to_date=2015-07-05) |
+| 1 | 15 Feb 2027 | 21 Feb 2027 | [List](https://www.worldcubeassociation.org/competitions?state=custom&from_date=2027-02-20&to_date=2027-02-21) |
 | 1 |  8 Feb 2027 | 14 Feb 2027 | [List](https://www.worldcubeassociation.org/competitions?state=custom&from_date=2027-02-13&to_date=2027-02-13) |
 | 1 | 25 Jan 2027 | 31 Jan 2027 | [List](https://www.worldcubeassociation.org/competitions?state=custom&from_date=2027-01-30&to_date=2027-01-31) |
 | 1 | 18 Jan 2027 | 24 Jan 2027 | [List](https://www.worldcubeassociation.org/competitions?state=custom&from_date=2027-01-23&to_date=2027-01-24) |

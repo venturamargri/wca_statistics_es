@@ -1,11 +1,11 @@
 ## Menor % de competiciones disputadas en la provincia de la primera competición
 
 *Nota: Provincia o ciudad autónoma calculada a partir de las coordenadas de la competición (50 provincias y 2 ciudades autónomas). Porcentaje de competiciones disputadas en la provincia del debut respecto al total de competiciones (incluyendo extranjero). Mínimo 10 competiciones.The ratio is computed against all competitions attended, including those abroad. Requires at least 10 total competitions.*
-*Actualizado el 16 de diciembre de 2026*
+*Actualizado el 19 de diciembre de 2026*
 
 | Persona | Primera competición | Provincia | En la provincia | Total | Porcentaje |
 | :--- | :--- | :--- | ---: | ---: | ---: |
-| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | [Alicante Open 2016](https://www.worldcubeassociation.org/competitions/AlicanteOpen2016) | Alacant/Alicante | 1 | 139 | 0.7% |
+| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | [Alicante Open 2016](https://www.worldcubeassociation.org/competitions/AlicanteOpen2016) | Alacant/Alicante | 1 | 140 | 0.7% |
 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | [Spanish Championship 2008](https://www.worldcubeassociation.org/competitions/Spain2008) | A Coruña | 1 | 121 | 0.8% |
 | [Astrid Gómez Martin](https://www.worldcubeassociation.org/persons/2022MART26) | [Lleida Open 2022](https://www.worldcubeassociation.org/competitions/LleidaOpen2022) | Lleida | 1 | 67 | 1.5% |
 | [Alberto Masó Molina](https://www.worldcubeassociation.org/persons/2011MOLI01) | [Murcia Open 2011](https://www.worldcubeassociation.org/competitions/MurciaOpen2011) | Murcia | 1 | 51 | 2.0% |

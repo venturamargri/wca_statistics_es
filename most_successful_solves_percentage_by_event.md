@@ -1,7 +1,7 @@
 ## Mayor % de resoluciones válidas en cada categoría
 
 *Nota: Intentos individuales válidos frente al total (excluyendo DNS). Mínimo 10 intentos.*
-*Actualizado el 16 de diciembre de 2026*
+*Actualizado el 19 de diciembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -11,8 +11,8 @@
 | 100.00% | 755 | 755 | [Raúl Banacloche Biot](https://www.worldcubeassociation.org/persons/2015BANA01) |
 | 100.00% | 445 | 445 | [Joel Santamaría Arriola](https://www.worldcubeassociation.org/persons/2022ARRI02) |
 | 100.00% | 365 | 365 | [Pablo Fraile Menendez](https://www.worldcubeassociation.org/persons/2023MENE01) |
+| 100.00% | 350 | 350 | [Adriano Pallares](https://www.worldcubeassociation.org/persons/2018PALL03) |
 | 100.00% | 335 | 335 | [Ricardo Bayona Salvador](https://www.worldcubeassociation.org/persons/2014SALV02) |
-| 100.00% | 335 | 335 | [Adriano Pallares](https://www.worldcubeassociation.org/persons/2018PALL03) |
 | 100.00% | 320 | 320 | [Sergio Ramos González](https://www.worldcubeassociation.org/persons/2022GONZ09) |
 | 100.00% | 305 | 305 | [Celia López Martín](https://www.worldcubeassociation.org/persons/2014MART44) |
 | 100.00% | 275 | 275 | [Manuel Arjona Crespo](https://www.worldcubeassociation.org/persons/2014CRES02) |
@@ -63,7 +63,7 @@
 | 100.00% | 301 | 301 | [Blanca Hidalgo Domingo](https://www.worldcubeassociation.org/persons/2022DOMI02) |
 | 100.00% | 259 | 259 | [Pedro Sanz Rodriguez](https://www.worldcubeassociation.org/persons/2019RODR39) |
 | 100.00% | 232 | 232 | [Daniele Vanoli Hernández](https://www.worldcubeassociation.org/persons/2016HERN05) |
-| 100.00% | 220 | 220 | [Adriano Pallares](https://www.worldcubeassociation.org/persons/2018PALL03) |
+| 100.00% | 230 | 230 | [Adriano Pallares](https://www.worldcubeassociation.org/persons/2018PALL03) |
 | 100.00% | 215 | 215 | [Pau Carbonell](https://www.worldcubeassociation.org/persons/2021CARB01) |
 | 100.00% | 197 | 197 | [Óscar Gervasini Lois](https://www.worldcubeassociation.org/persons/2023LOIS01) |
 | 100.00% | 175 | 175 | [Marc García Díaz](https://www.worldcubeassociation.org/persons/2017DIAZ19) |
@@ -95,7 +95,7 @@
 | 100.00% | 155 | 155 | [David Sánchez Serrano](https://www.worldcubeassociation.org/persons/2016SERR09) |
 | 100.00% | 149 | 149 | [Jacobo Vélez Gómez](https://www.worldcubeassociation.org/persons/2024GOME34) |
 | 100.00% | 147 | 147 | [Rocío Fernández Usero](https://www.worldcubeassociation.org/persons/2014USER01) |
-| 100.00% | 129 | 129 | [Adriano Pallares](https://www.worldcubeassociation.org/persons/2018PALL03) |
+| 100.00% | 139 | 139 | [Adriano Pallares](https://www.worldcubeassociation.org/persons/2018PALL03) |
 | 100.00% | 126 | 126 | [Eki Gartzia González](https://www.worldcubeassociation.org/persons/2013GONZ05) |
 | 100.00% | 125 | 125 | [Víctor Tretyakov Timofeyeva](https://www.worldcubeassociation.org/persons/2023TIMO01) |
 | 100.00% | 124 | 124 | [Alejandro Soriano Compta](https://www.worldcubeassociation.org/persons/2018SORI06) |
@@ -313,7 +313,6 @@
 | 100.00% | 270 | 270 | [Samuel María Liñares](https://www.worldcubeassociation.org/persons/2022LINA04) |
 | 100.00% | 255 | 255 | [Pau Carbonell](https://www.worldcubeassociation.org/persons/2021CARB01) |
 | 100.00% | 205 | 205 | [Gabriel Rasines Rodríguez](https://www.worldcubeassociation.org/persons/2022RODR52) |
-| 100.00% | 190 | 190 | [Adriano Pallares](https://www.worldcubeassociation.org/persons/2018PALL03) |
 | 100.00% | 185 | 185 | [Héctor Sanchis Miedes](https://www.worldcubeassociation.org/persons/2022MIED01) |
 | 100.00% | 180 | 180 | [Manuel Arjona Crespo](https://www.worldcubeassociation.org/persons/2014CRES02) |
 | 100.00% | 180 | 180 | [Marcos Plaza Nocito](https://www.worldcubeassociation.org/persons/2018NOCI01) |
@@ -328,6 +327,7 @@
 | 100.00% | 139 | 139 | [Daniel Olmedo Fraile](https://www.worldcubeassociation.org/persons/2023FRAI01) |
 | 100.00% | 130 | 130 | [Mateo López Ruiz](https://www.worldcubeassociation.org/persons/2025RUIZ02) |
 | 100.00% | 127 | 127 | [Alejandro Chaves Gaitán](https://www.worldcubeassociation.org/persons/2024GAIT01) |
+| 100.00% | 127 | 127 | [Ander Colmenero Briones](https://www.worldcubeassociation.org/persons/2024BRIO03) |
 
 ### Square-1
 

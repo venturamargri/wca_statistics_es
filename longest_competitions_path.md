@@ -1,7 +1,7 @@
 ## Mayor distancia recorrida entre competiciones
 
 *Nota: Calculada como la suma de distancias en línea recta entre competiciones consecutivas disputadas.*
-*Actualizado el 16 de diciembre de 2026*
+*Actualizado el 19 de diciembre de 2026*
 
 | Persona | Distancia |
 | :--- | ---: |
@@ -11,7 +11,7 @@
 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | 104 610 km |
 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 94 048 km |
 | [Laura Tarrés Gimeno](https://www.worldcubeassociation.org/persons/2015GIME02) | 90 934 km |
-| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 85 097 km |
+| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 86 230 km |
 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | 80 986 km |
 | [Daniel Ortega Pastor](https://www.worldcubeassociation.org/persons/2014PAST03) | 80 481 km |
 | [Jaime Calzado Gomez](https://www.worldcubeassociation.org/persons/2018GOME06) | 68 781 km |
@@ -305,8 +305,8 @@
 | [Judith Frank Arnaldo](https://www.worldcubeassociation.org/persons/2018ARNA01) | 5 227 km |
 | [José Manuel García Mouzo](https://www.worldcubeassociation.org/persons/2008GARC11) | 5 193 km |
 | [Cristóbal Martínez Romero](https://www.worldcubeassociation.org/persons/2023ROME26) | 5 143 km |
+| [Adriano Pallares](https://www.worldcubeassociation.org/persons/2018PALL03) | 5 029 km |
 | [Manolo Ortega Martín](https://www.worldcubeassociation.org/persons/2018ORTE08) | 5 021 km |
-| [Adriano Pallares](https://www.worldcubeassociation.org/persons/2018PALL03) | 4 972 km |
 | [José Luis Molina López](https://www.worldcubeassociation.org/persons/2015LOPE29) | 4 946 km |
 | [Brais Suárez](https://www.worldcubeassociation.org/persons/2023SUAR07) | 4 918 km |
 | [Diego Rodríguez Villafañe](https://www.worldcubeassociation.org/persons/2023VILL80) | 4 864 km |

@@ -1,7 +1,7 @@
 ## Average de 12
 
 *Nota: Se consideran 12 intentos oficiales consecutivos. Solo se incluyen competidores del top 200 nacional en single.*
-*Actualizado el 16 de diciembre de 2026*
+*Actualizado el 19 de diciembre de 2026*
 
 
 ### 3x3x3 Cube

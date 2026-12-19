@@ -1,6 +1,6 @@
 ## Más competiciones juntos
 
-*Actualizado el 16 de diciembre de 2026*
+*Actualizado el 19 de diciembre de 2026*
 
 | Competiciones compartidas | Pareja |
 | ---: | :--- |

@@ -1,7 +1,7 @@
 ## Clasificación Sum of Ranks (SoR) por año
 
 *Nota: Sum of Ranks anual usando únicamente las marcas del formato principal WCA logradas ese año. En las categorías oficiales vigentes de ese año en las que no se registró marca, se asigna el puesto (total de clasificados españoles ese año + 1).*
-*Actualizado el 16 de diciembre de 2026*
+*Actualizado el 19 de diciembre de 2026*
 
 
 ### 2026
@@ -33,7 +33,7 @@
 | [Ibai Tobar Argaiz](https://www.worldcubeassociation.org/persons/2018ARGA01) | 862 |
 | [Samuel María Liñares](https://www.worldcubeassociation.org/persons/2022LINA04) | 877 |
 | [Lucas Campaniello González](https://www.worldcubeassociation.org/persons/2023GONZ90) | 917 |
-| [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 917 |
+| [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 918 |
 | [Arnau López García](https://www.worldcubeassociation.org/persons/2024GARC49) | 923 |
 | [Gael Galeote Flores](https://www.worldcubeassociation.org/persons/2025FLOR26) | 924 |
 | [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) | 949 |

@@ -1,13 +1,13 @@
 ## Más competiciones en el extranjero
 
-*Actualizado el 16 de diciembre de 2026*
+*Actualizado el 19 de diciembre de 2026*
 
 | Competiciones | Persona |
 | ---: | :--- |
 | 80 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) |
-| 34 | [Adriano Pallares](https://www.worldcubeassociation.org/persons/2018PALL03) |
+| 35 | [Adriano Pallares](https://www.worldcubeassociation.org/persons/2018PALL03) |
 | 30 | [Jesús Masanet García](https://www.worldcubeassociation.org/persons/2004MASA01) |
-| 22 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
+| 23 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
 | 22 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) |
 | 21 | [Marcos Ameijeiras Moreno](https://www.worldcubeassociation.org/persons/2008MORE01) |
 | 21 | [Jaime Calzado Gomez](https://www.worldcubeassociation.org/persons/2018GOME06) |

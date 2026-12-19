@@ -1,11 +1,11 @@
 ## Más personas distintas conocidas en competiciones
 
 *Nota: Dos personas cuentan como conocidas si ambas registraron al menos un resultado en la misma competición.*
-*Actualizado el 16 de diciembre de 2026*
+*Actualizado el 19 de diciembre de 2026*
 
 | Personas conocidas | Competiciones | Persona |
 | ---: | ---: | :--- |
-| 7456 | 139 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
+| 7505 | 140 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
 | 7345 | 121 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) |
 | 7015 | 127 | [Francisco Montañés Barbudo](https://www.worldcubeassociation.org/persons/2014BARB07) |
 | 6947 | 95 | [Daniel Ortega Pastor](https://www.worldcubeassociation.org/persons/2014PAST03) |

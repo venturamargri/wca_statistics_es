@@ -1,7 +1,7 @@
 ## Media de resoluciones válidas por competición
 
 *Nota: Cuenta intentos individuales válidos (valor > 0). Se excluyen DNS e intentos vacíos. Mínimo 20 competiciones.*
-*Actualizado el 16 de diciembre de 2026*
+*Actualizado el 19 de diciembre de 2026*
 
 | Persona | Media válidas | Total válidas | Competiciones |
 | :--- | ---: | ---: | ---: |
@@ -50,7 +50,7 @@
 | [Ot Caminals Aleu](https://www.worldcubeassociation.org/persons/2022ALEU01) | 61.26 | 2144 | 35 |
 | [Javier López Fernández](https://www.worldcubeassociation.org/persons/2016FERN07) | 60.79 | 2857 | 47 |
 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 60.75 | 6440 | 106 |
-| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 60.42 | 8398 | 139 |
+| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 60.34 | 8448 | 140 |
 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | 60.31 | 2171 | 36 |
 | [Jorge Martín Espinosa](https://www.worldcubeassociation.org/persons/2012ESPI02) | 60.31 | 4704 | 78 |
 | [José Miguel Beguiristain](https://www.worldcubeassociation.org/persons/2019BEGU01) | 60.25 | 3073 | 51 |

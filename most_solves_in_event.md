@@ -1,7 +1,7 @@
 ## Más resoluciones en una categoría
 
 *Nota: Cuenta resoluciones completadas (sin DNF). Los intentos incluyen válidas y DNF (DNS excluidos).*
-*Actualizado el 16 de diciembre de 2026*
+*Actualizado el 19 de diciembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -17,7 +17,7 @@
 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | **1582** | 1585 |
 | [Pau Vela García](https://www.worldcubeassociation.org/persons/2009GARC04) | **1540** | 1545 |
 | [Sergio Torrijos Santano](https://www.worldcubeassociation.org/persons/2013SANT13) | **1467** | 1475 |
-| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | **1446** | 1455 |
+| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | **1451** | 1460 |
 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | **1412** | 1415 |
 | [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) | **1369** | 1375 |
 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) | **1343** | 1355 |
@@ -44,7 +44,7 @@
 | [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) | **1133** | 1185 |
 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | **1129** | 1140 |
 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | **1125** | 1155 |
-| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | **1102** | 1115 |
+| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | **1107** | 1120 |
 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | **952** | 960 |
 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | **943** | 974 |
 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) | **921** | 930 |
@@ -67,7 +67,7 @@
 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | **951** | 955 |
 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | **927** | 937 |
 | [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) | **825** | 837 |
-| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | **792** | 796 |
+| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | **797** | 801 |
 | [Pau Vela García](https://www.worldcubeassociation.org/persons/2009GARC04) | **789** | 795 |
 | [Sergio Torrijos Santano](https://www.worldcubeassociation.org/persons/2013SANT13) | **749** | 759 |
 | [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) | **729** | 735 |
@@ -91,7 +91,7 @@
 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | **492** | 495 |
 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | **480** | 482 |
 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | **473** | 482 |
-| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | **467** | 470 |
+| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | **472** | 475 |
 | [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) | **458** | 460 |
 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | **456** | 457 |
 | [Pau Vela García](https://www.worldcubeassociation.org/persons/2009GARC04) | **422** | 427 |
@@ -226,7 +226,7 @@
 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | **543** | 545 |
 | [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) | **475** | 479 |
 | [Mar Gallego Vicente](https://www.worldcubeassociation.org/persons/2013VICE01) | **472** | 475 |
-| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | **467** | 474 |
+| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | **472** | 479 |
 | [Alberto Masó Molina](https://www.worldcubeassociation.org/persons/2011MOLI01) | **466** | 472 |
 
 ### Megaminx
@@ -245,7 +245,7 @@
 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) | **406** | 410 |
 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | **402** | 405 |
 | [Mar Gallego Vicente](https://www.worldcubeassociation.org/persons/2013VICE01) | **380** | 380 |
-| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | **357** | 370 |
+| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | **362** | 375 |
 | [Laura Freitas Martín](https://www.worldcubeassociation.org/persons/2018MART18) | **333** | 336 |
 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | **330** | 333 |
 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | **326** | 335 |
@@ -259,7 +259,7 @@
 | Persona | Válidas | Intentos |
 | :--- | ---: | ---: |
 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | **1289** | 1300 |
-| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | **1185** | 1209 |
+| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | **1195** | 1219 |
 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | **1143** | 1175 |
 | [Rafael Rodriguez Santana](https://www.worldcubeassociation.org/persons/2012SANT12) | **1096** | 1120 |
 | [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) | **1038** | 1057 |
@@ -299,9 +299,9 @@
 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | **377** | 420 |
 | [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) | **374** | 421 |
 | [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) | **366** | 397 |
+| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | **364** | 390 |
 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | **362** | 404 |
 | [Aitor Javier Rubio Pozuelo](https://www.worldcubeassociation.org/persons/2022POZU01) | **361** | 395 |
-| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | **359** | 385 |
 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | **332** | 375 |
 
 ### Skewb
@@ -315,7 +315,7 @@
 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | **1291** | 1310 |
 | [Jaime Calzado Gomez](https://www.worldcubeassociation.org/persons/2018GOME06) | **1019** | 1030 |
 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | **1018** | 1025 |
-| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | **985** | 1000 |
+| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | **990** | 1005 |
 | [Mar Gallego Vicente](https://www.worldcubeassociation.org/persons/2013VICE01) | **977** | 989 |
 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | **944** | 962 |
 | [Jorge Orrite De Alba](https://www.worldcubeassociation.org/persons/2015ORRI01) | **937** | 950 |

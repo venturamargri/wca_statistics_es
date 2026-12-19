@@ -1,6 +1,6 @@
 ## Más resoluciones completadas en una competición
 
-*Actualizado el 16 de diciembre de 2026*
+*Actualizado el 19 de diciembre de 2026*
 
 | Persona | Competición | Válidas | Intentos |
 | :--- | ---: | ---: | ---: |

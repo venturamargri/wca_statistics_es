@@ -1,14 +1,14 @@
 ## Menor % de competiciones disputadas en la misma ciudad que la primera competición
 
 *Nota: Calcula qué porcentaje del total de competiciones de un competidor español (incluyendo el extranjero) tuvo lugar en la ciudad de su debut. Mínimo 10 competiciones.*
-*Actualizado el 16 de diciembre de 2026*
+*Actualizado el 19 de diciembre de 2026*
 
 | Persona | Primera competición | Ciudad | En la ciudad | Total | Porcentaje |
 | :--- | :--- | :--- | ---: | ---: | ---: |
 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | [Madrid Open 2013](https://www.worldcubeassociation.org/competitions/MadridOpen2013) | San Sebastian de los Reyes - Madrid | 1 | 159 | 0.6% |
 | [Rafael Rodriguez Santana](https://www.worldcubeassociation.org/persons/2012SANT12) | [Rubikaz 10th Anniversary Open 2012](https://www.worldcubeassociation.org/competitions/Rubikaz10thAnniversary2012) | Puente Tocinos | 1 | 140 | 0.7% |
+| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | [Alicante Open 2016](https://www.worldcubeassociation.org/competitions/AlicanteOpen2016) | Alicante | 1 | 140 | 0.7% |
 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | [Mijas Open 2015](https://www.worldcubeassociation.org/competitions/MijasOpen2015) | Mijas, Málaga | 1 | 140 | 0.7% |
-| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | [Alicante Open 2016](https://www.worldcubeassociation.org/competitions/AlicanteOpen2016) | Alicante | 1 | 139 | 0.7% |
 | [Pau Vela García](https://www.worldcubeassociation.org/persons/2009GARC04) | [Barcelona Open 2009](https://www.worldcubeassociation.org/competitions/BarcelonaOpen2009) | Terrassa | 1 | 123 | 0.8% |
 | [Sergio Torrijos Santano](https://www.worldcubeassociation.org/persons/2013SANT13) | [Madrid Open 2013](https://www.worldcubeassociation.org/competitions/MadridOpen2013) | San Sebastian de los Reyes - Madrid | 1 | 122 | 0.8% |
 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | [Spanish Championship 2008](https://www.worldcubeassociation.org/competitions/Spain2008) | La Coruña | 1 | 121 | 0.8% |

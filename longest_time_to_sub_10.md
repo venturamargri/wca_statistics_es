@@ -1,6 +1,6 @@
 ## Mayor tiempo en conseguir un average sub-10 en 3x3x3
 
-*Actualizado el 16 de diciembre de 2026*
+*Actualizado el 19 de diciembre de 2026*
 
 | Persona | Años |
 | :--- | ---: |

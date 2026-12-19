@@ -1,7 +1,7 @@
 ## Más competiciones delegadas y organizadas cada año
 
 *Nota: Muestra cuántas de las competiciones delegadas por cada delegado español en un año fueron también organizadas por él.*
-*Actualizado el 16 de diciembre de 2026*
+*Actualizado el 19 de diciembre de 2026*
 
 
 ### 2026
@@ -10,7 +10,7 @@
 | ---: | ---: | ---: | :--- |
 | 8 | 10 | 80.0% | [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) |
 | 2 | 3 | 66.7% | [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01) |
-| 15 | 23 | 65.2% | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
+| 15 | 24 | 62.5% | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
 | 2 | 4 | 50.0% | [Pau Carbonell](https://www.worldcubeassociation.org/persons/2021CARB01) |
 | 1 | 2 | 50.0% | [María Ángeles García Franco](https://www.worldcubeassociation.org/persons/2018FRAN17) |
 | 6 | 16 | 37.5% | [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) |

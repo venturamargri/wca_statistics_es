@@ -1,6 +1,6 @@
 ## Más finales disputadas
 
-*Actualizado el 16 de diciembre de 2026*
+*Actualizado el 19 de diciembre de 2026*
 
 | Finales | Persona |
 | ---: | :--- |
@@ -18,8 +18,8 @@
 | 725 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) |
 | 709 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) |
 | 640 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) |
+| 593 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
 | 586 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) |
-| 585 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
 | 568 | [Laura Tarrés Gimeno](https://www.worldcubeassociation.org/persons/2015GIME02) |
 | 565 | [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) |
 | 541 | [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) |

@@ -1,12 +1,12 @@
 ## Menor % de competiciones disputadas en la comunidad autónoma de la primera competición
 
 *Nota: Comunidad o ciudad autónoma calculada a partir de las coordenadas de la competición (17 comunidades autónomas y 2 ciudades autónomas). Porcentaje de competiciones disputadas en la comunidad autónoma del debut respecto al total de competiciones (incluyendo extranjero). Mínimo 10 competiciones.The ratio is computed against all competitions attended, including those abroad. Requires at least 10 total competitions.*
-*Actualizado el 16 de diciembre de 2026*
+*Actualizado el 19 de diciembre de 2026*
 
 | Persona | Primera competición | Comunidad autónoma | En la comunidad autónoma | Total | Porcentaje |
 | :--- | :--- | :--- | ---: | ---: | ---: |
 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | [Spanish Championship 2008](https://www.worldcubeassociation.org/competitions/Spain2008) | Galicia | 1 | 121 | 0.8% |
-| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | [Alicante Open 2016](https://www.worldcubeassociation.org/competitions/AlicanteOpen2016) | Comunitat Valenciana | 2 | 139 | 1.4% |
+| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | [Alicante Open 2016](https://www.worldcubeassociation.org/competitions/AlicanteOpen2016) | Comunitat Valenciana | 2 | 140 | 1.4% |
 | [Alberto Masó Molina](https://www.worldcubeassociation.org/persons/2011MOLI01) | [Murcia Open 2011](https://www.worldcubeassociation.org/competitions/MurciaOpen2011) | Región de Murcia | 1 | 51 | 2.0% |
 | [Erik Román Pérez](https://www.worldcubeassociation.org/persons/2010PERE05) | [Zaragoza Open 2010](https://www.worldcubeassociation.org/competitions/ZaragozaOpen2010) | Aragón | 1 | 46 | 2.2% |
 | [Guillermo Conde Gil](https://www.worldcubeassociation.org/persons/2008COND01) | [Spanish Championship 2008](https://www.worldcubeassociation.org/competitions/Spain2008) | Galicia | 1 | 43 | 2.3% |

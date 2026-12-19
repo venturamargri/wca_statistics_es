@@ -1,7 +1,7 @@
 ## Mayor porcentaje medio de intentos disponibles utilizados
 
 *Nota: Para cada competición, los intentos disponibles son la suma de resoluciones esperadas de todas sus rondas, independientemente de en qué categorías se inscribiera el competidor. Cuentan los intentos iniciados (incluidos DNF, excluidos DNS y cortes no superados). Mínimo 20 competiciones.*
-*Actualizado el 16 de diciembre de 2026*
+*Actualizado el 19 de diciembre de 2026*
 
 | % | Persona | Intentados | Disponibles | Competiciones |
 | ---: | :--- | ---: | ---: | ---: |
@@ -50,7 +50,7 @@
 | 71.42% | [Ibai Tobar Argaiz](https://www.worldcubeassociation.org/persons/2018ARGA01) | 3771 | 5662 | 55 |
 | 71.32% | [Álvaro Iturbe Jabaloyes](https://www.worldcubeassociation.org/persons/2016JABA02) | 1130 | 1672 | 21 |
 | 71.02% | [Pau Vela García](https://www.worldcubeassociation.org/persons/2009GARC04) | 7442 | 11157 | 123 |
-| 70.66% | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 8550 | 12963 | 139 |
+| 70.81% | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 8600 | 13018 | 140 |
 | 70.61% | [Adrián Martínez Macías](https://www.worldcubeassociation.org/persons/2013MACI01) | 4101 | 6162 | 60 |
 | 70.24% | [Jorge Alfageme Sotillos](https://www.worldcubeassociation.org/persons/2016SOTI01) | 2803 | 4249 | 38 |
 | 70.05% | [Alberto Romero Fernández](https://www.worldcubeassociation.org/persons/2015ROME03) | 4582 | 7263 | 78 |

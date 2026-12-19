@@ -1,7 +1,7 @@
 ## Más récords por competición delegada
 
 *Nota: Solo incluye delegados españoles.*
-*Actualizado el 16 de diciembre de 2026*
+*Actualizado el 19 de diciembre de 2026*
 
 | Media | Récords | Competiciones | Delegado |
 | ---: | ---: | ---: | :--- |
@@ -13,7 +13,7 @@
 | 8.93 | 375 | 42 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) |
 | 8.00 | 8 | 1 | [Antonio Gallego Zambrano](https://www.worldcubeassociation.org/persons/2004GALL01) |
 | 7.83 | 47 | 6 | [Leovigildo Sánchez Casado](https://www.worldcubeassociation.org/persons/2009CASA01) |
-| 5.91 | 591 | 100 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
+| 5.85 | 591 | 101 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
 | 5.64 | 282 | 50 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) |
 | 5.00 | 5 | 1 | [Alexandre Toledo Guillén](https://www.worldcubeassociation.org/persons/2005TOLE01) |
 | 4.81 | 284 | 59 | [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) |

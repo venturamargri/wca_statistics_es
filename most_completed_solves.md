@@ -1,6 +1,6 @@
 ## Más resoluciones completadas
 
-*Actualizado el 16 de diciembre de 2026*
+*Actualizado el 19 de diciembre de 2026*
 
 
 ### Competición
@@ -38,7 +38,7 @@
 | [Rafael Rodriguez Santana](https://www.worldcubeassociation.org/persons/2012SANT12) | **9395** | 9903 |
 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | **9246** | 9559 |
 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | **9163** | 9832 |
-| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | **8398** | 8550 |
+| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | **8448** | 8600 |
 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | **8303** | 8514 |
 | [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) | **8200** | 8378 |
 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | **7539** | 8108 |
@@ -57,7 +57,7 @@
 
 |  | Válidas | Intentos |
 | :--- | ---: | ---: |
-| 2026 | **164229** | 172675 |
+| 2026 | **164355** | 172805 |
 | 2025 | **161951** | 169318 |
 | 2024 | **155035** | 162144 |
 | 2023 | **125898** | 131367 |
@@ -82,16 +82,16 @@
 
 |  | Válidas | Intentos |
 | :--- | ---: | ---: |
-| 3x3x3 Cube | **264926** | 269871 |
-| 2x2x2 Cube | **186482** | 190850 |
-| Pyraminx | **132310** | 135357 |
-| Skewb | **111125** | 113340 |
-| 4x4x4 Cube | **89531** | 92102 |
-| 3x3x3 One-Handed | **68380** | 70286 |
-| Clock | **43524** | 49686 |
-| 5x5x5 Cube | **38285** | 39265 |
+| 3x3x3 Cube | **264946** | 269891 |
+| 2x2x2 Cube | **186496** | 190865 |
+| Pyraminx | **132325** | 135372 |
+| Skewb | **111139** | 113355 |
+| 4x4x4 Cube | **89546** | 92117 |
+| 3x3x3 One-Handed | **68385** | 70291 |
+| Clock | **43537** | 49701 |
+| 5x5x5 Cube | **38300** | 39280 |
 | Square-1 | **35813** | 36932 |
-| Megaminx | **32989** | 34109 |
+| Megaminx | **33004** | 34124 |
 | 3x3x3 Blindfolded | **7932** | 23504 |
 | 6x6x6 Cube | **6598** | 6842 |
 | 7x7x7 Cube | **5098** | 5400 |

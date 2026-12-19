@@ -1,7 +1,7 @@
 ## Mayor porcentaje de competiciones en el extranjero
 
 *Nota: Porcentaje de competiciones disputadas fuera de España sobre el total de competiciones oficiales. Mínimo 10 competiciones (se excluyen competiciones multisede internacionales).*
-*Actualizado el 16 de diciembre de 2026*
+*Actualizado el 19 de diciembre de 2026*
 
 | % Extranjero | Fuera de España | Total | Persona |
 | ---: | ---: | ---: | :--- |
@@ -11,7 +11,7 @@
 | 100.00% | 11 | 11 | [Adrian Oyanguren Ramirez](https://www.worldcubeassociation.org/persons/2023RAMI36) |
 | 100.00% | 11 | 11 | [Frank Sebastian Oyanguren Ramirez](https://www.worldcubeassociation.org/persons/2023RAMI37) |
 | 100.00% | 11 | 11 | [Leonardo Loaiza Del Valle](https://www.worldcubeassociation.org/persons/2022VALL08) |
-| 97.14% | 34 | 35 | [Adriano Pallares](https://www.worldcubeassociation.org/persons/2018PALL03) |
+| 97.22% | 35 | 36 | [Adriano Pallares](https://www.worldcubeassociation.org/persons/2018PALL03) |
 | 93.33% | 14 | 15 | [Izan Cantero Herrera](https://www.worldcubeassociation.org/persons/2018HERR18) |
 | 92.31% | 12 | 13 | [Juan Pablo Ceballos Arenas](https://www.worldcubeassociation.org/persons/2025AREN05) |
 | 84.62% | 11 | 13 | [Adrián González Mesa](https://www.worldcubeassociation.org/persons/2023MESA03) |
@@ -67,11 +67,11 @@
 | 17.39% | 4 | 23 | [Arnau Sucarrats Martinez](https://www.worldcubeassociation.org/persons/2023MART75) |
 | 17.24% | 5 | 29 | [Claudia Insua Conesa](https://www.worldcubeassociation.org/persons/2024CONE01) |
 | 17.02% | 8 | 47 | [Leny De Pablo Hosty](https://www.worldcubeassociation.org/persons/2023HOST01) |
+| 16.91% | 23 | 136 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
 | 16.80% | 21 | 125 | [Marcos Ameijeiras Moreno](https://www.worldcubeassociation.org/persons/2008MORE01) |
 | 16.67% | 6 | 36 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) |
 | 16.67% | 3 | 18 | [Jacobo Formigós](https://www.worldcubeassociation.org/persons/2022FORM01) |
 | 16.67% | 2 | 12 | [Blai Solernou Lòpez](https://www.worldcubeassociation.org/persons/2012LAPE01) |
-| 16.30% | 22 | 135 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
 | 16.00% | 4 | 25 | [Zaloa Aguirre](https://www.worldcubeassociation.org/persons/2010AGUI06) |
 | 15.71% | 11 | 70 | [Pi Sevilla Hernández](https://www.worldcubeassociation.org/persons/2013HENA01) |
 | 15.57% | 19 | 122 | [Pau Vela García](https://www.worldcubeassociation.org/persons/2009GARC04) |

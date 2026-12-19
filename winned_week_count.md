@@ -1,7 +1,7 @@
 ## Más semanas ganadas
 
 *Nota: Número de semanas (de lunes a domingo) en las que el competidor logró el mejor single de todos los competidores españoles en esa categoría.*
-*Actualizado el 16 de diciembre de 2026*
+*Actualizado el 19 de diciembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -101,8 +101,8 @@
 | [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) | 6 |
 | [Jerónimo Ibarra Bernal](https://www.worldcubeassociation.org/persons/2010IBAR01) | 6 |
 | [Pablo Aguilar Dominguez](https://www.worldcubeassociation.org/persons/2010AGUI04) | 6 |
+| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 6 |
 | [Carlos Tapp](https://www.worldcubeassociation.org/persons/2013TAPP01) | 5 |
-| [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | 5 |
 
 ### 6x6x6 Cube
 
@@ -270,8 +270,8 @@
 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) | 14 |
 | [Luis J. Iáñez](https://www.worldcubeassociation.org/persons/2009PARE02) | 13 |
 | [Jorge Castillo Matas](https://www.worldcubeassociation.org/persons/2011MATA01) | 12 |
+| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 12 |
 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 11 |
-| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 11 |
 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | 9 |
 | [Jesús Masanet García](https://www.worldcubeassociation.org/persons/2004MASA01) | 9 |
 | [Alejandro Riveiro Rodríguez](https://www.worldcubeassociation.org/persons/2008RODR01) | 8 |

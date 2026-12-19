@@ -1,7 +1,7 @@
 ## Mayor media de personas nuevas conocidas por competición
 
 *Nota: Divide el total de competidores únicos con los que se ha coincidido a lo largo de la carrera entre el número de competiciones disputadas. Mínimo 20 competiciones.*
-*Actualizado el 16 de diciembre de 2026*
+*Actualizado el 19 de diciembre de 2026*
 
 | Media nuevas personas | Personas únicas | Competiciones | Persona |
 | ---: | ---: | ---: | :--- |
@@ -52,11 +52,11 @@
 | 72.32 | 1808 | 25 | [Marc Robert Serrano](https://www.worldcubeassociation.org/persons/2023SERR10) |
 | 72.14 | 1587 | 22 | [Martí Esquerda Amézcua](https://www.worldcubeassociation.org/persons/2022AMEZ01) |
 | 71.83 | 2586 | 36 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) |
-| 71.77 | 2512 | 35 | [Adriano Pallares](https://www.worldcubeassociation.org/persons/2018PALL03) |
 | 70.88 | 2268 | 32 | [Liberto Ventura Mesa](https://www.worldcubeassociation.org/persons/2023MESA04) |
 | 70.84 | 1771 | 25 | [Zaloa Aguirre](https://www.worldcubeassociation.org/persons/2010AGUI06) |
 | 70.17 | 2105 | 30 | [Samuel María Liñares](https://www.worldcubeassociation.org/persons/2022LINA04) |
 | 70.07 | 1962 | 28 | [Carlos Tapp](https://www.worldcubeassociation.org/persons/2013TAPP01) |
+| 70.00 | 2520 | 36 | [Adriano Pallares](https://www.worldcubeassociation.org/persons/2018PALL03) |
 | 69.37 | 1873 | 27 | [Javier Hernandez Requena](https://www.worldcubeassociation.org/persons/2012REQU01) |
 | 69.07 | 1865 | 27 | [Gil Mateu Casadesús](https://www.worldcubeassociation.org/persons/2023CASA01) |
 | 67.50 | 2025 | 30 | [Claudia Insua Conesa](https://www.worldcubeassociation.org/persons/2024CONE01) |

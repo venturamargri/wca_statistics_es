@@ -1,6 +1,6 @@
 ## Más años compitiendo en la misma fecha del calendario
 
-*Actualizado el 16 de diciembre de 2026*
+*Actualizado el 19 de diciembre de 2026*
 
 | Años | Persona | Fecha | Lista de años |
 | ---: | :--- | :--- | :--- |

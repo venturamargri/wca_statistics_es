@@ -1,6 +1,6 @@
 ## Tiempo medio de envío de resultados por delegados cada año
 
-*Actualizado el 16 de diciembre de 2026*
+*Actualizado el 19 de diciembre de 2026*
 
 
 ### 2026
@@ -15,8 +15,8 @@
 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 16.92h | 22 |
 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 17.69h | 16 |
 | [Iván Brigidano Pérez](https://www.worldcubeassociation.org/persons/2016PERE44) | 21.73h | 12 |
-| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 22.60h | 23 |
 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 1d 1.12h | 22 |
+| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 1d 1.92h | 24 |
 | [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) | 1d 2.93h | 16 |
 | [Daniel Peñalver Mares](https://www.worldcubeassociation.org/persons/2022MARE04) | 1d 7.14h | 10 |
 | [Alberto Romero Fernández](https://www.worldcubeassociation.org/persons/2015ROME03) | 1d 20.44h | 15 |

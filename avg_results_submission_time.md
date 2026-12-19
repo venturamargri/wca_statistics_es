@@ -1,6 +1,6 @@
 ## Tiempo medio de envío de resultados por delegados
 
-*Actualizado el 16 de diciembre de 2026*
+*Actualizado el 19 de diciembre de 2026*
 
 | Delegado | Tiempo medio | Total delegadas |
 | ---: | :--- | ---: |
@@ -11,7 +11,7 @@
 | [Rocío Fernández Usero](https://www.worldcubeassociation.org/persons/2014USER01) | 15.09h | 17 |
 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 15.18h | 80 |
 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 15.76h | 14 |
-| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 1d 3.05h | 98 |
+| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 1d 3.81h | 99 |
 | [Daniel Peñalver Mares](https://www.worldcubeassociation.org/persons/2022MARE04) | 1d 7.14h | 10 |
 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 1d 8.69h | 31 |
 | [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) | 1d 10.14h | 57 |
