@@ -8,7 +8,7 @@
 
 | Competiciones | Comunidad autónoma |
 | ---: | :--- |
-| 20 | Comunidad de Madrid |
+| 21 | Comunidad de Madrid |
 | 16 | Andalucía |
 | 12 | País Vasco |
 | 8 | Cataluña |

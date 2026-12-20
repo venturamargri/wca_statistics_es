@@ -5,34 +5,34 @@
 
 
 ### Madrid
-_Total de competiciones: 34_
+_Total de competiciones: 35_
 
 | Persona | Competiciones |
 | :--- | ---: |
-| Asociación Madrileña de Speedcubing | 15 |
+| Asociación Madrileña de Speedcubing | 16 |
 | [Bryant Borrego Alvarado](https://www.worldcubeassociation.org/persons/2019ALVA14) | 12 |
 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) | 9 |
 | [Raúl Morales Hidalgo](https://www.worldcubeassociation.org/persons/2013MORA02) | 8 |
 | [Santiago Borrego Verde](https://www.worldcubeassociation.org/persons/2016VERD05) | 8 |
 | [Alberto Masó Molina](https://www.worldcubeassociation.org/persons/2011MOLI01) | 7 |
+| [Carlos Meza Peraza](https://www.worldcubeassociation.org/persons/2024PERA02) | 4 |
+| [Cristina Ruiz Fernández](https://www.worldcubeassociation.org/persons/2024FERN23) | 4 |
 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) | 3 |
-| [Cristina Ruiz Fernández](https://www.worldcubeassociation.org/persons/2024FERN23) | 3 |
-| [Carlos Meza Peraza](https://www.worldcubeassociation.org/persons/2024PERA02) | 3 |
+| [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) | 2 |
 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 2 |
-| [Sofía Guerrero Neto](https://www.worldcubeassociation.org/persons/2017NETO02) | 2 |
-| [Rubén Jiménez Márquez](https://www.worldcubeassociation.org/persons/2007JIME01) | 2 |
 | [Alejandro Aguado Barahona](https://www.worldcubeassociation.org/persons/2007AGUA01) | 2 |
+| [Rubén Jiménez Márquez](https://www.worldcubeassociation.org/persons/2007JIME01) | 2 |
+| [Sofía Guerrero Neto](https://www.worldcubeassociation.org/persons/2017NETO02) | 2 |
+| [Luis J. Iáñez](https://www.worldcubeassociation.org/persons/2009PARE02) | 1 |
+| [Zhiqi Zhou Xie](https://www.worldcubeassociation.org/persons/2023XIEZ01) | 1 |
+| Asociación Española de Speedcubing | 1 |
+| [Rodrigo Pueblas Núñez](https://www.worldcubeassociation.org/persons/2014NUNE05) | 1 |
+| [Alan Scott Camacho Baños](https://www.worldcubeassociation.org/persons/2013BANO01) | 1 |
 | [Ángel Sopo López](https://www.worldcubeassociation.org/persons/2010SOPO01) | 1 |
 | [Ernesto Fernández Regueira](https://www.worldcubeassociation.org/persons/2004FERN01) | 1 |
 | [Mar Gallego Vicente](https://www.worldcubeassociation.org/persons/2013VICE01) | 1 |
 | [Rafael Alférez Robisco](https://www.worldcubeassociation.org/persons/2015ROBI03) | 1 |
 | [Iván Brigidano Pérez](https://www.worldcubeassociation.org/persons/2016PERE44) | 1 |
-| [Alan Scott Camacho Baños](https://www.worldcubeassociation.org/persons/2013BANO01) | 1 |
-| [Rodrigo Pueblas Núñez](https://www.worldcubeassociation.org/persons/2014NUNE05) | 1 |
-| Asociación Española de Speedcubing | 1 |
-| [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) | 1 |
-| [Zhiqi Zhou Xie](https://www.worldcubeassociation.org/persons/2023XIEZ01) | 1 |
-| [Luis J. Iáñez](https://www.worldcubeassociation.org/persons/2009PARE02) | 1 |
 
 ### Albacete
 _Total de competiciones: 12_

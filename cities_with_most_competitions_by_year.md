@@ -8,7 +8,7 @@
 
 | Competiciones | Ciudad |
 | ---: | :--- |
-| 6 | Madrid |
+| 7 | Madrid |
 | 3 | Bilbao, Bizkaia |
 | 2 | Barakaldo, Bizkaia |
 | 2 | Cehegín, Murcia |

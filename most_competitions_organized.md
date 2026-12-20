@@ -5,7 +5,7 @@
 | Organizadas | Persona |
 | ---: | :--- |
 | 255 | Asociación Española de Speedcubing |
-| 56 | Asociación Madrileña de Speedcubing |
+| 57 | Asociación Madrileña de Speedcubing |
 | 56 | EuskalCubing |
 | 55 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
 | 49 | [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) |
@@ -86,7 +86,9 @@
 | 5 | [Francisco José Martín Laso](https://www.worldcubeassociation.org/persons/2022LASO01) |
 | 5 | [Alejandro Jiménez Hernández](https://www.worldcubeassociation.org/persons/2022HERN16) |
 | 5 | [Ana Varnhagen Osorio](https://www.worldcubeassociation.org/persons/2023OSOR03) |
+| 5 | [Cristina Ruiz Fernández](https://www.worldcubeassociation.org/persons/2024FERN23) |
 | 5 | [David Rosado De La Dehesa](https://www.worldcubeassociation.org/persons/2024DEHE01) |
+| 5 | [Carlos Meza Peraza](https://www.worldcubeassociation.org/persons/2024PERA02) |
 | 4 | [Leovigildo Sánchez Casado](https://www.worldcubeassociation.org/persons/2009CASA01) |
 | 4 | [David Ruscalleda Gómez](https://www.worldcubeassociation.org/persons/2013GOME02) |
 | 4 | [Cristina Orenes Conesa](https://www.worldcubeassociation.org/persons/2012CONE01) |
@@ -108,10 +110,8 @@
 | 4 | [Gil Mateu Casadesús](https://www.worldcubeassociation.org/persons/2023CASA01) |
 | 4 | [Tomás Hidalgo Salvador](https://www.worldcubeassociation.org/persons/2024SALV02) |
 | 4 | [Iván Criado García](https://www.worldcubeassociation.org/persons/2023GARC92) |
-| 4 | [Cristina Ruiz Fernández](https://www.worldcubeassociation.org/persons/2024FERN23) |
 | 4 | CajaGranada Fundación, Colegio CajaGranada |
 | 4 | Daniel Sánchez Aguirreolea |
-| 4 | [Carlos Meza Peraza](https://www.worldcubeassociation.org/persons/2024PERA02) |
 | 4 | [Ignacio Cascos Fernández](https://www.worldcubeassociation.org/persons/2025FERN19) |
 | 3 | [Maider Arce López de Ipiña](https://www.worldcubeassociation.org/persons/2015ARCE04) |
 | 3 | [David Calvo Vivas](https://www.worldcubeassociation.org/persons/2005CALV02) |
@@ -143,6 +143,7 @@
 | 3 | [Irene Fraile Menéndez](https://www.worldcubeassociation.org/persons/2022MENE02) |
 | 3 | [Vic Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) |
 | 3 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) |
+| 3 | [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) |
 | 3 | [Jaione Bengoetxea Azurmendi](https://www.worldcubeassociation.org/persons/2023AZUR01) |
 | 3 | [Leire Azurmendi Largo](https://www.worldcubeassociation.org/persons/2023LARG01) |
 | 3 | [Ero Domínguez Domínguez](https://www.worldcubeassociation.org/persons/2023DOMI12) |

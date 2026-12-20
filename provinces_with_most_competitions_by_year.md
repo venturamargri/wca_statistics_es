@@ -8,7 +8,7 @@
 
 | Competiciones | Provincia |
 | ---: | :--- |
-| 20 | Madrid |
+| 21 | Madrid |
 | 8 | Barcelona |
 | 8 | Bizkaia/Vizcaya |
 | 6 | Navarra |

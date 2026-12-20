@@ -5,15 +5,15 @@
 
 
 ### Madrid
-_Total de competiciones: 35_
+_Total de competiciones: 36_
 
 | Persona | Competiciones |
 | :--- | ---: |
-| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 16 |
+| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 17 |
 | [Iván Brigidano Pérez](https://www.worldcubeassociation.org/persons/2016PERE44) | 11 |
 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) | 6 |
 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) | 5 |
-| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 3 |
+| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 4 |
 | [Luis J. Iáñez](https://www.worldcubeassociation.org/persons/2009PARE02) | 3 |
 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | 2 |
 | [Rocío Fernández Usero](https://www.worldcubeassociation.org/persons/2014USER01) | 2 |
