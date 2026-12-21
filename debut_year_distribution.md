@@ -217,12 +217,12 @@
 
 | Año de debut | Competidores | Mejor clasificado |
 | :--: | ---: | :--- |
-| 2023 | 26 | #1 [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) |
+| 2023 | 26 | #1 [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) |
 | 2022 | 20 | #4 [Rodrigo Delgado Martínez](https://www.worldcubeassociation.org/persons/2022MART63) |
-| 2024 | 13 | #7 [Lucía González Garcia-Moya](https://www.worldcubeassociation.org/persons/2024GARC06) |
-| 2025 | 7 | #11 [Alex Mora](https://www.worldcubeassociation.org/persons/2025MORA11) |
+| 2024 | 13 | #7 [Hugo Barjollo Morales](https://www.worldcubeassociation.org/persons/2024MORA08) |
+| 2025 | 7 | #12 [Alex Mora](https://www.worldcubeassociation.org/persons/2025MORA11) |
 | 2016 | 7 | #17 [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) |
-| 2018 | 6 | #12 [Jaime Calzado Gomez](https://www.worldcubeassociation.org/persons/2018GOME06) |
+| 2018 | 6 | #13 [Jaime Calzado Gomez](https://www.worldcubeassociation.org/persons/2018GOME06) |
 | 2019 | 5 | #43 [Marc Serra Torres](https://www.worldcubeassociation.org/persons/2019TORR29) |
 | 2017 | 5 | #19 [Raúl Serrano Martínez](https://www.worldcubeassociation.org/persons/2017MART16) |
 | 2015 | 3 | #36 [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |
@@ -247,7 +247,7 @@
 | 2019 | 6 | #20 [Quirze Ricart i Besalú](https://www.worldcubeassociation.org/persons/2019BESA01) |
 | 2014 | 4 | #14 [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) |
 | 2011 | 4 | #32 [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) |
-| 2025 | 3 | #28 [Alex Mora](https://www.worldcubeassociation.org/persons/2025MORA11) |
+| 2025 | 3 | #25 [Alex Mora](https://www.worldcubeassociation.org/persons/2025MORA11) |
 | 2012 | 3 | #6 [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) |
 | 2008 | 2 | #76 [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) |
 | 2021 | 1 | #52 [Darío Pérez Melendo](https://www.worldcubeassociation.org/persons/2021PERE03) |
