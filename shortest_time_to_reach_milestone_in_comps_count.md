@@ -1,6 +1,6 @@
 ## Menor tiempo en alcanzar hitos de competiciones
 
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 
 ### 150 competiciones
@@ -74,13 +74,13 @@
 | 547 | [Alex Mora](https://www.worldcubeassociation.org/persons/2025MORA11) |
 | 548 | [Javier Lizama Montoya](https://www.worldcubeassociation.org/persons/2022MONT31) |
 | 569 | [Arturo Lizama Montoya](https://www.worldcubeassociation.org/persons/2022MONT30) |
-| 575 | [Almudena Gómez-Sancha López-Barajas](https://www.worldcubeassociation.org/persons/2022GOME03) |
 | 575 | [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) |
+| 575 | [Almudena Gómez-Sancha López-Barajas](https://www.worldcubeassociation.org/persons/2022GOME03) |
 | 596 | [Claudia Insua Conesa](https://www.worldcubeassociation.org/persons/2024CONE01) |
 | 610 | [Miguel Sánchez Escribano](https://www.worldcubeassociation.org/persons/2016ESCR01) |
 | 617 | [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) |
-| 617 | [Sergio Chaparro Díaz-Cano](https://www.worldcubeassociation.org/persons/2023DIAZ45) |
 | 617 | [Jacobo Vélez Gómez](https://www.worldcubeassociation.org/persons/2024GOME34) |
+| 617 | [Sergio Chaparro Díaz-Cano](https://www.worldcubeassociation.org/persons/2023DIAZ45) |
 | 652 | [Víctor Tretyakov Timofeyeva](https://www.worldcubeassociation.org/persons/2023TIMO01) |
 | 658 | [Enzo Perez De Sousa](https://www.worldcubeassociation.org/persons/2023SOUS01) |
 | 673 | [Nur Navarro Figueras](https://www.worldcubeassociation.org/persons/2024FIGU06) |

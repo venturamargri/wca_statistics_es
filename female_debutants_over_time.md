@@ -1,7 +1,7 @@
 ## Porcentaje de nuevas debutantes por año
 
 *Nota: Porcentaje de mujeres sobre el total de competidores españoles que debutaron en la WCA cada año (según el año de su WCA ID, independientemente del país de debut).*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 | Año | % |
 | :--: | ---: |
@@ -15,7 +15,7 @@
 | 2019 | 12.67% |
 | 2018 | 9.92% |
 | 2017 | 9.95% |
-| 2016 | 10.45% |
+| 2016 | 10.23% |
 | 2015 | 8.82% |
 | 2014 | 11.40% |
 | 2013 | 17.50% |

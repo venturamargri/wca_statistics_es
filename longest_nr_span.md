@@ -1,7 +1,7 @@
 ## Mayor tiempo entre el primer y el último Récord Nacional (NR)
 
 *Nota: Tiempo transcurrido entre el primer y el último récord (NR, ER o WR) conseguido representando a España.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 | Años | Días | Persona | Primer NR | Último NR | Total NRs |
 | ---: | ---: | :--- | :--- | :--- | ---: |
@@ -39,6 +39,7 @@
 | 2.70 | 986 | [Marcos Ameijeiras Moreno](https://www.worldcubeassociation.org/persons/2008MORE01) | 5&nbsp;abr&nbsp;2008 | 17&nbsp;dic&nbsp;2010 | 8 |
 | 2.68 | 979 | [Julio Perugorria Lorente](https://www.worldcubeassociation.org/persons/2014LORE02) | 6&nbsp;feb&nbsp;2016 | 12&nbsp;oct&nbsp;2018 | 6 |
 | 2.57 | 939 | [Gonzalo Orellana Barrasa](https://www.worldcubeassociation.org/persons/2010OREL02) | 4&nbsp;abr&nbsp;2014 | 29&nbsp;oct&nbsp;2016 | 4 |
+| 2.57 | 938 | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | 25&nbsp;may&nbsp;2024 | 19&nbsp;dic&nbsp;2026 | 9 |
 | 2.55 | 931 | [Antonio Gallego Zambrano](https://www.worldcubeassociation.org/persons/2004GALL01) | 7&nbsp;ago&nbsp;2004 | 24&nbsp;feb&nbsp;2007 | 15 |
 | 2.41 | 882 | [Nico Kupfer](https://www.worldcubeassociation.org/persons/2007KUPF01) | 2&nbsp;may&nbsp;2008 | 1&nbsp;oct&nbsp;2010 | 25 |
 | 2.41 | 881 | [Javier París](https://www.worldcubeassociation.org/persons/2005PARI01) | 3&nbsp;dic&nbsp;2005 | 2&nbsp;may&nbsp;2008 | 10 |
@@ -55,7 +56,6 @@
 | 1.69 | 616 | [Javier Vega Aramburu](https://www.worldcubeassociation.org/persons/2009ARAM01) | 30&nbsp;oct&nbsp;2010 | 7&nbsp;jul&nbsp;2012 | 4 |
 | 1.61 | 587 | [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) | 6&nbsp;dic&nbsp;2024 | 16&nbsp;jul&nbsp;2026 | 7 |
 | 1.57 | 574 | [Diego Millán Otón](https://www.worldcubeassociation.org/persons/2012OTAN01) | 13&nbsp;abr&nbsp;2013 | 8&nbsp;nov&nbsp;2014 | 8 |
-| 1.53 | 560 | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | 25&nbsp;may&nbsp;2024 | 6&nbsp;dic&nbsp;2025 | 8 |
 | 1.42 | 517 | [Manuel López Sheriff](https://www.worldcubeassociation.org/persons/2007LOPE01) | 24&nbsp;nov&nbsp;2007 | 24&nbsp;abr&nbsp;2009 | 11 |
 | 1.37 | 499 | [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) | 25&nbsp;jul&nbsp;2024 | 6&nbsp;dic&nbsp;2025 | 6 |
 | 1.34 | 490 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 27&nbsp;may&nbsp;2023 | 28&nbsp;sep&nbsp;2024 | 11 |

@@ -1,7 +1,7 @@
 ## Cuota media de inscripción por ciudad
 
 *Nota: Solo se incluyen competiciones en EUR con al menos 2 ediciones en el mismo año.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 
 ### 2026
@@ -12,7 +12,7 @@
 | Cehegín, Murcia | 15.00 € | 2 |
 | Ocaña, Toledo | 15.00 € | 2 |
 | Urnieta, Gipuzkoa | 15.00 € | 2 |
-| Madrid | 13.67 € | 6 |
+| Madrid | 13.14 € | 7 |
 | Móstoles, Madrid | 12.50 € | 2 |
 | Vilafranca del Penedès | 10.00 € | 2 |
 | Bilbao, Bizkaia | 9.33 € | 3 |

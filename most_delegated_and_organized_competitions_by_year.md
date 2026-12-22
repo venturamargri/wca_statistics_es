@@ -1,7 +1,7 @@
 ## Más competiciones delegadas y organizadas cada año
 
 *Nota: Muestra cuántas de las competiciones delegadas por cada delegado español en un año fueron también organizadas por él.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 
 ### 2026
@@ -19,9 +19,9 @@
 | 2 | 19 | 10.5% | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
 | 1 | 10 | 10.0% | [Daniel Peñalver Mares](https://www.worldcubeassociation.org/persons/2022MARE04) |
 | 2 | 22 | 9.1% | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) |
-| 2 | 23 | 8.7% | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) |
+| 2 | 24 | 8.3% | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) |
 | 1 | 12 | 8.3% | [Iván Brigidano Pérez](https://www.worldcubeassociation.org/persons/2016PERE44) |
-| 1 | 14 | 7.1% | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) |
+| 1 | 15 | 6.7% | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) |
 | 1 | 16 | 6.3% | [Alberto Romero Fernández](https://www.worldcubeassociation.org/persons/2015ROME03) |
 | 0 | 2 | 0.0% | [Jaione Bengoetxea Azurmendi](https://www.worldcubeassociation.org/persons/2023AZUR01) |
 

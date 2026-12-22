@@ -1,14 +1,14 @@
 ## Más competidores españoles distintos delegados
 
 *Nota: Delegados españoles que han oficiado competiciones (en cualquier país) en las que ha participado el mayor número de competidores españoles distintos (excluyéndose a sí mismos).*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 | Persona | Españoles distintos | Competiciones |
 | :--- | ---: | ---: |
 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | 1584 | 71 |
 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 1460 | 87 |
 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 1371 | 97 |
-| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 1277 | 90 |
+| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 1277 | 91 |
 | [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) | 1123 | 59 |
 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 1032 | 66 |
 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) | 1006 | 42 |
@@ -21,7 +21,7 @@
 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 757 | 31 |
 | [Rocío Fernández Usero](https://www.worldcubeassociation.org/persons/2014USER01) | 504 | 18 |
 | [Alberto Masó Molina](https://www.worldcubeassociation.org/persons/2011MOLI01) | 456 | 14 |
-| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 425 | 14 |
+| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 426 | 15 |
 | [Daniel Peñalver Mares](https://www.worldcubeassociation.org/persons/2022MARE04) | 374 | 10 |
 | [David Calvo Vivas](https://www.worldcubeassociation.org/persons/2005CALV02) | 250 | 10 |
 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | 203 | 13 |

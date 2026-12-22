@@ -1,7 +1,7 @@
 ## Menor % de competiciones disputadas en la provincia de la primera competición
 
 *Nota: Provincia o ciudad autónoma calculada a partir de las coordenadas de la competición (50 provincias y 2 ciudades autónomas). Porcentaje de competiciones disputadas en la provincia del debut respecto al total de competiciones (incluyendo extranjero). Mínimo 10 competiciones.The ratio is computed against all competitions attended, including those abroad. Requires at least 10 total competitions.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 | Persona | Primera competición | Provincia | En la provincia | Total | Porcentaje |
 | :--- | :--- | :--- | ---: | ---: | ---: |
@@ -19,11 +19,11 @@
 | [David Rosado De La Dehesa](https://www.worldcubeassociation.org/persons/2024DEHE01) | [Lazarillo Open 2024](https://www.worldcubeassociation.org/competitions/LazarilloOpen2024) | Salamanca | 1 | 34 | 2.9% |
 | [David Ruscalleda Gómez](https://www.worldcubeassociation.org/persons/2013GOME02) | [Gernika Open 2013](https://www.worldcubeassociation.org/competitions/GernikaOpen2013) | Bizkaia/Vizcaya | 1 | 34 | 2.9% |
 | [Lía Medina Ortells](https://www.worldcubeassociation.org/persons/2022MEDI03) | [Iruña Open 2022](https://www.worldcubeassociation.org/competitions/IrunaOpen2022) | Navarra | 1 | 32 | 3.1% |
-| [Miguel Valero Olmo](https://www.worldcubeassociation.org/persons/2023VALE42) | [ZGZ Open 2023](https://www.worldcubeassociation.org/competitions/ZGZOpen2023) | Zaragoza | 1 | 31 | 3.2% |
+| [Miguel Valero Olmo](https://www.worldcubeassociation.org/persons/2023VALE42) | [ZGZ Open 2023](https://www.worldcubeassociation.org/competitions/ZGZOpen2023) | Zaragoza | 1 | 32 | 3.1% |
 | [Miguel Sánchez Escribano](https://www.worldcubeassociation.org/persons/2016ESCR01) | [Open Rubik Vall d'Uixó 2016](https://www.worldcubeassociation.org/competitions/OpenRubikVallDuixo2016) | Castelló/Castellón | 3 | 89 | 3.4% |
 | [Enrique De Vicente Carrasquilla](https://www.worldcubeassociation.org/persons/2023CARR07) | [Amore Open 2023](https://www.worldcubeassociation.org/competitions/AmoreOpen2023) | Bizkaia/Vizcaya | 1 | 29 | 3.4% |
 | [Miguel Martínez Montañes](https://www.worldcubeassociation.org/persons/2023MONT04) | [Lleida Winter Open 2023](https://www.worldcubeassociation.org/competitions/LleidaWinter2023) | Lleida | 1 | 29 | 3.4% |
-| [Mikel Pérez Iniesto](https://www.worldcubeassociation.org/persons/2017INIE02) | [Quijote Open 2017](https://www.worldcubeassociation.org/competitions/QuijoteOpen2017) | Ciudad Real | 3 | 85 | 3.5% |
+| [Mikel Pérez Iniesto](https://www.worldcubeassociation.org/persons/2017INIE02) | [Quijote Open 2017](https://www.worldcubeassociation.org/competitions/QuijoteOpen2017) | Ciudad Real | 3 | 86 | 3.5% |
 | [Candela Huang Garcia Rueda](https://www.worldcubeassociation.org/persons/2022RUED04) | [Aldeilla Open 2022](https://www.worldcubeassociation.org/competitions/AldeillaOpen2022) | Almería | 1 | 28 | 3.6% |
 | [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) | [Spanish Championship 2019](https://www.worldcubeassociation.org/competitions/SpanishChampionship2019) | Albacete | 2 | 55 | 3.6% |
 | [Andrea Magro Canas](https://www.worldcubeassociation.org/persons/2019CANA02) | [Bilbao Open 2019](https://www.worldcubeassociation.org/competitions/BilbaoOpen2019) | Bizkaia/Vizcaya | 1 | 27 | 3.7% |
@@ -51,10 +51,10 @@
 | [Raúl Banacloche Biot](https://www.worldcubeassociation.org/persons/2015BANA01) | [MAD Cube Weekend 2015](https://www.worldcubeassociation.org/competitions/MADCubeWeekend2015) | Madrid | 3 | 56 | 5.4% |
 | [Alejandro García Revuelta](https://www.worldcubeassociation.org/persons/2022REVU01) | [Campeonato de España 2022](https://www.worldcubeassociation.org/competitions/SpanishChampionship2022) | Madrid | 1 | 18 | 5.6% |
 | [Benito Benítez Ruiz](https://www.worldcubeassociation.org/persons/2015RUIZ08) | [Spanish Championship 2015](https://www.worldcubeassociation.org/competitions/SpanishChampionship2015) | Granada | 1 | 18 | 5.6% |
+| [Laura Martínez Duque](https://www.worldcubeassociation.org/persons/2026DUQU02) | [Tarancón Open 2026](https://www.worldcubeassociation.org/competitions/TaranconOpen2026) | Cuenca | 1 | 18 | 5.6% |
 | [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) | [NxN Tormes Open 2023](https://www.worldcubeassociation.org/competitions/NxNTormesOpen2023) | Salamanca | 1 | 18 | 5.6% |
 | [Jan Nilsson González](https://www.worldcubeassociation.org/persons/2023GONZ34) | [X-Madrid Open 2023](https://www.worldcubeassociation.org/competitions/XMadridOpen2023) | Madrid | 1 | 17 | 5.9% |
 | [Javier Bay](https://www.worldcubeassociation.org/persons/2023BAYJ01) | [NxN Tormes Open 2023](https://www.worldcubeassociation.org/competitions/NxNTormesOpen2023) | Salamanca | 1 | 17 | 5.9% |
-| [Laura Martínez Duque](https://www.worldcubeassociation.org/persons/2026DUQU02) | [Tarancón Open 2026](https://www.worldcubeassociation.org/competitions/TaranconOpen2026) | Cuenca | 1 | 17 | 5.9% |
 | [Pilar Mesa Blanco](https://www.worldcubeassociation.org/persons/2025BLAN03) | [Ruta Cubera: Córdoba Open 2025](https://www.worldcubeassociation.org/competitions/RutaCuberaCordobaOpen2025) | Córdoba | 1 | 17 | 5.9% |
 | [Guillermo Cascales Ñíguez](https://www.worldcubeassociation.org/persons/2014NIGU02) | [Alhambra LMO 2014](https://www.worldcubeassociation.org/competitions/AlhambraLMO2014) | Granada | 2 | 34 | 5.9% |
 | [Leny De Pablo Hosty](https://www.worldcubeassociation.org/persons/2023HOST01) | [Balaguer Medieval 2023](https://www.worldcubeassociation.org/competitions/BalaguerMedieval2023) | Lleida | 3 | 51 | 5.9% |
@@ -65,11 +65,11 @@
 | [Rubén Jiménez Márquez](https://www.worldcubeassociation.org/persons/2007JIME01) | [Spanish Championship 2007](https://www.worldcubeassociation.org/competitions/Spain2007) | Barcelona | 1 | 16 | 6.2% |
 | [Zhiqi Zhou Xie](https://www.worldcubeassociation.org/persons/2023XIEZ01) | [Lazarillo Open 2023](https://www.worldcubeassociation.org/competitions/LazarilloOpen2023) | Salamanca | 1 | 16 | 6.2% |
 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | [Campeonato de España 2022](https://www.worldcubeassociation.org/competitions/SpanishChampionship2022) | Madrid | 5 | 78 | 6.4% |
+| [Rafael Saez Ribas](https://www.worldcubeassociation.org/persons/2014RIBA01) | [Murcia Open 2014](https://www.worldcubeassociation.org/competitions/MurciaOpen2014) | Murcia | 2 | 31 | 6.5% |
 | [Alejandro Alcalde Fernández](https://www.worldcubeassociation.org/persons/2023FERN06) | [Aldeilla Open 2023](https://www.worldcubeassociation.org/competitions/AldeillaOpen2023) | Almería | 1 | 15 | 6.7% |
 | [Izan Cantero Herrera](https://www.worldcubeassociation.org/persons/2018HERR18) | [Fuengirola Cubea 2018](https://www.worldcubeassociation.org/competitions/FuengirolaCubea2018) | Málaga | 1 | 15 | 6.7% |
 | [José Javier Gázquez Navarro](https://www.worldcubeassociation.org/persons/2017NAVA01) | [Imaginalia Open 2017](https://www.worldcubeassociation.org/competitions/ImaginaliaOpen2017) | Albacete | 1 | 15 | 6.7% |
 | [Liam Nilsson González](https://www.worldcubeassociation.org/persons/2023GONZ35) | [X-Madrid Open 2023](https://www.worldcubeassociation.org/competitions/XMadridOpen2023) | Madrid | 1 | 15 | 6.7% |
-| [Rafael Saez Ribas](https://www.worldcubeassociation.org/persons/2014RIBA01) | [Murcia Open 2014](https://www.worldcubeassociation.org/competitions/MurciaOpen2014) | Murcia | 2 | 30 | 6.7% |
 | [Javier Fernandes Chornet](https://www.worldcubeassociation.org/persons/2010CHOR01) | [Zaragoza Open 2010](https://www.worldcubeassociation.org/competitions/ZaragozaOpen2010) | Zaragoza | 2 | 29 | 6.9% |
 | [Irene Rábago Bagüés](https://www.worldcubeassociation.org/persons/2022BAGU01) | [Lazarillo Open 2022](https://www.worldcubeassociation.org/competitions/LazarilloOpen2022) | Salamanca | 3 | 43 | 7.0% |
 | [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01) | [Aldeilla Winter Open 2025](https://www.worldcubeassociation.org/competitions/AldeillaWinterOpen2025) | Almería | 3 | 43 | 7.0% |

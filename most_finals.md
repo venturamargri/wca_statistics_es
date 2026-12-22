@@ -1,11 +1,11 @@
 ## Más finales disputadas
 
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 | Finales | Persona |
 | ---: | :--- |
 | 1315 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
-| 1113 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |
+| 1116 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |
 | 1004 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) |
 | 989 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) |
 | 971 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) |
@@ -17,9 +17,9 @@
 | 750 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) |
 | 725 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) |
 | 709 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) |
-| 640 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) |
+| 643 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) |
 | 593 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
-| 586 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) |
+| 587 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) |
 | 568 | [Laura Tarrés Gimeno](https://www.worldcubeassociation.org/persons/2015GIME02) |
 | 565 | [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) |
 | 541 | [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) |
@@ -30,7 +30,7 @@
 | 519 | [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) |
 | 495 | [Jaime Calzado Gomez](https://www.worldcubeassociation.org/persons/2018GOME06) |
 | 481 | [Oscar Sánchez Najarro](https://www.worldcubeassociation.org/persons/2017NAJA02) |
-| 462 | [Diego Serrano Martínez](https://www.worldcubeassociation.org/persons/2016MART91) |
+| 464 | [Diego Serrano Martínez](https://www.worldcubeassociation.org/persons/2016MART91) |
 | 456 | [Jorge Martín Espinosa](https://www.worldcubeassociation.org/persons/2012ESPI02) |
 | 454 | [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) |
 | 450 | [Alejandro Riveiro Rodríguez](https://www.worldcubeassociation.org/persons/2008RODR01) |
@@ -38,8 +38,8 @@
 | 418 | [Marcos Ameijeiras Moreno](https://www.worldcubeassociation.org/persons/2008MORE01) |
 | 414 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) |
 | 413 | [Mar Gallego Vicente](https://www.worldcubeassociation.org/persons/2013VICE01) |
+| 407 | [Mikel Pérez Iniesto](https://www.worldcubeassociation.org/persons/2017INIE02) |
 | 405 | [Laura Freitas Martín](https://www.worldcubeassociation.org/persons/2018MART18) |
-| 405 | [Mikel Pérez Iniesto](https://www.worldcubeassociation.org/persons/2017INIE02) |
 | 403 | [Sergi Sabat](https://www.worldcubeassociation.org/persons/2010SABA01) |
 | 398 | [Daniel Ortega Pastor](https://www.worldcubeassociation.org/persons/2014PAST03) |
 | 394 | [Artur Miralles Hernàndez](https://www.worldcubeassociation.org/persons/2015HERN17) |
@@ -72,7 +72,7 @@
 | 241 | [Alberto Masó Molina](https://www.worldcubeassociation.org/persons/2011MOLI01) |
 | 238 | [Germán García Molina](https://www.worldcubeassociation.org/persons/2023MOLI01) |
 | 233 | [Jesús Masanet García](https://www.worldcubeassociation.org/persons/2004MASA01) |
-| 232 | [Francisco Montañés Barbudo](https://www.worldcubeassociation.org/persons/2014BARB07) |
+| 233 | [Francisco Montañés Barbudo](https://www.worldcubeassociation.org/persons/2014BARB07) |
 | 230 | [Jorge Alfageme Sotillos](https://www.worldcubeassociation.org/persons/2016SOTI01) |
 | 230 | [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) |
 | 229 | [Daniel Cofreces Jaureguizar](https://www.worldcubeassociation.org/persons/2011COFR01) |
@@ -98,7 +98,7 @@
 | 186 | [Pau Carbonell](https://www.worldcubeassociation.org/persons/2021CARB01) |
 | 185 | [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) |
 | 184 | [Héctor Haro Guerrero](https://www.worldcubeassociation.org/persons/2018GUER09) |
-| 182 | [David Sánchez Peris](https://www.worldcubeassociation.org/persons/2017PERI05) |
+| 183 | [David Sánchez Peris](https://www.worldcubeassociation.org/persons/2017PERI05) |
 | 178 | [Daniel Borrajo Gutiérrez](https://www.worldcubeassociation.org/persons/2008BORR01) |
 | 176 | [Maider Arce López de Ipiña](https://www.worldcubeassociation.org/persons/2015ARCE04) |
 | 173 | [Raúl Banacloche Biot](https://www.worldcubeassociation.org/persons/2015BANA01) |

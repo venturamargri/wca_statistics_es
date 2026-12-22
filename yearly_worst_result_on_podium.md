@@ -1,7 +1,7 @@
 ## Peor resultado que logró podio por año en competiciones en España
 
 *Nota: Solo finales de competidores españoles en competiciones celebradas en España. Se ignoran resultados donde la métrica principal sea DNF.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 
 ### 2026
@@ -227,6 +227,8 @@
 | Persona | Single | Average | Competición | Puesto |
 | :--- | ---: | ---: | :--- | :--: |
 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | **12:03.00** | DNF | [Parla Open 2026](https://www.worldcubeassociation.org/competitions/ParlaOpen2026/results/podiums#e444bf) | 2 |
+| [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | **11:27.00** | DNF | [Madrid Chess Open 2026](https://www.worldcubeassociation.org/competitions/MadridChessOpen2026/results/podiums#e444bf) | 2 |
+| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | **10:49.00** | DNF | [Madrid Chess Open 2026](https://www.worldcubeassociation.org/competitions/MadridChessOpen2026/results/podiums#e444bf) | 1 |
 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | **9:58.66** | DNF | [Madrid Miniopen 2026](https://www.worldcubeassociation.org/competitions/MadridMiniopen2026/results/podiums#e444bf) | 1 |
 | [Iván García Vidal](https://www.worldcubeassociation.org/persons/2022VIDA02) | **9:23.77** | DNF | [Cehegín Callao 2026](https://www.worldcubeassociation.org/competitions/CeheginCallao2026/results/podiums#e444bf) | 2 |
 | [Marco Criado Gómez](https://www.worldcubeassociation.org/persons/2022GOME12) | **8:25.46** | DNF | [Valdepeñas Open 2026](https://www.worldcubeassociation.org/competitions/ValdepenasOpen2026/results/podiums#e444bf) | 3 |
@@ -234,8 +236,6 @@
 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | **8:21.37** | DNF | [Parla Open 2026](https://www.worldcubeassociation.org/competitions/ParlaOpen2026/results/podiums#e444bf) | 1 |
 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | **8:16.30** | DNF | [Begastri Open 2026](https://www.worldcubeassociation.org/competitions/BegastriOpen2026/results/podiums#e444bf) | 3 |
 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | **7:27.07** | DNF | [Valdepeñas Open 2026](https://www.worldcubeassociation.org/competitions/ValdepenasOpen2026/results/podiums#e444bf) | 2 |
-| [Ot Caminals Aleu](https://www.worldcubeassociation.org/persons/2022ALEU01) | **7:20.95** | DNF | [Santpedor Open 2026](https://www.worldcubeassociation.org/competitions/SantpedorOpen2026/results/podiums#e444bf) | 3 |
-| [Vidal Perea Cívico](https://www.worldcubeassociation.org/persons/2024CIVI01) | **7:14.09** | DNF | [Mallorca Open 2026](https://www.worldcubeassociation.org/competitions/MallorcaOpen2026/results/podiums#e444bf) | 3 |
 
 #### 5x5x5 Blindfolded
 

@@ -1,19 +1,19 @@
 ## Más días potencialmente pasados en competiciones
 
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 | Días | Persona | Competiciones |
 | ---: | :--- | ---: |
 | 346 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 181 |
-| 301 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 159 |
+| 302 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 160 |
 | 284 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 141 |
 | 283 | [Jesús Masanet García](https://www.worldcubeassociation.org/persons/2004MASA01) | 137 |
 | 281 | [Rafael Rodriguez Santana](https://www.worldcubeassociation.org/persons/2012SANT12) | 140 |
 | 279 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 140 |
 | 278 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 140 |
 | 276 | [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) | 142 |
-| 255 | [Francisco Montañés Barbudo](https://www.worldcubeassociation.org/persons/2014BARB07) | 127 |
-| 252 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 126 |
+| 256 | [Francisco Montañés Barbudo](https://www.worldcubeassociation.org/persons/2014BARB07) | 128 |
+| 253 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 127 |
 | 251 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 123 |
 | 248 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | 117 |
 | 246 | [Marcos Ameijeiras Moreno](https://www.worldcubeassociation.org/persons/2008MORE01) | 126 |

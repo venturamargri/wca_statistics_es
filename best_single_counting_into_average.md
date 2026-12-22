@@ -1,6 +1,6 @@
 ## Mejor single que cuenta en un average de 5
 
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -9,8 +9,8 @@
 | ---: | :--- | :--- |
 | 4.92 | [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | [Granollers Open 2026](https://www.worldcubeassociation.org/competitions/GranollersOpen2026/results/by_person#2015GONZ08) |
 | 5.80 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | [Mejorada Open 2026](https://www.worldcubeassociation.org/competitions/MejoradaOpen2026/results/by_person#2017KRAS05) |
-| 5.83 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025/results/by_person#2017KRAS05) |
 | 5.83 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | [Albacete Cubea y Vete 2025](https://www.worldcubeassociation.org/competitions/AlbaceteCubeayVete2025/results/by_person#2017KRAS05) |
+| 5.83 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025/results/by_person#2017KRAS05) |
 | 5.85 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | [Nexta Andorra Championship 2026](https://www.worldcubeassociation.org/competitions/NextaAndorraChampionship2026/results/by_person#2017KRAS05) |
 | 5.86 | [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | [Madrid Norte Open 2025](https://www.worldcubeassociation.org/competitions/MadridNorteOpen2025/results/by_person#2015GONZ08) |
 | 5.87 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | [Madrid Norte Open 2025](https://www.worldcubeassociation.org/competitions/MadridNorteOpen2025/results/by_person#2017KRAS05) |
@@ -103,10 +103,10 @@
 | 1.28 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | [Esprit Cube Labenne 2026](https://www.worldcubeassociation.org/competitions/EspritCubeLabenne2026/results/by_person#2022LARR02) |
 | 1.29 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026/results/by_person#2022LARR02) |
 | 1.29 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | [Durango Open 2026](https://www.worldcubeassociation.org/competitions/DurangoOpen2026/results/by_person#2022LARR02) |
-| 1.30 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | [Basauri Open 2026](https://www.worldcubeassociation.org/competitions/BasauriOpen2026/results/by_person#2022LARR02) |
 | 1.30 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | [Sarriguren Open 2025](https://www.worldcubeassociation.org/competitions/SarrigurenOpen2025/results/by_person#2022LARR02) |
+| 1.30 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | [Basauri Open 2026](https://www.worldcubeassociation.org/competitions/BasauriOpen2026/results/by_person#2022LARR02) |
 | 1.33 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | [Warm Up Lent 2026](https://www.worldcubeassociation.org/competitions/WarmUpLent2026/results/by_person#2022LARR02) |
-| 1.37 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | [CubingVic 2025](https://www.worldcubeassociation.org/competitions/CubingVic2025/results/by_person#2022LARR02) |
+| 1.37 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | [Portugalete Open 2025](https://www.worldcubeassociation.org/competitions/PortugaleteOpen2025/results/by_person#2022LARR02) |
 
 ### Clock
 
@@ -114,6 +114,7 @@
 | ---: | :--- | :--- |
 | 2.32 | [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) | [Vigo Open 2026](https://www.worldcubeassociation.org/competitions/VigoOpen2026/results/by_person#2023FERN54) |
 | 2.41 | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | [Arganda Open 2026](https://www.worldcubeassociation.org/competitions/ArgandaOpen2026/results/by_person#2023DIAZ20) |
+| 2.60 | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | [Madrid Chess Open 2026](https://www.worldcubeassociation.org/competitions/MadridChessOpen2026/results/by_person#2023DIAZ20) |
 | 2.62 | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026/results/by_person#2023DIAZ20) |
 | 2.63 | [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) | [Móstoles Open 2026](https://www.worldcubeassociation.org/competitions/MostolesOpen2026/results/by_person#2023MEZA02) |
 | 2.69 | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025/results/by_person#2023DIAZ20) |
@@ -121,7 +122,6 @@
 | 2.74 | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | [Madrid Miniopen 2026](https://www.worldcubeassociation.org/competitions/MadridMiniopen2026/results/by_person#2023DIAZ20) |
 | 2.78 | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | [X-Madrid Open 2026](https://www.worldcubeassociation.org/competitions/XMadridOpen2026/results/by_person#2023DIAZ20) |
 | 2.81 | [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) | [Parla Open 2025](https://www.worldcubeassociation.org/competitions/ParlaOpen2025/results/by_person#2023FERN54) |
-| 2.82 | [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025/results/by_person#2023FERN54) |
 
 ### Skewb
 

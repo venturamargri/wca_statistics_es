@@ -1,21 +1,21 @@
 ## Mayor porcentaje de DNF en toda la carrera
 
 *Nota: Porcentaje de intentos DNF sobre el total de intentos disputados (excluyendo DNS). Mínimo 100 intentos oficiales.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 | % DNF | DNFs | Intentos | Persona |
 | ---: | ---: | ---: | :--- |
 | 63.19% | 91 | 144 | [Diego Millán Otón](https://www.worldcubeassociation.org/persons/2012OTAN01) |
 | 37.18% | 103 | 277 | [Javier Cabezuelo Sánchez](https://www.worldcubeassociation.org/persons/2007SANC01) |
 | 31.28% | 112 | 358 | [Gladys Garcés](https://www.worldcubeassociation.org/persons/2018NAYL01) |
+| 26.56% | 64 | 241 | [Mauro Caffaratto Grandes](https://www.worldcubeassociation.org/persons/2007CAFF01) |
 | 25.47% | 27 | 106 | [Mikel Bustamante Bedmar](https://www.worldcubeassociation.org/persons/2012BEDM01) |
 | 25.24% | 26 | 103 | [Jesús Sánchez Fuentes](https://www.worldcubeassociation.org/persons/2023FUEN06) |
-| 25.00% | 59 | 236 | [Mauro Caffaratto Grandes](https://www.worldcubeassociation.org/persons/2007CAFF01) |
 | 22.43% | 24 | 107 | [Jesús Paulino Gómez Martos](https://www.worldcubeassociation.org/persons/2017MART45) |
+| 21.62% | 48 | 222 | [Rafael Saez Ribas](https://www.worldcubeassociation.org/persons/2014RIBA01) |
 | 21.12% | 64 | 303 | [Santi Martínez Gracia](https://www.worldcubeassociation.org/persons/2024GRAC04) |
 | 20.91% | 101 | 483 | [Javier Hernandez Requena](https://www.worldcubeassociation.org/persons/2012REQU01) |
 | 20.66% | 63 | 305 | [Sergio Bodega Herráiz](https://www.worldcubeassociation.org/persons/2014HERR08) |
-| 19.82% | 43 | 217 | [Rafael Saez Ribas](https://www.worldcubeassociation.org/persons/2014RIBA01) |
 | 19.54% | 355 | 1817 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) |
 | 16.52% | 19 | 115 | [Javier Piedrola Sanchez](https://www.worldcubeassociation.org/persons/2024SANC03) |
 | 16.50% | 17 | 103 | [Alberto Navalón Lillo](https://www.worldcubeassociation.org/persons/2018LILL04) |
@@ -65,15 +65,15 @@
 | 11.40% | 13 | 114 | [Miguel Calvo López](https://www.worldcubeassociation.org/persons/2016LOPE57) |
 | 11.34% | 56 | 494 | [Ignacio Sáez Sabido](https://www.worldcubeassociation.org/persons/2016SABI01) |
 | 11.28% | 205 | 1818 | [Asier Cardoso Sánchez](https://www.worldcubeassociation.org/persons/2009SANC06) |
+| 11.27% | 238 | 2111 | [Jorge Rodón Leiva](https://www.worldcubeassociation.org/persons/2018LEIV03) |
 | 11.16% | 130 | 1165 | [Muxi Yan](https://www.worldcubeassociation.org/persons/2022YANM02) |
-| 11.06% | 231 | 2088 | [Jorge Rodón Leiva](https://www.worldcubeassociation.org/persons/2018LEIV03) |
 | 11.00% | 86 | 782 | [Francisco Pérez Padilla](https://www.worldcubeassociation.org/persons/2008PERE02) |
 | 10.98% | 18 | 164 | [Victor Ortega Gordo](https://www.worldcubeassociation.org/persons/2008ORTE01) |
 | 10.81% | 16 | 148 | [Lucas Herraez Pérez](https://www.worldcubeassociation.org/persons/2025PERE47) |
 | 10.76% | 17 | 158 | [Millán Ortega Rodríguez](https://www.worldcubeassociation.org/persons/2024RODR55) |
 | 10.74% | 13 | 121 | [Javier Santos](https://www.worldcubeassociation.org/persons/2006SANT01) |
 | 10.71% | 12 | 112 | [Narcís Nogué](https://www.worldcubeassociation.org/persons/2016NOGU04) |
-| 10.67% | 35 | 328 | [Laura Martínez Duque](https://www.worldcubeassociation.org/persons/2026DUQU02) |
+| 10.59% | 36 | 340 | [Laura Martínez Duque](https://www.worldcubeassociation.org/persons/2026DUQU02) |
 | 10.48% | 11 | 105 | [Ricardo Cantón Fago](https://www.worldcubeassociation.org/persons/2014FAGO01) |
 | 10.45% | 61 | 584 | [Javier Espinosa García](https://www.worldcubeassociation.org/persons/2010ESPI01) |
 | 10.41% | 33 | 317 | [Ricard Albí Bros](https://www.worldcubeassociation.org/persons/2016BROS02) |

@@ -1,7 +1,7 @@
 ## Mayor porcentaje de delegados por competidor
 
 *Nota: Solo competiciones celebradas en España con resultados publicados.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 
 ### Solo delegados asignados
@@ -48,6 +48,7 @@
 | 7.04% | [Amore Amorebieta Open 2026](https://www.worldcubeassociation.org/competitions/AmoreAmorebietaOpen2026) | 10 | 142 | [Alberto Romero Fernández](https://www.worldcubeassociation.org/persons/2015ROME03), [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01), [Arthur Garcin](https://www.worldcubeassociation.org/persons/2014GARC27), [Ben Royce](https://www.worldcubeassociation.org/persons/2015ROYC01), [Daniel Peñalver Mares](https://www.worldcubeassociation.org/persons/2022MARE04), [Guillaume Bernard](https://www.worldcubeassociation.org/persons/2024BERN05), [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18), [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11), [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37), [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) |
 | 7.04% | [Bilbao Open 2026](https://www.worldcubeassociation.org/competitions/BilbaoOpen2026) | 5 | 71 | [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01), [Guillaume Bernard](https://www.worldcubeassociation.org/persons/2024BERN05), [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11), [Rocío Fernández Usero](https://www.worldcubeassociation.org/persons/2014USER01), [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
 | 6.90% | [Costa de la Luz Open 2024](https://www.worldcubeassociation.org/competitions/CostadelaLuzOpen2024) | 2 | 29 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18), [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) |
+| 6.90% | [Madrid Chess Open 2026](https://www.worldcubeassociation.org/competitions/MadridChessOpen2026) | 2 | 29 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08), [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) |
 | 6.67% | [Basauri Open 2025](https://www.worldcubeassociation.org/competitions/BasauriOpen2025) | 4 | 60 | [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01), [Ben Royce](https://www.worldcubeassociation.org/persons/2015ROYC01), [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37), [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) |
 | 6.67% | [Málaga Open 2026](https://www.worldcubeassociation.org/competitions/MalagaOpen2026) | 4 | 60 | [Ben Royce](https://www.worldcubeassociation.org/persons/2015ROYC01), [Daniel Peñalver Mares](https://www.worldcubeassociation.org/persons/2022MARE04), [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11), [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) |
 | 6.67% | [Sum of Ranks Granada 2024](https://www.worldcubeassociation.org/competitions/SumofRanksGranada2024) | 3 | 45 | [Ben Royce](https://www.worldcubeassociation.org/persons/2015ROYC01), [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18), [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) |
@@ -57,7 +58,6 @@
 | 6.52% | [Puerto Real Camaleón Open 2026](https://www.worldcubeassociation.org/competitions/PuertoRealCamaleonOpen2026) | 3 | 46 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11), [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01), [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) |
 | 6.45% | [Cayro Toledo Open 2026](https://www.worldcubeassociation.org/competitions/CayroToledoOpen2026) | 2 | 31 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18), [Rocío Fernández Usero](https://www.worldcubeassociation.org/persons/2014USER01) |
 | 6.38% | [Gelves Open 2026](https://www.worldcubeassociation.org/competitions/GelvesOpen2026) | 3 | 47 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11), [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01), [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) |
-| 6.35% | [Velilla Open 2026](https://www.worldcubeassociation.org/competitions/VelillaOpen2026) | 4 | 63 | [Ben Royce](https://www.worldcubeassociation.org/persons/2015ROYC01), [Iván Brigidano Pérez](https://www.worldcubeassociation.org/persons/2016PERE44), [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08), [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
 
 ### Solo delegados no asignados
 

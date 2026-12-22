@@ -1,7 +1,7 @@
 ## Más récords delegados
 
 *Nota: Récords oficiales batidos en competiciones donde figuraba como delegado un delegado español.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 | Récords | WR | CR | NR | Delegado |
 | ---: | ---: | ---: | ---: | :--- |
@@ -11,7 +11,7 @@
 | 309 | 2 | 11 | 296 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
 | 284 | 3 | 9 | 272 | [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) |
 | 282 | 0 | 3 | 279 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) |
-| 269 | 2 | 7 | 260 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) |
+| 270 | 2 | 7 | 261 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) |
 | 232 | 1 | 3 | 228 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) |
 | 210 | 2 | 15 | 193 | [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) |
 | 176 | 0 | 2 | 174 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) |
@@ -26,7 +26,7 @@
 | 38 | 0 | 2 | 36 | [Rocío Fernández Usero](https://www.worldcubeassociation.org/persons/2014USER01) |
 | 21 | 0 | 1 | 20 | [Alberto Masó Molina](https://www.worldcubeassociation.org/persons/2011MOLI01) |
 | 15 | 0 | 5 | 10 | [Ernesto Fernández Regueira](https://www.worldcubeassociation.org/persons/2004FERN01) |
-| 9 | 0 | 0 | 9 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) |
+| 10 | 0 | 0 | 10 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) |
 | 8 | 0 | 0 | 8 | [Antonio Gallego Zambrano](https://www.worldcubeassociation.org/persons/2004GALL01) |
 | 5 | 0 | 0 | 5 | [Alexandre Toledo Guillén](https://www.worldcubeassociation.org/persons/2005TOLE01) |
 | 4 | 0 | 0 | 4 | [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01) |

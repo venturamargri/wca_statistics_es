@@ -1,7 +1,7 @@
 ## Más podios sin ganar y cuartos puestos sin podio
 
 *Nota: Competidores españoles con más medallas de plata o bronce sin haber ganado todavía ningún oro, y con más cuartos puestos en finales sin haber pisado nunca el podio.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 
 ### Más medallas de plata sin ningún oro
@@ -11,7 +11,7 @@
 | 7 | [Ekaitz Rey González](https://www.worldcubeassociation.org/persons/2017GONZ50) | 129 |
 | 4 | [Rubén Moreno Martinez](https://www.worldcubeassociation.org/persons/2013MART02) | 265 |
 | 4 | [Santiago Borrego Verde](https://www.worldcubeassociation.org/persons/2016VERD05) | 188 |
-| 4 | [Javier Lizama Montoya](https://www.worldcubeassociation.org/persons/2022MONT31) | 165 |
+| 4 | [Javier Lizama Montoya](https://www.worldcubeassociation.org/persons/2022MONT31) | 166 |
 | 4 | [Iñigo Mallo Lizaso](https://www.worldcubeassociation.org/persons/2018LIZA05) | 23 |
 | 4 | [Adonai Santana Londoño](https://www.worldcubeassociation.org/persons/2025LOND04) | 20 |
 | 3 | [Quirze Ricart i Besalú](https://www.worldcubeassociation.org/persons/2019BESA01) | 86 |
@@ -68,11 +68,11 @@
 | 3 | [Gonzalo Blanco Herrero](https://www.worldcubeassociation.org/persons/2015HERR12) | 88 |
 | 3 | [Abel Pérez Gisbert](https://www.worldcubeassociation.org/persons/2014GISB01) | 85 |
 | 3 | [Francisco Gallego Salido](https://www.worldcubeassociation.org/persons/2012SALI03) | 71 |
+| 3 | [Alex Mora](https://www.worldcubeassociation.org/persons/2025MORA11) | 64 |
 | 3 | [Jesús Cuenca Martínez](https://www.worldcubeassociation.org/persons/2015CUEN01) | 57 |
 | 3 | [Pedro José García Serrano](https://www.worldcubeassociation.org/persons/2016SERR04) | 57 |
 | 3 | [Agus Wals](https://www.worldcubeassociation.org/persons/2016WALS01) | 54 |
 | 3 | [Javier Bilbao](https://www.worldcubeassociation.org/persons/2024BILB02) | 49 |
-| 3 | [Guillermo Cabrera Sánchez](https://www.worldcubeassociation.org/persons/2013SANC07) | 48 |
 
 ### Más cuartos puestos sin ningún podio
 

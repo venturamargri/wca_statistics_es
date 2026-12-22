@@ -1,7 +1,7 @@
 ## Mejores marcas de rookies
 
 *Nota: Mejores singles y averages logrados por competidores españoles con menos de 366 días transcurridos desde su primera competición oficial (debut absoluto en la WCA). Se muestra la mejor marca rookie de cada persona.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 
 ### 3x3x3 Cube - Single

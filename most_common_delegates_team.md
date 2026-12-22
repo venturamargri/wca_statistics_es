@@ -1,7 +1,7 @@
 ## Equipos de delegados más habituales
 
 *Nota: Número de competiciones en España donde coincidió exactamente el mismo equipo de delegados.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 | Competiciones | Equipo |
 | :--- | :--- |
@@ -21,6 +21,7 @@
 | 3 | [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) + [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
 | 2 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) + [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
 | 2 | [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) + [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) + [Ben Royce](https://www.worldcubeassociation.org/persons/2015ROYC01) + [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
+| 2 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) + [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) |
 | 2 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) + [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
 | 2 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) + [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) + [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
 | 2 | [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) + [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) + [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
@@ -50,7 +51,6 @@
 | 1 | [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) + [Alberto Romero Fernández](https://www.worldcubeassociation.org/persons/2015ROME03) + [Patrick Ponce](https://www.worldcubeassociation.org/persons/2012PONC02) + [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) + [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
 | 1 | [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) + [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) + [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) + [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
 | 1 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) + [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) + [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) + [Rocío Fernández Usero](https://www.worldcubeassociation.org/persons/2014USER01) |
-| 1 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) + [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) |
 | 1 | [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) + [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) + [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
 | 1 | [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) + [Guillaume Bernard](https://www.worldcubeassociation.org/persons/2024BERN05) + [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) + [Rocío Fernández Usero](https://www.worldcubeassociation.org/persons/2014USER01) + [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) |
 | 1 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) + [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) + [Pedro Azevedo](https://www.worldcubeassociation.org/persons/2018AZEV03) |

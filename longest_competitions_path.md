@@ -1,7 +1,7 @@
 ## Mayor distancia recorrida entre competiciones
 
 *Nota: Calculada como la suma de distancias en línea recta entre competiciones consecutivas disputadas.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 | Persona | Distancia |
 | :--- | ---: |
@@ -16,9 +16,9 @@
 | [Daniel Ortega Pastor](https://www.worldcubeassociation.org/persons/2014PAST03) | 80 481 km |
 | [Jaime Calzado Gomez](https://www.worldcubeassociation.org/persons/2018GOME06) | 68 781 km |
 | [Javier Cabezuelo Sánchez](https://www.worldcubeassociation.org/persons/2007SANC01) | 67 507 km |
-| [Francisco Montañés Barbudo](https://www.worldcubeassociation.org/persons/2014BARB07) | 66 707 km |
+| [Francisco Montañés Barbudo](https://www.worldcubeassociation.org/persons/2014BARB07) | 67 030 km |
 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 61 060 km |
-| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 57 949 km |
+| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 58 272 km |
 | [Guillermo Conde Gil](https://www.worldcubeassociation.org/persons/2008COND01) | 57 588 km |
 | [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) | 55 976 km |
 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | 54 329 km |
@@ -41,9 +41,9 @@
 | [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) | 45 022 km |
 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | 44 434 km |
 | [Sergi Sabat](https://www.worldcubeassociation.org/persons/2010SABA01) | 44 319 km |
-| [Arturo Lizama Montoya](https://www.worldcubeassociation.org/persons/2022MONT30) | 40 626 km |
-| [Sofía Guerrero Neto](https://www.worldcubeassociation.org/persons/2017NETO02) | 40 570 km |
-| [Javier Lizama Montoya](https://www.worldcubeassociation.org/persons/2022MONT31) | 40 445 km |
+| [Arturo Lizama Montoya](https://www.worldcubeassociation.org/persons/2022MONT30) | 40 950 km |
+| [Javier Lizama Montoya](https://www.worldcubeassociation.org/persons/2022MONT31) | 40 769 km |
+| [Sofía Guerrero Neto](https://www.worldcubeassociation.org/persons/2017NETO02) | 40 576 km |
 | [Imanol Azurmendi Huici](https://www.worldcubeassociation.org/persons/2022HUIC01) | 38 946 km |
 | [Sergio Torrijos Santano](https://www.worldcubeassociation.org/persons/2013SANT13) | 37 855 km |
 | [José Miguel Beguiristain](https://www.worldcubeassociation.org/persons/2019BEGU01) | 36 621 km |
@@ -55,9 +55,9 @@
 | [Ivan Ros Godia](https://www.worldcubeassociation.org/persons/2018GODI01) | 32 658 km |
 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 32 456 km |
 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | 32 391 km |
+| [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 31 599 km |
 | [Muxi Yan](https://www.worldcubeassociation.org/persons/2022YANM02) | 31 580 km |
 | [Niko Cortés Sánchez](https://www.worldcubeassociation.org/persons/2022SANC02) | 31 413 km |
-| [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 31 275 km |
 | [Pedro Luis Muñoz Yañez](https://www.worldcubeassociation.org/persons/2004LUIS03) | 30 767 km |
 | [Manuel López Sheriff](https://www.worldcubeassociation.org/persons/2007LOPE01) | 30 259 km |
 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 29 796 km |
@@ -113,27 +113,27 @@
 | [Jorge Martín Espinosa](https://www.worldcubeassociation.org/persons/2012ESPI02) | 17 962 km |
 | [Mar Gallego Vicente](https://www.worldcubeassociation.org/persons/2013VICE01) | 17 807 km |
 | [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) | 17 663 km |
+| [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) | 16 861 km |
 | [Alejandro Aguado Barahona](https://www.worldcubeassociation.org/persons/2007AGUA01) | 16 689 km |
-| [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) | 16 537 km |
 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 16 142 km |
+| [Diego Serrano Martínez](https://www.worldcubeassociation.org/persons/2016MART91) | 15 742 km |
 | [Carlos Carneros Torner](https://www.worldcubeassociation.org/persons/2013TORN02) | 15 624 km |
 | [Victor Eyzaguirre Sanz](https://www.worldcubeassociation.org/persons/2023SANZ03) | 15 568 km |
-| [Diego Serrano Martínez](https://www.worldcubeassociation.org/persons/2016MART91) | 15 418 km |
 | [Agustín Díaz Morón](https://www.worldcubeassociation.org/persons/2007DIAZ01) | 15 344 km |
 | [Francisco Huertas Molina](https://www.worldcubeassociation.org/persons/2018MOLI03) | 15 337 km |
 | [Carlos Angosto Hernández](https://www.worldcubeassociation.org/persons/2005ANGO01) | 15 081 km |
+| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 15 079 km |
+| [Mikel Pérez Iniesto](https://www.worldcubeassociation.org/persons/2017INIE02) | 15 036 km |
 | [Àlex Domingo Risco](https://www.worldcubeassociation.org/persons/2015RISC01) | 14 850 km |
-| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 14 756 km |
-| [Mikel Pérez Iniesto](https://www.worldcubeassociation.org/persons/2017INIE02) | 14 713 km |
 | [Jan Nilsson González](https://www.worldcubeassociation.org/persons/2023GONZ34) | 14 634 km |
+| [Víctor Tretyakov Timofeyeva](https://www.worldcubeassociation.org/persons/2023TIMO01) | 14 613 km |
 | [Celia López Martín](https://www.worldcubeassociation.org/persons/2014MART44) | 14 307 km |
-| [Víctor Tretyakov Timofeyeva](https://www.worldcubeassociation.org/persons/2023TIMO01) | 14 289 km |
 | [Mateo López Ruiz](https://www.worldcubeassociation.org/persons/2025RUIZ02) | 14 189 km |
 | [Ignacio Soto Bustos](https://www.worldcubeassociation.org/persons/2008SOTO01) | 14 090 km |
 | [Claudia Insua Conesa](https://www.worldcubeassociation.org/persons/2024CONE01) | 14 012 km |
 | [Iván Brigidano Pérez](https://www.worldcubeassociation.org/persons/2016PERE44) | 14 005 km |
 | [Alberto Masó Molina](https://www.worldcubeassociation.org/persons/2011MOLI01) | 13 378 km |
-| [David Sánchez Peris](https://www.worldcubeassociation.org/persons/2017PERI05) | 12 885 km |
+| [David Sánchez Peris](https://www.worldcubeassociation.org/persons/2017PERI05) | 13 209 km |
 | [César Pérez García](https://www.worldcubeassociation.org/persons/2008PERE01) | 12 870 km |
 | [Enzo Perez De Sousa](https://www.worldcubeassociation.org/persons/2023SOUS01) | 12 663 km |
 | [Asier Cardoso Sánchez](https://www.worldcubeassociation.org/persons/2009SANC06) | 12 521 km |
@@ -143,10 +143,10 @@
 | [Erik Román Pérez](https://www.worldcubeassociation.org/persons/2010PERE05) | 12 081 km |
 | [Álvaro González Vizuete](https://www.worldcubeassociation.org/persons/2018VIZU01) | 12 063 km |
 | [Marcos Plaza Nocito](https://www.worldcubeassociation.org/persons/2018NOCI01) | 12 048 km |
+| [Raúl Serrano Martínez](https://www.worldcubeassociation.org/persons/2017MART16) | 12 015 km |
 | [David Ruscalleda Gómez](https://www.worldcubeassociation.org/persons/2013GOME02) | 11 973 km |
 | [Jaume Casado Ruiz](https://www.worldcubeassociation.org/persons/2008CASA01) | 11 925 km |
 | [Jerónimo Ibarra Bernal](https://www.worldcubeassociation.org/persons/2010IBAR01) | 11 833 km |
-| [Raúl Serrano Martínez](https://www.worldcubeassociation.org/persons/2017MART16) | 11 692 km |
 | [Jaime de la Cruz Badia](https://www.worldcubeassociation.org/persons/2019BADI04) | 11 518 km |
 | [Javier Soto Bustos](https://www.worldcubeassociation.org/persons/2008SOTO02) | 11 461 km |
 | [Javier Tovar Castro](https://www.worldcubeassociation.org/persons/2016CAST23) | 11 460 km |
@@ -169,9 +169,9 @@
 | [Vidal Perea Cívico](https://www.worldcubeassociation.org/persons/2024CIVI01) | 10 417 km |
 | [Iñigo Diaz Iribarnegaray](https://www.worldcubeassociation.org/persons/2017IRIB02) | 10 374 km |
 | [Ciro Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC01) | 10 327 km |
+| [Jorge Rodón Leiva](https://www.worldcubeassociation.org/persons/2018LEIV03) | 10 272 km |
 | [Víctor Torrecilla Chicote](https://www.worldcubeassociation.org/persons/2008TORR02) | 10 080 km |
 | [Nico Kupfer](https://www.worldcubeassociation.org/persons/2007KUPF01) | 9 995 km |
-| [Jorge Rodón Leiva](https://www.worldcubeassociation.org/persons/2018LEIV03) | 9 948 km |
 | [Jordi Borrell](https://www.worldcubeassociation.org/persons/2016BORR02) | 9 942 km |
 | [Marisa Revaliente Ruiz](https://www.worldcubeassociation.org/persons/2022RUIZ02) | 9 873 km |
 | [Victor Sanchez Redondo](https://www.worldcubeassociation.org/persons/2013REDO01) | 9 863 km |
@@ -218,6 +218,7 @@
 | [Juan José Olivella Moreno](https://www.worldcubeassociation.org/persons/2016MORE05) | 8 167 km |
 | [Andrea Magro Canas](https://www.worldcubeassociation.org/persons/2019CANA02) | 8 116 km |
 | [Itxo Mena Marcos](https://www.worldcubeassociation.org/persons/2017MARC19) | 8 100 km |
+| [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | 8 042 km |
 | [Guillermo Cascales Ñíguez](https://www.worldcubeassociation.org/persons/2014NIGU02) | 8 035 km |
 | [Rodrigo Septién Rodríguez](https://www.worldcubeassociation.org/persons/2008SEPT01) | 7 971 km |
 | [Aleix Foguet](https://www.worldcubeassociation.org/persons/2023FOGU01) | 7 967 km |
@@ -226,11 +227,11 @@
 | [Jose Antonio Losada Membibre](https://www.worldcubeassociation.org/persons/2022MEMB01) | 7 881 km |
 | [Irene Fraile Menéndez](https://www.worldcubeassociation.org/persons/2022MENE02) | 7 876 km |
 | [Leovigildo Sánchez Casado](https://www.worldcubeassociation.org/persons/2009CASA01) | 7 759 km |
-| [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | 7 718 km |
 | [Estefanía Jordán García](https://www.worldcubeassociation.org/persons/2014GARC14) | 7 709 km |
 | [Lucía González Garcia-Moya](https://www.worldcubeassociation.org/persons/2024GARC06) | 7 634 km |
 | [Daniel Cofreces Jaureguizar](https://www.worldcubeassociation.org/persons/2011COFR01) | 7 603 km |
-| [Eduardo Lucas Muñoz de Lucas](https://www.worldcubeassociation.org/persons/2022LUCA04) | 7 566 km |
+| [Eduardo Lucas Muñoz de Lucas](https://www.worldcubeassociation.org/persons/2022LUCA04) | 7 573 km |
+| [Cristina Ruiz Fernández](https://www.worldcubeassociation.org/persons/2024FERN23) | 7 498 km |
 | [Alejandro Peñas Bernardos](https://www.worldcubeassociation.org/persons/2018BERN09) | 7 457 km |
 | [Alberto Rodríguez Santana](https://www.worldcubeassociation.org/persons/2016SANT21) | 7 385 km |
 | [José Miguel Romero Castellón](https://www.worldcubeassociation.org/persons/2018CAST55) | 7 273 km |
@@ -238,10 +239,10 @@
 | [Arabel•la Puig Villacorta](https://www.worldcubeassociation.org/persons/2023VILL48) | 7 249 km |
 | [Simón Pozuelo](https://www.worldcubeassociation.org/persons/2023POZU01) | 7 230 km |
 | [Darío Pérez Melendo](https://www.worldcubeassociation.org/persons/2021PERE03) | 7 209 km |
-| [Cristina Ruiz Fernández](https://www.worldcubeassociation.org/persons/2024FERN23) | 7 174 km |
 | [Eki Gartzia González](https://www.worldcubeassociation.org/persons/2013GONZ05) | 7 147 km |
 | [Santiago Borrego Verde](https://www.worldcubeassociation.org/persons/2016VERD05) | 7 146 km |
 | [Leo Boyko](https://www.worldcubeassociation.org/persons/2022BOYK01) | 7 065 km |
+| [Aitor Javier Rubio Pozuelo](https://www.worldcubeassociation.org/persons/2022POZU01) | 6 960 km |
 | [Alejandro Alcalde Fernández](https://www.worldcubeassociation.org/persons/2023FERN06) | 6 948 km |
 | [Roi López Bueno](https://www.worldcubeassociation.org/persons/2023BUEN13) | 6 897 km |
 | [Miguel Alonso Gil](https://www.worldcubeassociation.org/persons/2017GILM01) | 6 875 km |
@@ -250,7 +251,6 @@
 | [Jorge Darias Rodríguez](https://www.worldcubeassociation.org/persons/2025RODR70) | 6 680 km |
 | [Nur Navarro Figueras](https://www.worldcubeassociation.org/persons/2024FIGU06) | 6 659 km |
 | [Javier Fernandes Chornet](https://www.worldcubeassociation.org/persons/2010CHOR01) | 6 649 km |
-| [Aitor Javier Rubio Pozuelo](https://www.worldcubeassociation.org/persons/2022POZU01) | 6 637 km |
 | [Marcos De Pablo Cantero](https://www.worldcubeassociation.org/persons/2023CANT07) | 6 629 km |
 | [Lía Medina Ortells](https://www.worldcubeassociation.org/persons/2022MEDI03) | 6 610 km |
 | [Paola González Santana](https://www.worldcubeassociation.org/persons/2016SANT22) | 6 591 km |
@@ -275,8 +275,8 @@
 | [David Zaheri Prieto](https://www.worldcubeassociation.org/persons/2016PRIE04) | 5 910 km |
 | [Alexandre Toledo Guillén](https://www.worldcubeassociation.org/persons/2005TOLE01) | 5 873 km |
 | [Hugo Presa Martínez](https://www.worldcubeassociation.org/persons/2017MART57) | 5 851 km |
-| [Jorge Castillo Matas](https://www.worldcubeassociation.org/persons/2011MATA01) | 5 849 km |
 | [Alejandro Lamas Pérez](https://www.worldcubeassociation.org/persons/2006LAMA01) | 5 849 km |
+| [Jorge Castillo Matas](https://www.worldcubeassociation.org/persons/2011MATA01) | 5 849 km |
 | [Alegria De San Pablo](https://www.worldcubeassociation.org/persons/2019PABL01) | 5 791 km |
 | [Montserrat Sampol Quintana](https://www.worldcubeassociation.org/persons/2023QUIN32) | 5 785 km |
 | [Mar Sánchez Moya](https://www.worldcubeassociation.org/persons/2016MOYA03) | 5 693 km |
@@ -315,6 +315,7 @@
 | [Darío Montalvo Ureña](https://www.worldcubeassociation.org/persons/2015UREN01) | 4 823 km |
 | [Arturo Pérez Anguita](https://www.worldcubeassociation.org/persons/2022ANGU03) | 4 815 km |
 | [Javier Fraile Menendez](https://www.worldcubeassociation.org/persons/2023MENE02) | 4 786 km |
+| [Mauro Caffaratto Grandes](https://www.worldcubeassociation.org/persons/2007CAFF01) | 4 786 km |
 | [Nadia Ghadban Gimeno](https://www.worldcubeassociation.org/persons/2017GIME01) | 4 782 km |
 | [Javier Álvarez Suárez](https://www.worldcubeassociation.org/persons/2017SUAR04) | 4 781 km |
 | [Francisco Javier Molina Bautista](https://www.worldcubeassociation.org/persons/2015BAUT02) | 4 779 km |
@@ -331,7 +332,6 @@
 | [Pilar Mesa Blanco](https://www.worldcubeassociation.org/persons/2025BLAN03) | 4 498 km |
 | [Fernando Astasio Ávila](https://www.worldcubeassociation.org/persons/2016AVIL02) | 4 494 km |
 | [Carla Domingo Buisán](https://www.worldcubeassociation.org/persons/2022BUIS01) | 4 481 km |
-| [Mauro Caffaratto Grandes](https://www.worldcubeassociation.org/persons/2007CAFF01) | 4 463 km |
 | [Alejandro Gallar Caballero](https://www.worldcubeassociation.org/persons/2016CABA05) | 4 397 km |
 | [Josep Pedragosa Feliu](https://www.worldcubeassociation.org/persons/2022FELI06) | 4 396 km |
 | [Álvaro Tovar Castro](https://www.worldcubeassociation.org/persons/2016CAST22) | 4 366 km |
@@ -348,6 +348,7 @@
 | [Josep Pastor Sempre](https://www.worldcubeassociation.org/persons/2007SEMP01) | 4 152 km |
 | [Roberto Lloréns Dueñas](https://www.worldcubeassociation.org/persons/2024DUEN04) | 4 130 km |
 | [Pablo Ferrando Brunet](https://www.worldcubeassociation.org/persons/2016BRUN02) | 4 128 km |
+| [Hugo Barjollo Morales](https://www.worldcubeassociation.org/persons/2024MORA08) | 4 109 km |
 | [Sergio Yagüe Carpio](https://www.worldcubeassociation.org/persons/2013CARP02) | 4 102 km |
 | [Cristian Campos Monreal](https://www.worldcubeassociation.org/persons/2025MONR04) | 4 064 km |
 | [Sandra Araújo Gómez](https://www.worldcubeassociation.org/persons/2022GOME05) | 4 046 km |
@@ -359,6 +360,7 @@
 | [Néstor Mayor Lara](https://www.worldcubeassociation.org/persons/2017LARA02) | 3 992 km |
 | [Pedro Sanz Rodriguez](https://www.worldcubeassociation.org/persons/2019RODR39) | 3 991 km |
 | [Elena Villar Venini](https://www.worldcubeassociation.org/persons/2009VENI01) | 3 975 km |
+| [Israel Morales Muñoz](https://www.worldcubeassociation.org/persons/2024MUNO17) | 3 964 km |
 | [Ulises Campillos Navarro](https://www.worldcubeassociation.org/persons/2023NAVA17) | 3 961 km |
 | [Jordi Piqueras Gómez](https://www.worldcubeassociation.org/persons/2008PIQU01) | 3 947 km |
 | [Javier Espinosa García](https://www.worldcubeassociation.org/persons/2010ESPI01) | 3 932 km |
@@ -369,9 +371,8 @@
 | [Paula Escamilla Carrasco](https://www.worldcubeassociation.org/persons/2022CARR32) | 3 856 km |
 | [Pablo Cabello Rodríguez](https://www.worldcubeassociation.org/persons/2022RODR17) | 3 850 km |
 | [David Landero Villalón](https://www.worldcubeassociation.org/persons/2024VILL48) | 3 839 km |
-| [Joel de Villelongue Stingaci](https://www.worldcubeassociation.org/persons/2024STIN01) | 3 829 km |
 | [Núria Tirado Miralles](https://www.worldcubeassociation.org/persons/2017MIRA09) | 3 829 km |
-| [Hugo Barjollo Morales](https://www.worldcubeassociation.org/persons/2024MORA08) | 3 786 km |
+| [Joel de Villelongue Stingaci](https://www.worldcubeassociation.org/persons/2024STIN01) | 3 829 km |
 | [Maria Luisa Menéndez Atarés](https://www.worldcubeassociation.org/persons/2024ATAR01) | 3 774 km |
 | [Guillermo Picapeo Marquenet](https://www.worldcubeassociation.org/persons/2023MARQ04) | 3 766 km |
 | [Francisco Javier García Góngora](https://www.worldcubeassociation.org/persons/2023GONG04) | 3 742 km |
@@ -380,10 +381,9 @@
 | [Alejandra Simon Gomez](https://www.worldcubeassociation.org/persons/2023GOME23) | 3 689 km |
 | [José Luis Vázquez](https://www.worldcubeassociation.org/persons/2016VAZQ12) | 3 688 km |
 | [Nacho Alustiza Bueno](https://www.worldcubeassociation.org/persons/2025BUEN08) | 3 649 km |
-| [Israel Morales Muñoz](https://www.worldcubeassociation.org/persons/2024MUNO17) | 3 640 km |
 | [Erik Pujol Vázquez](https://www.worldcubeassociation.org/persons/2021VAZQ01) | 3 625 km |
-| [Blanca Piédrola Sánchez](https://www.worldcubeassociation.org/persons/2023SANC29) | 3 619 km |
 | [Rafa Diranzo Argatu](https://www.worldcubeassociation.org/persons/2024ARGA01) | 3 619 km |
+| [Blanca Piédrola Sánchez](https://www.worldcubeassociation.org/persons/2023SANC29) | 3 619 km |
 | [Marta García Torre](https://www.worldcubeassociation.org/persons/2016TORR15) | 3 609 km |
 | [Noé Muñoz](https://www.worldcubeassociation.org/persons/2016MUNO02) | 3 585 km |
 | [Jesús Sánchez Fuentes](https://www.worldcubeassociation.org/persons/2023FUEN06) | 3 569 km |
@@ -425,34 +425,38 @@
 | [Ander Colmenero Briones](https://www.worldcubeassociation.org/persons/2024BRIO03) | 3 147 km |
 | [Juan Carlos Aguado Seminario](https://www.worldcubeassociation.org/persons/2017SEMI01) | 3 146 km |
 | [Leandro Domingos Hernández García](https://www.worldcubeassociation.org/persons/2025GARC48) | 3 137 km |
-| [Lucas Benito Rolando](https://www.worldcubeassociation.org/persons/2010BENI02) | 3 127 km |
 | [Martí Esquerda Amézcua](https://www.worldcubeassociation.org/persons/2022AMEZ01) | 3 127 km |
+| [Lucas Benito Rolando](https://www.worldcubeassociation.org/persons/2010BENI02) | 3 127 km |
 | [William Velez Martin](https://www.worldcubeassociation.org/persons/2024MART58) | 3 118 km |
 | [David Doblas Hernández](https://www.worldcubeassociation.org/persons/2017HERN34) | 3 115 km |
 | [Moisés Abad Suárez](https://www.worldcubeassociation.org/persons/2022SUAR09) | 3 115 km |
 | [Jaume Ramos Terrasa](https://www.worldcubeassociation.org/persons/2024TERR06) | 3 112 km |
 | [Haru Paracuellos Shiraishi](https://www.worldcubeassociation.org/persons/2024SHIR05) | 3 110 km |
+| [Alex Mora](https://www.worldcubeassociation.org/persons/2025MORA11) | 3 098 km |
 | [Jose Maria Moreno Pueyo](https://www.worldcubeassociation.org/persons/2005MARI01) | 3 091 km |
+| [Santiago Serrano Cernadas](https://www.worldcubeassociation.org/persons/2024CERN02) | 3 066 km |
 | [Miguel Espelleta Pontón](https://www.worldcubeassociation.org/persons/2016PONT01) | 3 046 km |
 | [Xavi Gisbert](https://www.worldcubeassociation.org/persons/2017GISB01) | 3 045 km |
-| [Carlos López Piedra](https://www.worldcubeassociation.org/persons/2018PIED01) | 3 040 km |
 | [Guillermo Campon](https://www.worldcubeassociation.org/persons/2024CAMP27) | 3 040 km |
+| [Carlos López Piedra](https://www.worldcubeassociation.org/persons/2018PIED01) | 3 040 km |
 | [Adrià Prats](https://www.worldcubeassociation.org/persons/2016PRAT03) | 3 039 km |
 | [Álex Pineño Sánchez](https://www.worldcubeassociation.org/persons/2018SANC29) | 3 032 km |
 | [Lucas Haahr Almenar](https://www.worldcubeassociation.org/persons/2023ALME18) | 3 029 km |
 | [Mauro Andrés García](https://www.worldcubeassociation.org/persons/2017GARC19) | 3 013 km |
 | [Antonio Rafael Martín Barba](https://www.worldcubeassociation.org/persons/2019BARB02) | 2 992 km |
 | [Lorenzo Moreno Pueyo](https://www.worldcubeassociation.org/persons/2005MORE01) | 2 981 km |
+| [Marcos Mora Prieto](https://www.worldcubeassociation.org/persons/2025PRIE04) | 2 966 km |
 | [Rafael Muñoz Muñoz](https://www.worldcubeassociation.org/persons/2012MUNO03) | 2 961 km |
+| [Miguel Valero Olmo](https://www.worldcubeassociation.org/persons/2023VALE42) | 2 937 km |
 | [Isabel Vicente Moreno](https://www.worldcubeassociation.org/persons/2016MORE06) | 2 924 km |
-| [Rodrigo de la Fuente Pelayo](https://www.worldcubeassociation.org/persons/2022PELA02) | 2 914 km |
 | [Unai Castillo Erro](https://www.worldcubeassociation.org/persons/2017ERRO01) | 2 914 km |
+| [Rodrigo de la Fuente Pelayo](https://www.worldcubeassociation.org/persons/2022PELA02) | 2 914 km |
 | [Iris Valverde Blanco](https://www.worldcubeassociation.org/persons/2022BLAN01) | 2 905 km |
 | [Mateo Catalá Devesa](https://www.worldcubeassociation.org/persons/2023DEVE07) | 2 884 km |
 | [Naia Noceda López](https://www.worldcubeassociation.org/persons/2023LOPE11) | 2 879 km |
 | [Daniel Delgado Ruják](https://www.worldcubeassociation.org/persons/2022RUJA01) | 2 869 km |
-| [Antonio Gallardo Blanco](https://www.worldcubeassociation.org/persons/2016BLAN13) | 2 868 km |
 | [Diego Arche Andradas](https://www.worldcubeassociation.org/persons/2015ANDR06) | 2 868 km |
+| [Antonio Gallardo Blanco](https://www.worldcubeassociation.org/persons/2016BLAN13) | 2 868 km |
 | [Jesús Javier Ruiz Martín](https://www.worldcubeassociation.org/persons/2016MART76) | 2 863 km |
 | [Christian Daniel Avila Mendez](https://www.worldcubeassociation.org/persons/2023MEND45) | 2 856 km |
 | [Diego García Martínez](https://www.worldcubeassociation.org/persons/2015MART35) | 2 852 km |
@@ -463,11 +467,9 @@
 | [Jaime Olivé](https://www.worldcubeassociation.org/persons/2022OLIV01) | 2 794 km |
 | [Adrián García Torres](https://www.worldcubeassociation.org/persons/2022TORR15) | 2 792 km |
 | [Alejandro Delgado Barcia](https://www.worldcubeassociation.org/persons/2023BARC03) | 2 792 km |
-| [Alex Mora](https://www.worldcubeassociation.org/persons/2025MORA11) | 2 775 km |
 | [Alejandro Fernández López](https://www.worldcubeassociation.org/persons/2023LOPE49) | 2 766 km |
 | [Diego de Pereda Sebastián](https://www.worldcubeassociation.org/persons/2006DEPE01) | 2 761 km |
 | [Jacobo Formigós](https://www.worldcubeassociation.org/persons/2022FORM01) | 2 743 km |
-| [Santiago Serrano Cernadas](https://www.worldcubeassociation.org/persons/2024CERN02) | 2 742 km |
 | [Alan Castellano Lösken](https://www.worldcubeassociation.org/persons/2025LOSK02) | 2 728 km |
 | [Gil Mateu Casadesús](https://www.worldcubeassociation.org/persons/2023CASA01) | 2 721 km |
 | [Maddalen Oar](https://www.worldcubeassociation.org/persons/2012OARM01) | 2 719 km |
@@ -478,13 +480,11 @@
 | [Liam O'Brien López](https://www.worldcubeassociation.org/persons/2024LOPE33) | 2 687 km |
 | [Éric Batista Rodríguez](https://www.worldcubeassociation.org/persons/2017RODR55) | 2 685 km |
 | [Sandra Novales Peláez](https://www.worldcubeassociation.org/persons/2015PELA01) | 2 672 km |
-| [Marcos Mora Prieto](https://www.worldcubeassociation.org/persons/2025PRIE04) | 2 642 km |
-| [Alberto Pisa Ibarz](https://www.worldcubeassociation.org/persons/2022IBAR02) | 2 641 km |
 | [Laura Martínez Escribano](https://www.worldcubeassociation.org/persons/2025ESCR01) | 2 641 km |
+| [Alberto Pisa Ibarz](https://www.worldcubeassociation.org/persons/2022IBAR02) | 2 641 km |
 | [Ana Lucía Galeote](https://www.worldcubeassociation.org/persons/2007GALE01) | 2 635 km |
 | [Sara Plaza](https://www.worldcubeassociation.org/persons/2023PLAZ04) | 2 633 km |
 | [Inés Fraile Menéndez](https://www.worldcubeassociation.org/persons/2023MENE05) | 2 616 km |
-| [Miguel Valero Olmo](https://www.worldcubeassociation.org/persons/2023VALE42) | 2 614 km |
 | [Beatriz Moreno Navalpotro](https://www.worldcubeassociation.org/persons/2006MORE01) | 2 612 km |
 | [Juan Suárez](https://www.worldcubeassociation.org/persons/2024SUAR05) | 2 610 km |
 | [Juan Pablo Ceballos Arenas](https://www.worldcubeassociation.org/persons/2025AREN05) | 2 586 km |
@@ -506,8 +506,8 @@
 | [Jorge Morata Carrasco](https://www.worldcubeassociation.org/persons/2008MORA02) | 2 448 km |
 | [Isabel Casado Cascajo](https://www.worldcubeassociation.org/persons/2008CASC01) | 2 442 km |
 | [Jon Iribarren Pang](https://www.worldcubeassociation.org/persons/2024PANG01) | 2 429 km |
-| [Jon López Oya](https://www.worldcubeassociation.org/persons/2018LOPE31) | 2 417 km |
 | [Alejandro Chaves Gaitán](https://www.worldcubeassociation.org/persons/2024GAIT01) | 2 417 km |
+| [Jon López Oya](https://www.worldcubeassociation.org/persons/2018LOPE31) | 2 417 km |
 | [Cecilia Rábago Bagüés](https://www.worldcubeassociation.org/persons/2025BAGU03) | 2 398 km |
 | [Josu Altadill](https://www.worldcubeassociation.org/persons/2022ALTA08) | 2 391 km |
 | [Ismael Cutanda Fernández](https://www.worldcubeassociation.org/persons/2016FERN06) | 2 374 km |
@@ -535,8 +535,8 @@
 | [Bryant Borrego Alvarado](https://www.worldcubeassociation.org/persons/2019ALVA14) | 2 230 km |
 | [Álvaro González Pérez](https://www.worldcubeassociation.org/persons/2008PERE03) | 2 224 km |
 | [Diego Garcia](https://www.worldcubeassociation.org/persons/2024GARC15) | 2 224 km |
-| [Mariano Sánchez Ruiz](https://www.worldcubeassociation.org/persons/2026RUIZ04) | 2 219 km |
 | [Alberto de la Torre Lamenca](https://www.worldcubeassociation.org/persons/2023LAME03) | 2 219 km |
+| [Mariano Sánchez Ruiz](https://www.worldcubeassociation.org/persons/2026RUIZ04) | 2 219 km |
 | [Ismael Pérez Herrero](https://www.worldcubeassociation.org/persons/2025HERR07) | 2 199 km |
 | [Antonio Pérez Calleja](https://www.worldcubeassociation.org/persons/2018CALL05) | 2 192 km |
 | [Ibai Nabarro Oyarzabal](https://www.worldcubeassociation.org/persons/2017OYAR02) | 2 189 km |
@@ -558,8 +558,8 @@
 | [Vic Martín Sola](https://www.worldcubeassociation.org/persons/2023SOLA10) | 2 078 km |
 | [Gustavo Adolfo Hidalgo Chópite](https://www.worldcubeassociation.org/persons/2014HIDA02) | 2 073 km |
 | [Daniel Martín Martínez](https://www.worldcubeassociation.org/persons/2011MART01) | 2 070 km |
-| [Joan Canaves del Pozo](https://www.worldcubeassociation.org/persons/2022POZO01) | 2 064 km |
 | [Pau Canaves Valestrini](https://www.worldcubeassociation.org/persons/2022VALE08) | 2 064 km |
+| [Joan Canaves del Pozo](https://www.worldcubeassociation.org/persons/2022POZO01) | 2 064 km |
 | [Llucia Canaves Valestrini](https://www.worldcubeassociation.org/persons/2022VALE07) | 2 064 km |
 | [Julen Insausti Jiménez](https://www.worldcubeassociation.org/persons/2018JIME01) | 2 055 km |
 | [Javi Paterna Torró](https://www.worldcubeassociation.org/persons/2023TORR24) | 2 054 km |
@@ -602,8 +602,8 @@
 | [Antonio Olcina Pérez](https://www.worldcubeassociation.org/persons/2004OLCI01) | 1 864 km |
 | [Jaime Martín Ferres](https://www.worldcubeassociation.org/persons/2017FERR13) | 1 860 km |
 | [Samuel Crisan Córdoba](https://www.worldcubeassociation.org/persons/2017CORD09) | 1 849 km |
-| [Jose Granados Jiménez](https://www.worldcubeassociation.org/persons/2022JIME05) | 1 840 km |
 | [Javier Bilbao](https://www.worldcubeassociation.org/persons/2024BILB02) | 1 840 km |
+| [Jose Granados Jiménez](https://www.worldcubeassociation.org/persons/2022JIME05) | 1 840 km |
 | [Alejandro Albor Soto](https://www.worldcubeassociation.org/persons/2023SOTO18) | 1 840 km |
 | [Roger Fabra Pons](https://www.worldcubeassociation.org/persons/2022PONS01) | 1 833 km |
 | [Marta Pons Pons](https://www.worldcubeassociation.org/persons/2022PONS03) | 1 832 km |
@@ -620,21 +620,21 @@
 | [Damián Sánchez Izar](https://www.worldcubeassociation.org/persons/2011SANC04) | 1 754 km |
 | [Christopher Fernández Trejo](https://www.worldcubeassociation.org/persons/2013TREJ01) | 1 748 km |
 | [Pedro Baselga Salinas](https://www.worldcubeassociation.org/persons/2022SALI07) | 1 741 km |
-| [Pol Jiménez Asunción](https://www.worldcubeassociation.org/persons/2023ASUN01) | 1 741 km |
 | [Moisés Fernández Rodríguez](https://www.worldcubeassociation.org/persons/2026RODR57) | 1 741 km |
+| [Pol Jiménez Asunción](https://www.worldcubeassociation.org/persons/2023ASUN01) | 1 741 km |
 | [Carlos Torres Araya](https://www.worldcubeassociation.org/persons/2017ARAY01) | 1 740 km |
 | [Sergio Cockerham](https://www.worldcubeassociation.org/persons/2023COCK03) | 1 737 km |
 | [Rubén Martín Milán](https://www.worldcubeassociation.org/persons/2007MILA01) | 1 736 km |
 | [Manuel García Amado](https://www.worldcubeassociation.org/persons/2016AMAD02) | 1 736 km |
-| [Peio López de Biñaspre Jaureguibeitia](https://www.worldcubeassociation.org/persons/2024JAUR02) | 1 728 km |
 | [Mikel Sánchez Zaragüeta](https://www.worldcubeassociation.org/persons/2020ZARA02) | 1 728 km |
+| [Peio López de Biñaspre Jaureguibeitia](https://www.worldcubeassociation.org/persons/2024JAUR02) | 1 728 km |
 | [Miguel Angel Navalón Valera](https://www.worldcubeassociation.org/persons/2005NAVA01) | 1 726 km |
 | [Victor Ortega Gordo](https://www.worldcubeassociation.org/persons/2008ORTE01) | 1 721 km |
 | [Ignacio Sáez Sabido](https://www.worldcubeassociation.org/persons/2016SABI01) | 1 711 km |
-| [Manuel Navarro López](https://www.worldcubeassociation.org/persons/2013LOPE08) | 1 708 km |
 | [Martina López de Biñaspre Jaureguibeitia](https://www.worldcubeassociation.org/persons/2025JAUR01) | 1 708 km |
 | [David Bay Revert](https://www.worldcubeassociation.org/persons/2023REVE03) | 1 708 km |
 | [Mario Rodríguez Fernández](https://www.worldcubeassociation.org/persons/2012FERN03) | 1 708 km |
+| [Manuel Navarro López](https://www.worldcubeassociation.org/persons/2013LOPE08) | 1 708 km |
 | [Fran León Blanco](https://www.worldcubeassociation.org/persons/2023BLAN05) | 1 705 km |
 | [Andoni Colmenero Martin](https://www.worldcubeassociation.org/persons/2025MART20) | 1 703 km |
 | [Miriam España López](https://www.worldcubeassociation.org/persons/2010ESPA02) | 1 688 km |
@@ -657,6 +657,7 @@
 | [Cristina Iturbe Jabaloyes](https://www.worldcubeassociation.org/persons/2016JABA03) | 1 581 km |
 | [Albert Muñoz Martin](https://www.worldcubeassociation.org/persons/2005MUNO02) | 1 573 km |
 | [Lucas Rojas Plomer](https://www.worldcubeassociation.org/persons/2022PLOM01) | 1 570 km |
+| [Oliver Spijker Tolosa](https://www.worldcubeassociation.org/persons/2026TOLO02) | 1 563 km |
 | [Diego Correoso Astibia](https://www.worldcubeassociation.org/persons/2024ASTI01) | 1 563 km |
 | [Miquel Montañés Alegria](https://www.worldcubeassociation.org/persons/2024ALEG01) | 1 558 km |
 | [Diego Martínez Linares](https://www.worldcubeassociation.org/persons/2024LINA03) | 1 558 km |
@@ -668,21 +669,21 @@
 | [Lucas Cano Rodríguez](https://www.worldcubeassociation.org/persons/2022RODR33) | 1 523 km |
 | [José Manuel Toledo Betancor](https://www.worldcubeassociation.org/persons/2017BETA01) | 1 517 km |
 | [Álvaro Loring García](https://www.worldcubeassociation.org/persons/2016GARC54) | 1 516 km |
-| [Abel Martínez Salas](https://www.worldcubeassociation.org/persons/2023SALA21) | 1 514 km |
 | [Bruno de Febrer](https://www.worldcubeassociation.org/persons/2016FEBR01) | 1 514 km |
+| [Abel Martínez Salas](https://www.worldcubeassociation.org/persons/2023SALA21) | 1 514 km |
 | [Iago González Carballo](https://www.worldcubeassociation.org/persons/2017CARB01) | 1 512 km |
 | [Andreu Vercher Moll](https://www.worldcubeassociation.org/persons/2022MOLL05) | 1 504 km |
+| [Joel Santamaría Arriola](https://www.worldcubeassociation.org/persons/2022ARRI02) | 1 503 km |
 | [Garai Medrano Kareaga](https://www.worldcubeassociation.org/persons/2017KARE02) | 1 501 km |
 | [Grau Casamitjana Sanz](https://www.worldcubeassociation.org/persons/2023SANZ01) | 1 500 km |
-| [Joel Santamaría Arriola](https://www.worldcubeassociation.org/persons/2022ARRI02) | 1 496 km |
 | [Ekaitz Zubizarreta](https://www.worldcubeassociation.org/persons/2014ZUBI03) | 1 495 km |
 | [Óscar Jesús González Alemán](https://www.worldcubeassociation.org/persons/2015ALEM02) | 1 494 km |
 | [Aritz Ochoa Gil](https://www.worldcubeassociation.org/persons/2024GILA02) | 1 485 km |
 | [Naiara Gervasini Ramos](https://www.worldcubeassociation.org/persons/2024RAMO25) | 1 484 km |
 | [Gabriel González Hernández](https://www.worldcubeassociation.org/persons/2024HERN47) | 1 481 km |
 | [Roberto Gastón Gervasini Lois](https://www.worldcubeassociation.org/persons/2023LOIS02) | 1 479 km |
-| [Adrián López Rojo](https://www.worldcubeassociation.org/persons/2024ROJO01) | 1 476 km |
 | [Roberto López Rojo](https://www.worldcubeassociation.org/persons/2024ROJO02) | 1 476 km |
+| [Adrián López Rojo](https://www.worldcubeassociation.org/persons/2024ROJO01) | 1 476 km |
 | [Omar Karim Melgar](https://www.worldcubeassociation.org/persons/2024MELG02) | 1 474 km |
 | [Eduardo Sánchez Gómez](https://www.worldcubeassociation.org/persons/2025GOME06) | 1 470 km |
 | [Juan Antonio Escagedo Malfaz](https://www.worldcubeassociation.org/persons/2023MALF01) | 1 469 km |
@@ -693,8 +694,8 @@
 | [Adrián Velasco Álvarez](https://www.worldcubeassociation.org/persons/2025ALVA16) | 1 449 km |
 | [Arturo González Medina](https://www.worldcubeassociation.org/persons/2018MEDI10) | 1 435 km |
 | [Ismael Karim Melgar](https://www.worldcubeassociation.org/persons/2024MELG01) | 1 430 km |
-| [Laura Cano](https://www.worldcubeassociation.org/persons/2022CANO07) | 1 421 km |
 | [Alejandro Martín Clemente](https://www.worldcubeassociation.org/persons/2010CLEM01) | 1 421 km |
+| [Laura Cano](https://www.worldcubeassociation.org/persons/2022CANO07) | 1 421 km |
 | [Noa Blanco Illera](https://www.worldcubeassociation.org/persons/2023ILLE01) | 1 419 km |
 | [Manuel G. Membrillera Pérez](https://www.worldcubeassociation.org/persons/2016MEMB04) | 1 407 km |
 | [Mario Rivas Reinoso](https://www.worldcubeassociation.org/persons/2023REIN02) | 1 406 km |
@@ -703,15 +704,15 @@
 | [Carlos Navalón Podio](https://www.worldcubeassociation.org/persons/2015PODI01) | 1 400 km |
 | [Mario Juan Lobato](https://www.worldcubeassociation.org/persons/2022LOBA01) | 1 393 km |
 | [Genís Vicens Viola](https://www.worldcubeassociation.org/persons/2015VIOL01) | 1 390 km |
-| [Miguel Ángel González Herrero](https://www.worldcubeassociation.org/persons/2017HERR16) | 1 387 km |
 | [Javier Encinas](https://www.worldcubeassociation.org/persons/2017ENCI01) | 1 387 km |
-| [Hodei Ugarte Esparza](https://www.worldcubeassociation.org/persons/2023ESPA04) | 1 386 km |
+| [Miguel Ángel González Herrero](https://www.worldcubeassociation.org/persons/2017HERR16) | 1 387 km |
 | [Alejandro García Revuelta](https://www.worldcubeassociation.org/persons/2022REVU01) | 1 386 km |
+| [Hodei Ugarte Esparza](https://www.worldcubeassociation.org/persons/2023ESPA04) | 1 386 km |
 | [Gonzalo Salinas Perez](https://www.worldcubeassociation.org/persons/2014PERE09) | 1 386 km |
 | [Alonso del Olmo Mateo](https://www.worldcubeassociation.org/persons/2022MATE01) | 1 385 km |
 | [Hugo Lucas Mateos](https://www.worldcubeassociation.org/persons/2017MATE01) | 1 383 km |
-| [Ferrán Mir García](https://www.worldcubeassociation.org/persons/2017GARC14) | 1 380 km |
 | [Ferran Iglesias Ojeda](https://www.worldcubeassociation.org/persons/2023OJED05) | 1 380 km |
+| [Ferrán Mir García](https://www.worldcubeassociation.org/persons/2017GARC14) | 1 380 km |
 | [Irene Lucas Victoria](https://www.worldcubeassociation.org/persons/2023VICT01) | 1 377 km |
 | [Rodrigo López](https://www.worldcubeassociation.org/persons/2024LOPE20) | 1 375 km |
 | [Alain Casas García del Valle](https://www.worldcubeassociation.org/persons/2023VALL06) | 1 369 km |
@@ -720,16 +721,16 @@
 | [Saúl Arechavaleta Zurita](https://www.worldcubeassociation.org/persons/2016ZURI02) | 1 353 km |
 | [Francisco Pérez Morales](https://www.worldcubeassociation.org/persons/2018MORA17) | 1 346 km |
 | [David Román Aguirre](https://www.worldcubeassociation.org/persons/2015AGUI08) | 1 345 km |
-| [Núria Soriano López-Cobo](https://www.worldcubeassociation.org/persons/2025LOPE41) | 1 342 km |
 | [Rafael Alférez Robisco](https://www.worldcubeassociation.org/persons/2015ROBI03) | 1 342 km |
+| [Núria Soriano López-Cobo](https://www.worldcubeassociation.org/persons/2025LOPE41) | 1 342 km |
 | [Jon Ander Iturburu](https://www.worldcubeassociation.org/persons/2008ITUR01) | 1 337 km |
 | [Carlos Pajuelo Rojo](https://www.worldcubeassociation.org/persons/2018ROJO01) | 1 336 km |
 | [Eric Arenas Gutierrez](https://www.worldcubeassociation.org/persons/2024GUTI09) | 1 332 km |
 | [Pablo Roca García](https://www.worldcubeassociation.org/persons/2017GARC26) | 1 324 km |
 | [José Ángel Morales Gómez](https://www.worldcubeassociation.org/persons/2024GOME54) | 1 323 km |
 | [Nines Lázaro Alcázar](https://www.worldcubeassociation.org/persons/2018ALCA04) | 1 315 km |
-| [María Estefanía Martínez Ayala](https://www.worldcubeassociation.org/persons/2013AYAL01) | 1 314 km |
 | [César Rojas Contreras](https://www.worldcubeassociation.org/persons/2007CONT01) | 1 314 km |
+| [María Estefanía Martínez Ayala](https://www.worldcubeassociation.org/persons/2013AYAL01) | 1 314 km |
 | [Alejandro Díez Pedraza](https://www.worldcubeassociation.org/persons/2017PEDR05) | 1 308 km |
 | [Pau Tamarit Montalt](https://www.worldcubeassociation.org/persons/2023MONT39) | 1 302 km |
 | [Janot Alabert Planas](https://www.worldcubeassociation.org/persons/2015PLAN02) | 1 300 km |
@@ -743,53 +744,54 @@
 | [Pedro del Val Martinez](https://www.worldcubeassociation.org/persons/2023MARP02) | 1 273 km |
 | [Luis Herrera Collado](https://www.worldcubeassociation.org/persons/2010HERR05) | 1 271 km |
 | [Carlos Pérez Martínez](https://www.worldcubeassociation.org/persons/2023MARC23) | 1 271 km |
-| [Rubén Suárez González](https://www.worldcubeassociation.org/persons/2022GONZ15) | 1 270 km |
 | [Martí Porcar Cortés](https://www.worldcubeassociation.org/persons/2023CORT03) | 1 270 km |
+| [Rubén Suárez González](https://www.worldcubeassociation.org/persons/2022GONZ15) | 1 270 km |
 | [Raúl Jaén Pérez](https://www.worldcubeassociation.org/persons/2016PERE09) | 1 269 km |
+| [Miguel González Fernández](https://www.worldcubeassociation.org/persons/2023FERN31) | 1 258 km |
 | [Sonia Martín Oller](https://www.worldcubeassociation.org/persons/2016OLLE01) | 1 258 km |
 | [Julen Barrenetxea González](https://www.worldcubeassociation.org/persons/2023GONZ29) | 1 258 km |
-| [Miguel González Fernández](https://www.worldcubeassociation.org/persons/2023FERN31) | 1 258 km |
 | [Pedro Cuesta Unkhoff](https://www.worldcubeassociation.org/persons/2013UNKH01) | 1 257 km |
 | [Oriol Pardo García](https://www.worldcubeassociation.org/persons/2025GARC44) | 1 256 km |
 | [Fernando Campoy Galera](https://www.worldcubeassociation.org/persons/2016GALE01) | 1 254 km |
 | [Diego López Miano](https://www.worldcubeassociation.org/persons/2023MIAN01) | 1 252 km |
 | [Alberto Albor Soto](https://www.worldcubeassociation.org/persons/2023SOTO17) | 1 245 km |
-| [Miguel Ángel Martínez Gallego](https://www.worldcubeassociation.org/persons/2023GALL21) | 1 243 km |
 | [Manuel Iglesias Alonso](https://www.worldcubeassociation.org/persons/2016ALON03) | 1 243 km |
+| [Miguel Ángel Martínez Gallego](https://www.worldcubeassociation.org/persons/2023GALL21) | 1 243 km |
 | [Eduardo Paez Rubio](https://www.worldcubeassociation.org/persons/2022RUBI05) | 1 240 km |
 | [Pablo Jiménez Jaén](https://www.worldcubeassociation.org/persons/2015JAEN01) | 1 237 km |
+| [Laura Martínez Duque](https://www.worldcubeassociation.org/persons/2026DUQU02) | 1 236 km |
 | [Rafa Serrano Hinojosa](https://www.worldcubeassociation.org/persons/2011HINO01) | 1 235 km |
 | [Javier Vegara Beneytez](https://www.worldcubeassociation.org/persons/2009VEGA01) | 1 220 km |
 | [Irene Navarro Hernández](https://www.worldcubeassociation.org/persons/2026HERN11) | 1 216 km |
 | [Galo León Baquedano Potous](https://www.worldcubeassociation.org/persons/2026POTO01) | 1 209 km |
 | [David Moreno Grañena](https://www.worldcubeassociation.org/persons/2007GRAN02) | 1 207 km |
 | [Nora Gómez](https://www.worldcubeassociation.org/persons/2012GOME07) | 1 206 km |
-| [Víctor Manuel Cortés Enrique](https://www.worldcubeassociation.org/persons/2015ENRI01) | 1 204 km |
 | [Adrián Fernández Val](https://www.worldcubeassociation.org/persons/2026VALA01) | 1 204 km |
+| [Víctor Manuel Cortés Enrique](https://www.worldcubeassociation.org/persons/2015ENRI01) | 1 204 km |
 | [Francisco Javier Parra Prendes](https://www.worldcubeassociation.org/persons/2023PREN03) | 1 203 km |
 | [Javier Bay](https://www.worldcubeassociation.org/persons/2023BAYJ01) | 1 202 km |
 | [Javier Casaus Rodríguez](https://www.worldcubeassociation.org/persons/2023RODR68) | 1 200 km |
 | [Lena Insúa Plaza](https://www.worldcubeassociation.org/persons/2023PLAZ02) | 1 191 km |
 | [Luis Guisado Pérez](https://www.worldcubeassociation.org/persons/2023PERE31) | 1 189 km |
-| [Sven Puga](https://www.worldcubeassociation.org/persons/2014PUGA01) | 1 184 km |
-| [María Orosia Pérez Campo](https://www.worldcubeassociation.org/persons/2007PERE01) | 1 184 km |
 | [Ferran Vila Crespo](https://www.worldcubeassociation.org/persons/2025CRES02) | 1 184 km |
-| [Darío Ramírez Pino](https://www.worldcubeassociation.org/persons/2024PINO01) | 1 181 km |
+| [María Orosia Pérez Campo](https://www.worldcubeassociation.org/persons/2007PERE01) | 1 184 km |
+| [Sven Puga](https://www.worldcubeassociation.org/persons/2014PUGA01) | 1 184 km |
 | [Daniel Paredes de la Peña](https://www.worldcubeassociation.org/persons/2022PENA02) | 1 181 km |
 | [Andrés Arenas Sánchez](https://www.worldcubeassociation.org/persons/2022SANC04) | 1 181 km |
+| [Darío Ramírez Pino](https://www.worldcubeassociation.org/persons/2024PINO01) | 1 181 km |
 | [Bruno Carrasco Bustamante](https://www.worldcubeassociation.org/persons/2024BUST09) | 1 178 km |
 | [Ainhoa Sáez de Langarica Cordero](https://www.worldcubeassociation.org/persons/2026CORD01) | 1 168 km |
 | [Francisco Jesús Prieto Molina](https://www.worldcubeassociation.org/persons/2019MOLI01) | 1 159 km |
 | [David Aguilera Busselle](https://www.worldcubeassociation.org/persons/2017BUSS01) | 1 153 km |
 | [Guillermo Daniel Flores Noborikawa](https://www.worldcubeassociation.org/persons/2022NOBO01) | 1 150 km |
 | [Alejandro Villar Márquez](https://www.worldcubeassociation.org/persons/2022MARQ03) | 1 144 km |
-| [Nuria Martín Moya](https://www.worldcubeassociation.org/persons/2026MOYA02) | 1 142 km |
 | [Axel Martín Ferrer](https://www.worldcubeassociation.org/persons/2022FERR21) | 1 142 km |
+| [Nuria Martín Moya](https://www.worldcubeassociation.org/persons/2026MOYA02) | 1 142 km |
 | [Iván Montoya García](https://www.worldcubeassociation.org/persons/2015GARC04) | 1 137 km |
 | [Mario Diez del Corral](https://www.worldcubeassociation.org/persons/2018CORR05) | 1 136 km |
 | [Carlos Chamizo Cano](https://www.worldcubeassociation.org/persons/2016CANO02) | 1 132 km |
-| [Oriol Moreno Garcia](https://www.worldcubeassociation.org/persons/2009GARC03) | 1 131 km |
 | [Bruno Granado Torres](https://www.worldcubeassociation.org/persons/2023TORR51) | 1 131 km |
+| [Oriol Moreno Garcia](https://www.worldcubeassociation.org/persons/2009GARC03) | 1 131 km |
 | [Antonio David Bastida Zamora](https://www.worldcubeassociation.org/persons/2017ZAMO01) | 1 130 km |
 | [Pedro Arias Ferreiro](https://www.worldcubeassociation.org/persons/2024FERR12) | 1 128 km |
 | [Javier Gil](https://www.worldcubeassociation.org/persons/2016GILJ01) | 1 122 km |
@@ -826,28 +828,28 @@
 | [Lidio Miguel González Herrero](https://www.worldcubeassociation.org/persons/2014HERR07) | 1 033 km |
 | [Álvaro Díaz Jordan](https://www.worldcubeassociation.org/persons/2016JORD03) | 1 030 km |
 | [Unai López Garrués](https://www.worldcubeassociation.org/persons/2024GARR10) | 1 028 km |
-| [Alejandro Oliva Gómez](https://www.worldcubeassociation.org/persons/2016GOME04) | 1 021 km |
 | [Ramón Viladomat Arro](https://www.worldcubeassociation.org/persons/2009ARRO01) | 1 021 km |
+| [Alejandro Oliva Gómez](https://www.worldcubeassociation.org/persons/2016GOME04) | 1 021 km |
 | [Gema Peña Hernández Arroyo](https://www.worldcubeassociation.org/persons/2018ARRO01) | 1 017 km |
+| [Rafael Saez Ribas](https://www.worldcubeassociation.org/persons/2014RIBA01) | 1 016 km |
 | [Arnau Masriera Ramírez](https://www.worldcubeassociation.org/persons/2017RAMI14) | 1 016 km |
 | [Jordi Young Savin](https://www.worldcubeassociation.org/persons/2026SAVI01) | 1 014 km |
 | [Pablo Corral Villa](https://www.worldcubeassociation.org/persons/2022VILL11) | 1 013 km |
 | [Daniel del Olmo Rodrigo](https://www.worldcubeassociation.org/persons/2018RODR42) | 1 012 km |
 | [Fernando Vidal Agustin](https://www.worldcubeassociation.org/persons/2005VIDA01) | 1 011 km |
-| [Rafael Saez Ribas](https://www.worldcubeassociation.org/persons/2014RIBA01) | 1 010 km |
 | [Antonio José Piñero Ruíz](https://www.worldcubeassociation.org/persons/2024RUIZ24) | 1 005 km |
 | [Darío Piñero Riquelme](https://www.worldcubeassociation.org/persons/2024RIQU01) | 1 005 km |
 | [María Maícas Royo](https://www.worldcubeassociation.org/persons/2023ROYO02) | 1 004 km |
 | [Martín Rico Muñoz](https://www.worldcubeassociation.org/persons/2025MUNO04) | 998 km |
 | [Eder Villar Martinez](https://www.worldcubeassociation.org/persons/2017MART38) | 996 km |
 | [Ruben Filiberto Cobos](https://www.worldcubeassociation.org/persons/2024COBO02) | 992 km |
-| [Sara Camacho García](https://www.worldcubeassociation.org/persons/2014GARC29) | 990 km |
 | [Rafael Vílchez López](https://www.worldcubeassociation.org/persons/2010VILC01) | 990 km |
+| [Sara Camacho García](https://www.worldcubeassociation.org/persons/2014GARC29) | 990 km |
 | [Guillermo Sánchez Gutiérrez](https://www.worldcubeassociation.org/persons/2023GUTI33) | 989 km |
 | [Enric Martínez Cot](https://www.worldcubeassociation.org/persons/2016COTE02) | 988 km |
 | [Gema Crespo Mataix](https://www.worldcubeassociation.org/persons/2017MATA03) | 984 km |
-| [Ricardo Sánchez Gutiérrez](https://www.worldcubeassociation.org/persons/2014GUTI05) | 983 km |
 | [Javier Luis Cagiao Pampín](https://www.worldcubeassociation.org/persons/2025PAMP02) | 983 km |
+| [Ricardo Sánchez Gutiérrez](https://www.worldcubeassociation.org/persons/2014GUTI05) | 983 km |
 | [Carlos Barriga Aparicio](https://www.worldcubeassociation.org/persons/2016APAR01) | 981 km |
 | [Sara Sánchez Jiménez](https://www.worldcubeassociation.org/persons/2024JIME20) | 979 km |
 | [Manuel Jesús Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2014RUIZ14) | 978 km |
@@ -882,14 +884,13 @@
 | [Santiago Baldío Torró](https://www.worldcubeassociation.org/persons/2023TORR25) | 914 km |
 | [Alba Periago](https://www.worldcubeassociation.org/persons/2018PERI04) | 913 km |
 | [Rómulo Alexandross Rodríguez Santana](https://www.worldcubeassociation.org/persons/2025SANT06) | 913 km |
-| [Laura Martínez Duque](https://www.worldcubeassociation.org/persons/2026DUQU02) | 912 km |
 | [Guillermo Sánchez Gómez](https://www.worldcubeassociation.org/persons/2025GOME21) | 909 km |
 | [Kike Sempere Ten](https://www.worldcubeassociation.org/persons/2024TENK01) | 908 km |
 | [Antonio Navarro Martínez](https://www.worldcubeassociation.org/persons/2022MART52) | 907 km |
 | [Ivan García Simon](https://www.worldcubeassociation.org/persons/2024SIMO08) | 902 km |
 | [Francisco García Rodríguez](https://www.worldcubeassociation.org/persons/2024RODR52) | 902 km |
-| [Álvaro Gallego Miguel](https://www.worldcubeassociation.org/persons/2016MIGU05) | 901 km |
 | [Javier Piedrola Sanchez](https://www.worldcubeassociation.org/persons/2024SANC03) | 901 km |
+| [Álvaro Gallego Miguel](https://www.worldcubeassociation.org/persons/2016MIGU05) | 901 km |
 | [Marta Manrique](https://www.worldcubeassociation.org/persons/2023MANR01) | 899 km |
 | [Juan del Olmo Such](https://www.worldcubeassociation.org/persons/2023SUCH02) | 897 km |
 | [Ramón Pacheco Rico](https://www.worldcubeassociation.org/persons/2016RICO02) | 894 km |
@@ -899,8 +900,8 @@
 | [Miguel Ángel Humanes Calderón](https://www.worldcubeassociation.org/persons/2023CALD13) | 890 km |
 | [Jordi Freixa](https://www.worldcubeassociation.org/persons/2022FREI07) | 889 km |
 | [Juan Carlos Sánchez Gutiérrez](https://www.worldcubeassociation.org/persons/2024GUTI11) | 887 km |
-| [Sergio Barbellido Berrocal](https://www.worldcubeassociation.org/persons/2024BERR11) | 881 km |
 | [Rodrigo Díaz](https://www.worldcubeassociation.org/persons/2022DIAZ01) | 881 km |
+| [Sergio Barbellido Berrocal](https://www.worldcubeassociation.org/persons/2024BERR11) | 881 km |
 | [Zhiqi Zhou Xie](https://www.worldcubeassociation.org/persons/2023XIEZ01) | 878 km |
 | [Jessica Amorós Molina](https://www.worldcubeassociation.org/persons/2008AMOR01) | 876 km |
 | [Gonzalo Ibáñez López](https://www.worldcubeassociation.org/persons/2016LOPE36) | 876 km |
@@ -920,8 +921,8 @@
 | [Alejandro Navarro](https://www.worldcubeassociation.org/persons/2018NAVA18) | 852 km |
 | [Daniel Diez San Andres](https://www.worldcubeassociation.org/persons/2022ANDR32) | 851 km |
 | [Álvaro Moreno Cisneros](https://www.worldcubeassociation.org/persons/2023CISN03) | 848 km |
-| [Javier Fraile González](https://www.worldcubeassociation.org/persons/2024GONZ04) | 847 km |
 | [Gerard Corral López](https://www.worldcubeassociation.org/persons/2024LOPE09) | 847 km |
+| [Javier Fraile González](https://www.worldcubeassociation.org/persons/2024GONZ04) | 847 km |
 | [Hugo Fernández](https://www.worldcubeassociation.org/persons/2023FERN44) | 836 km |
 | [José Baldío Santiago](https://www.worldcubeassociation.org/persons/2023SANJ11) | 834 km |
 | [Mircea Crisan Córdoba](https://www.worldcubeassociation.org/persons/2017CORD08) | 832 km |
@@ -944,8 +945,8 @@
 | [Rafael Esparza Torrejon](https://www.worldcubeassociation.org/persons/2024TORR32) | 804 km |
 | [Arnau Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ07) | 802 km |
 | [Guillem Pórtulas Asensio](https://www.worldcubeassociation.org/persons/2009ASEN01) | 799 km |
-| [Gabriel Núñez Cantos](https://www.worldcubeassociation.org/persons/2017CANT07) | 794 km |
 | [Juan Guerrero Rodríguez](https://www.worldcubeassociation.org/persons/2009RODR01) | 794 km |
+| [Gabriel Núñez Cantos](https://www.worldcubeassociation.org/persons/2017CANT07) | 794 km |
 | [Carmen Centelles Guarc](https://www.worldcubeassociation.org/persons/2017GUAR04) | 789 km |
 | [Haizea Valls Diaz](https://www.worldcubeassociation.org/persons/2023DIAZ21) | 789 km |
 | [Marco Salmeron Escanez](https://www.worldcubeassociation.org/persons/2023ESCA01) | 788 km |
@@ -957,6 +958,7 @@
 | [Alejandro Diaz Iribarnegaray](https://www.worldcubeassociation.org/persons/2017IRIB01) | 780 km |
 | [Fernando Granado Castillo](https://www.worldcubeassociation.org/persons/2025CAST64) | 776 km |
 | [Samuel García Moreno](https://www.worldcubeassociation.org/persons/2016MORE21) | 767 km |
+| [Ramón Parellada Martín](https://www.worldcubeassociation.org/persons/2024MART46) | 767 km |
 | [Giorgio Venturini García](https://www.worldcubeassociation.org/persons/2017GARC18) | 766 km |
 | [Naroa Yasi Sesé Bustamante](https://www.worldcubeassociation.org/persons/2022BUST02) | 765 km |
 | [Matías López-Serrano Fabuel](https://www.worldcubeassociation.org/persons/2016FABU02) | 764 km |
@@ -966,22 +968,21 @@
 | [Daniel Martín Lobo](https://www.worldcubeassociation.org/persons/2016LOBO01) | 755 km |
 | [Javier González Granados](https://www.worldcubeassociation.org/persons/2015GRAN01) | 754 km |
 | [Marc Maravall Diez](https://www.worldcubeassociation.org/persons/2024DIEZ01) | 754 km |
-| [Héctor Sebastián Lombraña](https://www.worldcubeassociation.org/persons/2010LOMB01) | 750 km |
 | [Isabel María Amor Martínez](https://www.worldcubeassociation.org/persons/2015MART36) | 750 km |
+| [Héctor Sebastián Lombraña](https://www.worldcubeassociation.org/persons/2010LOMB01) | 750 km |
 | [María Villán Coto](https://www.worldcubeassociation.org/persons/2014COTO01) | 750 km |
 | [Unai González](https://www.worldcubeassociation.org/persons/2011GONZ06) | 749 km |
-| [Ramón Parellada Martín](https://www.worldcubeassociation.org/persons/2024MART46) | 748 km |
-| [Miguel Galdeano Pérez](https://www.worldcubeassociation.org/persons/2019PERE23) | 747 km |
 | [Jerónimo José Macías Chaves](https://www.worldcubeassociation.org/persons/2019CHAV18) | 747 km |
+| [Miguel Galdeano Pérez](https://www.worldcubeassociation.org/persons/2019PERE23) | 747 km |
 | [Simón Devesa Ortiz](https://www.worldcubeassociation.org/persons/2024ORTI03) | 746 km |
 | [Javier Rodríguez Ochoa](https://www.worldcubeassociation.org/persons/2025OCHO08) | 746 km |
 | [Markel Ontañon Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ21) | 744 km |
-| [Jorge Gómez Sierra](https://www.worldcubeassociation.org/persons/2019SIER02) | 736 km |
 | [Enzo Castillo Lombarte](https://www.worldcubeassociation.org/persons/2025LOMB01) | 736 km |
+| [Jorge Gómez Sierra](https://www.worldcubeassociation.org/persons/2019SIER02) | 736 km |
 | [Sergio de Mingo Castillo](https://www.worldcubeassociation.org/persons/2025CAST65) | 733 km |
 | [Óscar Zhu](https://www.worldcubeassociation.org/persons/2022ZHUO02) | 732 km |
-| [Lucas Herraez Pérez](https://www.worldcubeassociation.org/persons/2025PERE47) | 729 km |
 | [Iván Vera Pérez-Ilzarbe](https://www.worldcubeassociation.org/persons/2023PERI03) | 729 km |
+| [Lucas Herraez Pérez](https://www.worldcubeassociation.org/persons/2025PERE47) | 729 km |
 | [Daniel Dragos Ilies](https://www.worldcubeassociation.org/persons/2016ILIE01) | 726 km |
 | [Enmanuel Melero](https://www.worldcubeassociation.org/persons/2023MELE02) | 725 km |
 | [Darío Hammad Vayá](https://www.worldcubeassociation.org/persons/2023VAYA01) | 725 km |
@@ -991,8 +992,8 @@
 | [Xabier González González](https://www.worldcubeassociation.org/persons/2009GONZ06) | 718 km |
 | [Ignacio García de Bringas](https://www.worldcubeassociation.org/persons/2008GARC03) | 717 km |
 | [Alejandro Marín Rubio](https://www.worldcubeassociation.org/persons/2024RUBI07) | 716 km |
-| [Marc Martín León](https://www.worldcubeassociation.org/persons/2023LEON11) | 716 km |
 | [Miguel Ibeas Agudo](https://www.worldcubeassociation.org/persons/2026AGUD05) | 716 km |
+| [Marc Martín León](https://www.worldcubeassociation.org/persons/2023LEON11) | 716 km |
 | [Adrián Alba Montes](https://www.worldcubeassociation.org/persons/2022MONT03) | 716 km |
 | [Gabriel de la Torre Agudo](https://www.worldcubeassociation.org/persons/2026AGUD02) | 716 km |
 | [Rodrigo Erce Exposito](https://www.worldcubeassociation.org/persons/2023EXPO02) | 714 km |
@@ -1004,7 +1005,6 @@
 | [Manuel Vicente Galipienso Penalva](https://www.worldcubeassociation.org/persons/2016PENA12) | 700 km |
 | [Markel Perona Guerra](https://www.worldcubeassociation.org/persons/2017GUER22) | 700 km |
 | [David Escobar](https://www.worldcubeassociation.org/persons/2022ESCO06) | 694 km |
-| [Guiu Torras Arcusa](https://www.worldcubeassociation.org/persons/2024ARCU01) | 693 km |
 
 
 <a href="https://github.com/venturamargri/wca_statistics_es" class="github-corner" aria-label="View source on Github"><svg width="80" height="80" viewBox="0 0 250 250" style="fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;" aria-hidden="true"><path d="M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z"></path><path d="M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2" fill="currentColor" style="transform-origin: 130px 106px;" class="octo-arm"></path><path d="M115.0,115.0 C114.9,115.1 118.7,116.5 119.8,115.4 L133.7,101.6 C136.9,99.2 139.9,98.4 142.2,98.6 C133.8,88.0 127.5,74.4 143.8,58.0 C148.5,53.4 154.0,51.2 159.7,51.0 C160.3,49.4 163.2,43.6 171.4,40.1 C171.4,40.1 176.1,42.5 178.8,56.2 C183.1,58.6 187.2,61.8 190.9,65.4 C194.5,69.0 197.7,73.2 200.1,77.6 C213.8,80.2 216.3,84.9 216.3,84.9 C212.7,93.1 206.9,96.0 205.4,96.6 C205.1,102.4 203.0,107.8 198.3,112.5 C181.9,128.9 168.3,122.5 157.7,114.1 C157.9,116.9 156.7,120.9 152.7,124.9 L141.0,136.5 C139.8,137.7 141.6,141.9 141.8,141.8 Z" fill="currentColor" class="octo-body"></path></svg></a><style>.github-corner:hover .octo-arm{animation:octocat-wave 560ms ease-in-out}@keyframes octocat-wave{0%,100%{transform:rotate(0)}20%,60%{transform:rotate(-25deg)}40%,80%{transform:rotate(10deg)}}@media (max-width:500px){.github-corner:hover .octo-arm{animation:none}.github-corner .octo-arm{animation:octocat-wave 560ms ease-in-out}}</style>

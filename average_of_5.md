@@ -1,7 +1,7 @@
 ## Average de 5
 
 *Nota: Se consideran 5 intentos oficiales consecutivos. Solo se incluyen competidores del top 200 nacional en single.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -181,8 +181,8 @@
 | 3.71 | [Marcos Caballero Marsilla](https://www.worldcubeassociation.org/persons/2023MARS33) | 3.60, 9.98, 3.26, 4.28, 3.12 |
 | 3.74 | [Aleix Foguet](https://www.worldcubeassociation.org/persons/2023FOGU01) | 3.86, 3.40, DNF, 3.23, 3.95 |
 | 3.77 | [Francisco Javier García Góngora](https://www.worldcubeassociation.org/persons/2023GONG04) | 3.20, 3.70, DNF, 3.68, 3.94 |
+| 3.89 | [Hugo Barjollo Morales](https://www.worldcubeassociation.org/persons/2024MORA08) | 3.50, 3.38, 5.37, 4.06, 4.11 |
 | 3.93 | [Lucía González Garcia-Moya](https://www.worldcubeassociation.org/persons/2024GARC06) | 4.23, 4.39, 3.27, 4.28, 3.04 |
-| 3.95 | [Alex Mora](https://www.worldcubeassociation.org/persons/2025MORA11) | 3.14, 3.45, 5.88, 4.48, 3.91 |
 
 ### Skewb
 

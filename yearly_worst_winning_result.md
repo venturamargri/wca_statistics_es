@@ -1,7 +1,7 @@
 ## Peor resultado que logró victoria por año en competiciones en España
 
 *Nota: Solo finales de competidores españoles en competiciones celebradas en España. Se ignoran resultados donde la métrica principal sea DNF.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 
 ### 2026
@@ -218,6 +218,7 @@
 
 | Persona | Single | Average | Competición |
 | :--- | ---: | ---: | :--- |
+| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | **10:49.00** | DNF | [Madrid Chess Open 2026](https://www.worldcubeassociation.org/competitions/MadridChessOpen2026/results/podiums#e444bf) |
 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | **9:58.66** | DNF | [Madrid Miniopen 2026](https://www.worldcubeassociation.org/competitions/MadridMiniopen2026/results/podiums#e444bf) |
 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | **8:21.37** | DNF | [Parla Open 2026](https://www.worldcubeassociation.org/competitions/ParlaOpen2026/results/podiums#e444bf) |
 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | **6:17.98** | DNF | [Valdepeñas Open 2026](https://www.worldcubeassociation.org/competitions/ValdepenasOpen2026/results/podiums#e444bf) |
@@ -227,7 +228,6 @@
 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | **3:02.64** | DNF | [Santpedor Open 2026](https://www.worldcubeassociation.org/competitions/SantpedorOpen2026/results/podiums#e444bf) |
 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | **2:44.79** | DNF | [Alella Open 2026](https://www.worldcubeassociation.org/competitions/AlellaOpen2026/results/podiums#e444bf) |
 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | **2:10.41** | DNF | [Cehegín Callao 2026](https://www.worldcubeassociation.org/competitions/CeheginCallao2026/results/podiums#e444bf) |
-| [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | **2:08.30** | DNF | [Parets Open 2026](https://www.worldcubeassociation.org/competitions/ParetsOpen2026/results/podiums#e444bf) |
 
 #### 5x5x5 Blindfolded
 

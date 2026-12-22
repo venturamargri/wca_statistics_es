@@ -1,7 +1,7 @@
 ## Carreras más longevas
 
 *Nota: Mayor tiempo transcurrido entre la primera y la última competición oficial disputada por competidores españoles.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 | Años | Días | Persona | Primera comp. | Última comp. | Competiciones |
 | ---: | ---: | :--- | :--- | :--- | ---: |
@@ -9,7 +9,7 @@
 | 21.72 | 7932 | [Antonio Gallego Zambrano](https://www.worldcubeassociation.org/persons/2004GALL01) | 7&nbsp;ago&nbsp;2004 | 26&nbsp;abr&nbsp;2026 | 15 |
 | 21.22 | 7749 | [Jesús Masanet García](https://www.worldcubeassociation.org/persons/2004MASA01) | 13&nbsp;nov&nbsp;2004 | 31&nbsp;ene&nbsp;2026 | 137 |
 | 19.59 | 7156 | [Manuel López Sheriff](https://www.worldcubeassociation.org/persons/2007LOPE01) | 5&nbsp;may&nbsp;2007 | 7&nbsp;dic&nbsp;2026 | 32 |
-| 19.04 | 6953 | [Mauro Caffaratto Grandes](https://www.worldcubeassociation.org/persons/2007CAFF01) | 24&nbsp;nov&nbsp;2007 | 7&nbsp;dic&nbsp;2026 | 15 |
+| 19.07 | 6965 | [Mauro Caffaratto Grandes](https://www.worldcubeassociation.org/persons/2007CAFF01) | 24&nbsp;nov&nbsp;2007 | 19&nbsp;dic&nbsp;2026 | 16 |
 | 19.01 | 6944 | [Javier Cabezuelo Sánchez](https://www.worldcubeassociation.org/persons/2007SANC01) | 24&nbsp;nov&nbsp;2007 | 28&nbsp;nov&nbsp;2026 | 82 |
 | 18.74 | 6846 | [Alejandro Riveiro Rodríguez](https://www.worldcubeassociation.org/persons/2008RODR01) | 16&nbsp;feb&nbsp;2008 | 14&nbsp;nov&nbsp;2026 | 57 |
 | 18.61 | 6797 | [Marcos Ameijeiras Moreno](https://www.worldcubeassociation.org/persons/2008MORE01) | 5&nbsp;abr&nbsp;2008 | 14&nbsp;nov&nbsp;2026 | 126 |
@@ -47,7 +47,7 @@
 | 13.53 | 4943 | [Juan Antonio Vidal Albelda](https://www.worldcubeassociation.org/persons/2010VIDA01) | 27&nbsp;feb&nbsp;2010 | 10&nbsp;sep&nbsp;2023 | 12 |
 | 13.51 | 4935 | [Carlos Angosto Hernández](https://www.worldcubeassociation.org/persons/2005ANGO01) | 3&nbsp;dic&nbsp;2005 | 8&nbsp;jun&nbsp;2019 | 38 |
 | 13.40 | 4894 | [Francisco Gallego Salido](https://www.worldcubeassociation.org/persons/2012SALI03) | 7&nbsp;jul&nbsp;2012 | 30&nbsp;nov&nbsp;2025 | 18 |
-| 13.21 | 4825 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 21&nbsp;sep&nbsp;2013 | 7&nbsp;dic&nbsp;2026 | 159 |
+| 13.24 | 4837 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 21&nbsp;sep&nbsp;2013 | 19&nbsp;dic&nbsp;2026 | 160 |
 | 13.21 | 4825 | [Sergio Torrijos Santano](https://www.worldcubeassociation.org/persons/2013SANT13) | 21&nbsp;sep&nbsp;2013 | 7&nbsp;dic&nbsp;2026 | 122 |
 | 13.10 | 4783 | [Eki Gartzia González](https://www.worldcubeassociation.org/persons/2013GONZ05) | 20&nbsp;jul&nbsp;2013 | 24&nbsp;ago&nbsp;2026 | 35 |
 | 12.98 | 4740 | [Javier Santos](https://www.worldcubeassociation.org/persons/2006SANT01) | 9&nbsp;dic&nbsp;2006 | 1&nbsp;dic&nbsp;2019 | 21 |
@@ -55,7 +55,7 @@
 | 12.88 | 4706 | [Rocío Fernández Usero](https://www.worldcubeassociation.org/persons/2014USER01) | 18&nbsp;ene&nbsp;2014 | 7&nbsp;dic&nbsp;2026 | 105 |
 | 12.86 | 4698 | [Rafael Rodriguez Santana](https://www.worldcubeassociation.org/persons/2012SANT12) | 5&nbsp;may&nbsp;2012 | 16&nbsp;mar&nbsp;2025 | 140 |
 | 12.84 | 4691 | [Luis J. Iáñez](https://www.worldcubeassociation.org/persons/2009PARE02) | 5&nbsp;dic&nbsp;2009 | 9&nbsp;oct&nbsp;2022 | 67 |
-| 12.69 | 4635 | [Rafael Saez Ribas](https://www.worldcubeassociation.org/persons/2014RIBA01) | 1&nbsp;mar&nbsp;2014 | 8&nbsp;nov&nbsp;2026 | 30 |
+| 12.80 | 4676 | [Rafael Saez Ribas](https://www.worldcubeassociation.org/persons/2014RIBA01) | 1&nbsp;mar&nbsp;2014 | 19&nbsp;dic&nbsp;2026 | 31 |
 | 12.68 | 4630 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 4&nbsp;abr&nbsp;2014 | 7&nbsp;dic&nbsp;2026 | 52 |
 | 12.57 | 4593 | [Jorge Martín Espinosa](https://www.worldcubeassociation.org/persons/2012ESPI02) | 5&nbsp;may&nbsp;2012 | 1&nbsp;dic&nbsp;2024 | 78 |
 | 12.56 | 4587 | [Ricardo Bayona Salvador](https://www.worldcubeassociation.org/persons/2014SALV02) | 2&nbsp;may&nbsp;2014 | 22&nbsp;nov&nbsp;2026 | 33 |
@@ -65,7 +65,7 @@
 | 12.34 | 4508 | [Pi Sevilla Hernández](https://www.worldcubeassociation.org/persons/2013HENA01) | 28&nbsp;sep&nbsp;2013 | 31&nbsp;ene&nbsp;2026 | 74 |
 | 12.34 | 4506 | [Borja Perez](https://www.worldcubeassociation.org/persons/2013PERE05) | 23&nbsp;feb&nbsp;2013 | 26&nbsp;jun&nbsp;2025 | 13 |
 | 12.25 | 4474 | [Gonzalo Orellana Barrasa](https://www.worldcubeassociation.org/persons/2010OREL02) | 30&nbsp;oct&nbsp;2010 | 29&nbsp;ene&nbsp;2023 | 39 |
-| 12.20 | 4455 | [Francisco Montañés Barbudo](https://www.worldcubeassociation.org/persons/2014BARB07) | 26&nbsp;sep&nbsp;2014 | 7&nbsp;dic&nbsp;2026 | 127 |
+| 12.23 | 4467 | [Francisco Montañés Barbudo](https://www.worldcubeassociation.org/persons/2014BARB07) | 26&nbsp;sep&nbsp;2014 | 19&nbsp;dic&nbsp;2026 | 128 |
 | 12.20 | 4455 | [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) | 26&nbsp;sep&nbsp;2014 | 7&nbsp;dic&nbsp;2026 | 97 |
 | 12.06 | 4405 | [Gustavo Adolfo Hidalgo Chópite](https://www.worldcubeassociation.org/persons/2014HIDA02) | 4&nbsp;jul&nbsp;2014 | 26&nbsp;jul&nbsp;2026 | 9 |
 | 12.06 | 4404 | [Daniel Ortega Pastor](https://www.worldcubeassociation.org/persons/2014PAST03) | 26&nbsp;sep&nbsp;2014 | 17&nbsp;oct&nbsp;2026 | 95 |
@@ -79,7 +79,7 @@
 | 11.73 | 4286 | [Germán Bernácer Sanchis](https://www.worldcubeassociation.org/persons/2011SANC11) | 16&nbsp;dic&nbsp;2011 | 10&nbsp;sep&nbsp;2023 | 11 |
 | 11.73 | 4285 | [Manuel Jesús Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2014RUIZ14) | 26&nbsp;sep&nbsp;2014 | 20&nbsp;jun&nbsp;2026 | 31 |
 | 11.70 | 4272 | [Jose Angel Montesa Solaz](https://www.worldcubeassociation.org/persons/2011SOLA01) | 16&nbsp;dic&nbsp;2011 | 27&nbsp;ago&nbsp;2023 | 40 |
-| 11.66 | 4258 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 11&nbsp;abr&nbsp;2015 | 7&nbsp;dic&nbsp;2026 | 126 |
+| 11.69 | 4270 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 11&nbsp;abr&nbsp;2015 | 19&nbsp;dic&nbsp;2026 | 127 |
 | 11.64 | 4251 | [Alberto Romero Fernández](https://www.worldcubeassociation.org/persons/2015ROME03) | 18&nbsp;abr&nbsp;2015 | 7&nbsp;dic&nbsp;2026 | 78 |
 | 11.64 | 4250 | [Adrián Bernete Berlanga](https://www.worldcubeassociation.org/persons/2015BERL01) | 28&nbsp;feb&nbsp;2015 | 18&nbsp;oct&nbsp;2026 | 26 |
 | 11.49 | 4195 | [Cristian Fernández Díaz](https://www.worldcubeassociation.org/persons/2013DIAZ07) | 11&nbsp;oct&nbsp;2013 | 6&nbsp;abr&nbsp;2025 | 11 |

@@ -1,7 +1,7 @@
 ## Mejor medallero por categoría
 
 *Nota: Se incluyen todas las medallas obtenidas en finales, sin importar el país donde se celebró la competición.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -144,7 +144,7 @@
 | Total | Persona | Oro | Plata | Bronce |
 | :--: | :--- | :--: | :--: | :--: |
 | **60** | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 32 | 19 | 9 |
-| **56** | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 28 | 18 | 10 |
+| **57** | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 29 | 18 | 10 |
 | **50** | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 20 | 13 | 17 |
 | **48** | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) | 12 | 19 | 17 |
 | **45** | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 26 | 13 | 6 |
@@ -180,9 +180,9 @@
 | **37** | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 14 | 11 | 12 |
 | **34** | [Blanca Hidalgo Domingo](https://www.worldcubeassociation.org/persons/2022DOMI02) | 17 | 13 | 4 |
 | **28** | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | 9 | 12 | 7 |
-| **26** | [Aitor Javier Rubio Pozuelo](https://www.worldcubeassociation.org/persons/2022POZU01) | 9 | 9 | 8 |
+| **27** | [Aitor Javier Rubio Pozuelo](https://www.worldcubeassociation.org/persons/2022POZU01) | 9 | 9 | 9 |
 | **25** | [Ernesto Fernández Regueira](https://www.worldcubeassociation.org/persons/2004FERN01) | 20 | 4 | 1 |
-| **24** | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | 17 | 6 | 1 |
+| **25** | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | 17 | 7 | 1 |
 
 ### Skewb
 
@@ -222,12 +222,12 @@
 | **30** | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | 19 | 11 | 0 |
 | **23** | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) | 8 | 8 | 7 |
 | **21** | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 14 | 5 | 2 |
-| **19** | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 9 | 6 | 4 |
+| **20** | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 10 | 6 | 4 |
 | **15** | [Diego Millán Otón](https://www.worldcubeassociation.org/persons/2012OTAN01) | 12 | 2 | 1 |
 | **13** | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 2 | 9 | 2 |
 | **12** | [Javier Hernandez Requena](https://www.worldcubeassociation.org/persons/2012REQU01) | 8 | 3 | 1 |
 | **8** | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | 5 | 1 | 2 |
-| **7** | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 0 | 3 | 4 |
+| **8** | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 0 | 4 | 4 |
 
 ### 5x5x5 Blindfolded
 

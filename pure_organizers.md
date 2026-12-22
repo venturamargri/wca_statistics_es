@@ -1,14 +1,14 @@
 ## Más competiciones organizadas sin competir
 
 *Nota: Competidores españoles que figuran como organizadores de competiciones ya celebradas en las que no registraron ningún resultado propio.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 | Sin competir | Total organizadas | Persona |
 | ---: | ---: | :--- |
 | 15 | 19 | [Bryant Borrego Alvarado](https://www.worldcubeassociation.org/persons/2019ALVA14) |
+| 5 | 5 | [Carlos Meza Peraza](https://www.worldcubeassociation.org/persons/2024PERA02) |
 | 4 | 5 | [Ainara Aldako Arratxe](https://www.worldcubeassociation.org/persons/2017ARRA04) |
-| 4 | 4 | [Carlos Meza Peraza](https://www.worldcubeassociation.org/persons/2024PERA02) |
-| 3 | 4 | [Cristina Ruiz Fernández](https://www.worldcubeassociation.org/persons/2024FERN23) |
+| 3 | 5 | [Cristina Ruiz Fernández](https://www.worldcubeassociation.org/persons/2024FERN23) |
 | 2 | 12 | [Gladys Garcés](https://www.worldcubeassociation.org/persons/2018NAYL01) |
 | 2 | 8 | [Luis J. Iáñez](https://www.worldcubeassociation.org/persons/2009PARE02) |
 | 2 | 6 | [Álvaro Iturbe Jabaloyes](https://www.worldcubeassociation.org/persons/2016JABA02) |

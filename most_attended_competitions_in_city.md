@@ -1,44 +1,44 @@
 ## Más competiciones disputadas en una ciudad
 
 *Nota: Solo incluye competidores españoles y competiciones en España con resultados publicados.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 
 ### Madrid
-_Total competitions: 37_
+_Total competitions: 38_
 
 | Persona | Competiciones |
 | :--- | ---: |
 | [Mar Gallego Vicente](https://www.worldcubeassociation.org/persons/2013VICE01) | 28 |
-| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 26 |
+| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 27 |
+| [Francisco Montañés Barbudo](https://www.worldcubeassociation.org/persons/2014BARB07) | 23 |
 | [Jesús Masanet García](https://www.worldcubeassociation.org/persons/2004MASA01) | 22 |
-| [Francisco Montañés Barbudo](https://www.worldcubeassociation.org/persons/2014BARB07) | 22 |
-| [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 20 |
+| [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 21 |
+| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 18 |
 | [Santiago Borrego Verde](https://www.worldcubeassociation.org/persons/2016VERD05) | 17 |
 | [Iván Brigidano Pérez](https://www.worldcubeassociation.org/persons/2016PERE44) | 17 |
-| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 17 |
+| [Mikel Pérez Iniesto](https://www.worldcubeassociation.org/persons/2017INIE02) | 17 |
 | [Sergio Torrijos Santano](https://www.worldcubeassociation.org/persons/2013SANT13) | 17 |
-| [Mikel Pérez Iniesto](https://www.worldcubeassociation.org/persons/2017INIE02) | 16 |
 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) | 16 |
-| [Sofía Guerrero Neto](https://www.worldcubeassociation.org/persons/2017NETO02) | 15 |
-| [Víctor Tretyakov Timofeyeva](https://www.worldcubeassociation.org/persons/2023TIMO01) | 15 |
+| [Sofía Guerrero Neto](https://www.worldcubeassociation.org/persons/2017NETO02) | 16 |
+| [Víctor Tretyakov Timofeyeva](https://www.worldcubeassociation.org/persons/2023TIMO01) | 16 |
+| [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) | 15 |
 | [Laura Freitas Martín](https://www.worldcubeassociation.org/persons/2018MART18) | 15 |
-| [Germán García Molina](https://www.worldcubeassociation.org/persons/2023MOLI01) | 14 |
-| [Asier Cardoso Sánchez](https://www.worldcubeassociation.org/persons/2009SANC06) | 14 |
+| [Eduardo Lucas Muñoz de Lucas](https://www.worldcubeassociation.org/persons/2022LUCA04) | 15 |
 | [Pablo Aguilar Dominguez](https://www.worldcubeassociation.org/persons/2010AGUI04) | 14 |
-| [Eduardo Lucas Muñoz de Lucas](https://www.worldcubeassociation.org/persons/2022LUCA04) | 14 |
-| [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) | 14 |
+| [Asier Cardoso Sánchez](https://www.worldcubeassociation.org/persons/2009SANC06) | 14 |
+| [Germán García Molina](https://www.worldcubeassociation.org/persons/2023MOLI01) | 14 |
+| [Jorge Rodón Leiva](https://www.worldcubeassociation.org/persons/2018LEIV03) | 14 |
+| [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | 13 |
 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) | 13 |
-| [Jorge Rodón Leiva](https://www.worldcubeassociation.org/persons/2018LEIV03) | 13 |
-| [Manuel Jesús Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2014RUIZ14) | 12 |
-| [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | 12 |
-| [Joel Santamaría Arriola](https://www.worldcubeassociation.org/persons/2022ARRI02) | 12 |
-| [Raúl Morales Hidalgo](https://www.worldcubeassociation.org/persons/2013MORA02) | 12 |
-| [Francisco Pérez Padilla](https://www.worldcubeassociation.org/persons/2008PERE02) | 12 |
+| [Joel Santamaría Arriola](https://www.worldcubeassociation.org/persons/2022ARRI02) | 13 |
 | [Daniel Borrajo Gutiérrez](https://www.worldcubeassociation.org/persons/2008BORR01) | 12 |
+| [Raúl Morales Hidalgo](https://www.worldcubeassociation.org/persons/2013MORA02) | 12 |
+| [Javier Lizama Montoya](https://www.worldcubeassociation.org/persons/2022MONT31) | 12 |
 | [Raúl Sánchez Vara](https://www.worldcubeassociation.org/persons/2010VARA02) | 12 |
-| [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | 11 |
-| [Yago Malleiro Cellitti](https://www.worldcubeassociation.org/persons/2023CELL01) | 11 |
+| [Manuel Jesús Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2014RUIZ14) | 12 |
+| [Francisco Pérez Padilla](https://www.worldcubeassociation.org/persons/2008PERE02) | 12 |
+| [Daniele Vanoli Hernández](https://www.worldcubeassociation.org/persons/2016HERN05) | 11 |
 
 ### Albacete
 _Total competitions: 12_
@@ -6144,6 +6144,7 @@ _Total competitions: 1_
 | [Benito Benítez Ruiz](https://www.worldcubeassociation.org/persons/2015RUIZ08) | 1 |
 | [Darío Martín Santos](https://www.worldcubeassociation.org/persons/2015SANT30) | 1 |
 | [Pol González Sierras](https://www.worldcubeassociation.org/persons/2015SIER01) | 1 |
+| [Anonymous](https://www.worldcubeassociation.org/persons/2016ANON27) | 1 |
 | [Carlos Barriga Aparicio](https://www.worldcubeassociation.org/persons/2016APAR01) | 1 |
 | [Sergio Olivares Arias](https://www.worldcubeassociation.org/persons/2016ARIA08) | 1 |
 | [Daniel Rodríguez Cabada](https://www.worldcubeassociation.org/persons/2016CABA10) | 1 |
@@ -6151,7 +6152,6 @@ _Total competitions: 1_
 | [Juan Antonio Cerrato Capilla](https://www.worldcubeassociation.org/persons/2016CAPI01) | 1 |
 | [Mario Murillo Casasola](https://www.worldcubeassociation.org/persons/2016CASA06) | 1 |
 | [Fernando Castro Dorado](https://www.worldcubeassociation.org/persons/2016DORA02) | 1 |
-| [Marilia Liu Murillo García](https://www.worldcubeassociation.org/persons/2016GARC44) | 1 |
 | [Alejandro Ramos Grande](https://www.worldcubeassociation.org/persons/2016GRAN07) | 1 |
 | [Francisco Gallego López](https://www.worldcubeassociation.org/persons/2016LOPE38) | 1 |
 | [José María Cabezas Parejo](https://www.worldcubeassociation.org/persons/2016PARE06) | 1 |

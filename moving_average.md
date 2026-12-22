@@ -7,7 +7,7 @@
       Here we use α = 0.8, meaning that the average emphasizes last ~5 results
       (weight of results older than 5 is around 1/3 in total and decreases quickly for particular results).
       People with less than 5 averages are ignored (as there's not much data to base on).*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -60,8 +60,8 @@
 | 9.69 | [Ángel Quintana Mota](https://www.worldcubeassociation.org/persons/2022MOTA01) |
 | 9.74 | [Guillermo Cascales Ñíguez](https://www.worldcubeassociation.org/persons/2014NIGU02) |
 | 9.79 | [Vidal Perea Cívico](https://www.worldcubeassociation.org/persons/2024CIVI01) |
-| 9.89 | [Lucía González Garcia-Moya](https://www.worldcubeassociation.org/persons/2024GARC06) |
 | 9.89 | [Pedro Collado Palma](https://www.worldcubeassociation.org/persons/2022PALM06) |
+| 9.89 | [Lucía González Garcia-Moya](https://www.worldcubeassociation.org/persons/2024GARC06) |
 | 9.91 | [Jorge G. Membrillera Pérez](https://www.worldcubeassociation.org/persons/2016MEMB03) |
 | 9.94 | [Daniel Caín Rodríguez Trapero](https://www.worldcubeassociation.org/persons/2022TRAP01) |
 
@@ -82,18 +82,18 @@
 | 2.49 | [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) |
 | 2.50 | [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) |
 | 2.58 | [Francisco Javier García Góngora](https://www.worldcubeassociation.org/persons/2023GONG04) |
-| 2.59 | [Àlex Domingo Risco](https://www.worldcubeassociation.org/persons/2015RISC01) |
 | 2.59 | [Marisa Revaliente Ruiz](https://www.worldcubeassociation.org/persons/2022RUIZ02) |
+| 2.59 | [Àlex Domingo Risco](https://www.worldcubeassociation.org/persons/2015RISC01) |
 | 2.63 | [Aitor Javier Rubio Pozuelo](https://www.worldcubeassociation.org/persons/2022POZU01) |
 | 2.64 | [Marcos Aparicio Caro](https://www.worldcubeassociation.org/persons/2016CARO06) |
 | 2.65 | [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) |
 | 2.68 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) |
 | 2.70 | [Ot Caminals Aleu](https://www.worldcubeassociation.org/persons/2022ALEU01) |
-| 2.71 | [Darío Ramírez Pino](https://www.worldcubeassociation.org/persons/2024PINO01) |
 | 2.71 | [Marco Criado Gómez](https://www.worldcubeassociation.org/persons/2022GOME12) |
+| 2.71 | [Darío Ramírez Pino](https://www.worldcubeassociation.org/persons/2024PINO01) |
 | 2.73 | [José Ángel Morales Gómez](https://www.worldcubeassociation.org/persons/2024GOME54) |
-| 2.74 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |
 | 2.74 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) |
+| 2.74 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |
 | 2.87 | [Daniel Cabezudo Fernández](https://www.worldcubeassociation.org/persons/2023FERN62) |
 | 2.88 | [Izan Cantero Herrera](https://www.worldcubeassociation.org/persons/2018HERR18) |
 | 2.88 | [Víctor Tretyakov Timofeyeva](https://www.worldcubeassociation.org/persons/2023TIMO01) |
@@ -107,8 +107,8 @@
 | 3.22 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) |
 | 3.23 | [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) |
 | 3.27 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) |
-| 3.30 | [Jaime Botello García](https://www.worldcubeassociation.org/persons/2016GARC52) |
 | 3.30 | [Daniel Cofreces Jaureguizar](https://www.worldcubeassociation.org/persons/2011COFR01) |
+| 3.30 | [Jaime Botello García](https://www.worldcubeassociation.org/persons/2016GARC52) |
 | 3.31 | [Guillermo Cascales Ñíguez](https://www.worldcubeassociation.org/persons/2014NIGU02) |
 | 3.32 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) |
 | 3.34 | [Arturo González Medina](https://www.worldcubeassociation.org/persons/2018MEDI10) |
@@ -141,8 +141,8 @@
 | 33.98 | [Rafael Rodriguez Santana](https://www.worldcubeassociation.org/persons/2012SANT12) |
 | 34.13 | [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) |
 | 34.20 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) |
-| 34.34 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) |
 | 34.34 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) |
+| 34.34 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) |
 | 34.35 | [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) |
 | 34.63 | [Daniel Cofreces Jaureguizar](https://www.worldcubeassociation.org/persons/2011COFR01) |
 | 35.14 | [Miguel Ángel González-Herrero García](https://www.worldcubeassociation.org/persons/2016GARC47) |
@@ -454,36 +454,36 @@
 | ---: | :--- |
 | 33.80 | [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) |
 | 34.69 | [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) |
-| 37.74 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) |
+| 37.86 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) |
 | 39.01 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) |
 | 41.30 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) |
 | 43.70 | [Diego Garcia Pino](https://www.worldcubeassociation.org/persons/2022PINO01) |
 | 48.58 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) |
-| 49.13 | [Hugo Barjollo Morales](https://www.worldcubeassociation.org/persons/2024MORA08) |
+| 49.14 | [Hugo Barjollo Morales](https://www.worldcubeassociation.org/persons/2024MORA08) |
 | 49.85 | [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) |
 | 51.10 | [Arabel•la Puig Villacorta](https://www.worldcubeassociation.org/persons/2023VILL48) |
 | 52.70 | [Daniel Moreno Jimenez](https://www.worldcubeassociation.org/persons/2023JIME34) |
 | 53.34 | [Ibai Tobar Argaiz](https://www.worldcubeassociation.org/persons/2018ARGA01) |
 | 54.12 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) |
-| 54.30 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |
 | 54.51 | [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) |
 | 54.61 | [Ekaitz Rey González](https://www.worldcubeassociation.org/persons/2017GONZ50) |
+| 54.68 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |
 | 56.16 | [Germán García Molina](https://www.worldcubeassociation.org/persons/2023MOLI01) |
 | 56.83 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) |
 | 57.48 | [Miguel Ángel González-Herrero García](https://www.worldcubeassociation.org/persons/2016GARC47) |
 | 57.76 | [Janot Alabert Planas](https://www.worldcubeassociation.org/persons/2015PLAN02) |
 | 57.83 | [Miguel Martínez Montañes](https://www.worldcubeassociation.org/persons/2023MONT04) |
 | 58.23 | [Quirze Ricart i Besalú](https://www.worldcubeassociation.org/persons/2019BESA01) |
-| 58.72 | [Jorge Rodón Leiva](https://www.worldcubeassociation.org/persons/2018LEIV03) |
+| 58.38 | [Jorge Rodón Leiva](https://www.worldcubeassociation.org/persons/2018LEIV03) |
 | 59.17 | [Naia Noceda López](https://www.worldcubeassociation.org/persons/2023LOPE11) |
 | 59.97 | [Jorge Marín Segovia](https://www.worldcubeassociation.org/persons/2016SEGO02) |
 | 1:00.64 | [Laura Tarrés Gimeno](https://www.worldcubeassociation.org/persons/2015GIME02) |
 | 1:01.69 | [Lucía Pascual Muñoz](https://www.worldcubeassociation.org/persons/2016MUNO13) |
 | 1:02.15 | [Marco Criado Gómez](https://www.worldcubeassociation.org/persons/2022GOME12) |
+| 1:02.70 | [Joel Santamaría Arriola](https://www.worldcubeassociation.org/persons/2022ARRI02) |
 | 1:02.83 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
-| 1:03.01 | [Mikel Pérez Iniesto](https://www.worldcubeassociation.org/persons/2017INIE02) |
+| 1:03.10 | [Mikel Pérez Iniesto](https://www.worldcubeassociation.org/persons/2017INIE02) |
 | 1:03.46 | [Oriol Mas Alarcón](https://www.worldcubeassociation.org/persons/2023ALAR04) |
-| 1:03.56 | [Joel Santamaría Arriola](https://www.worldcubeassociation.org/persons/2022ARRI02) |
 | 1:03.80 | [Daniel Cofreces Jaureguizar](https://www.worldcubeassociation.org/persons/2011COFR01) |
 | 1:03.98 | [José Miguel Beguiristain](https://www.worldcubeassociation.org/persons/2019BEGU01) |
 | 1:04.18 | [Lucía González Garcia-Moya](https://www.worldcubeassociation.org/persons/2024GARC06) |
@@ -493,15 +493,15 @@
 | 1:06.08 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) |
 | 1:06.18 | [Óscar Zhu](https://www.worldcubeassociation.org/persons/2022ZHUO02) |
 | 1:06.74 | [Mikel Manterola Zarraga](https://www.worldcubeassociation.org/persons/2024ZARR01) |
+| 1:07.20 | [Alex Mora](https://www.worldcubeassociation.org/persons/2025MORA11) |
 | 1:07.45 | [Pau Vela García](https://www.worldcubeassociation.org/persons/2009GARC04) |
 | 1:07.81 | [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) |
 | 1:07.83 | [Aurelio Sanchez Jimenez](https://www.worldcubeassociation.org/persons/2019JIME10) |
 | 1:08.12 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) |
-| 1:08.56 | [Diego Serrano Martínez](https://www.worldcubeassociation.org/persons/2016MART91) |
+| 1:08.30 | [Diego Serrano Martínez](https://www.worldcubeassociation.org/persons/2016MART91) |
 | 1:08.66 | [Mar Gallego Vicente](https://www.worldcubeassociation.org/persons/2013VICE01) |
 | 1:09.32 | [Jon Iribarren Pang](https://www.worldcubeassociation.org/persons/2024PANG01) |
 | 1:10.04 | [Darío Pérez Melendo](https://www.worldcubeassociation.org/persons/2021PERE03) |
-| 1:10.08 | [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) |
 
 ### Pyraminx
 
@@ -563,37 +563,37 @@
 | Media móvil | Persona |
 | ---: | :--- |
 | 3.75 | [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) |
-| 3.90 | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) |
-| 3.99 | [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) |
-| 4.24 | [Aitor Javier Rubio Pozuelo](https://www.worldcubeassociation.org/persons/2022POZU01) |
+| 3.75 | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) |
+| 4.07 | [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) |
+| 4.15 | [Aitor Javier Rubio Pozuelo](https://www.worldcubeassociation.org/persons/2022POZU01) |
 | 4.57 | [Rodrigo Delgado Martínez](https://www.worldcubeassociation.org/persons/2022MART63) |
 | 5.17 | [Marcos Caballero Marsilla](https://www.worldcubeassociation.org/persons/2023MARS33) |
 | 5.28 | [Francisco Javier García Góngora](https://www.worldcubeassociation.org/persons/2023GONG04) |
-| 5.30 | [Alex Mora](https://www.worldcubeassociation.org/persons/2025MORA11) |
+| 5.30 | [Hugo Barjollo Morales](https://www.worldcubeassociation.org/persons/2024MORA08) |
+| 5.38 | [Miguel Valero Olmo](https://www.worldcubeassociation.org/persons/2023VALE42) |
 | 5.39 | [Lucía González Garcia-Moya](https://www.worldcubeassociation.org/persons/2024GARC06) |
 | 5.50 | [Aleix Foguet](https://www.worldcubeassociation.org/persons/2023FOGU01) |
-| 5.59 | [Hugo Barjollo Morales](https://www.worldcubeassociation.org/persons/2024MORA08) |
+| 5.53 | [Raúl Serrano Martínez](https://www.worldcubeassociation.org/persons/2017MART16) |
+| 5.55 | [Alex Mora](https://www.worldcubeassociation.org/persons/2025MORA11) |
 | 5.61 | [Jaime Calzado Gomez](https://www.worldcubeassociation.org/persons/2018GOME06) |
 | 5.66 | [Blanca Hidalgo Domingo](https://www.worldcubeassociation.org/persons/2022DOMI02) |
-| 5.78 | [Raúl Serrano Martínez](https://www.worldcubeassociation.org/persons/2017MART16) |
 | 5.87 | [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) |
 | 6.06 | [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) |
+| 6.08 | [Víctor Tretyakov Timofeyeva](https://www.worldcubeassociation.org/persons/2023TIMO01) |
 | 6.09 | [Fernando Granado Torres](https://www.worldcubeassociation.org/persons/2022TORR12) |
-| 6.24 | [Miguel Valero Olmo](https://www.worldcubeassociation.org/persons/2023VALE42) |
 | 6.31 | [Fernando Lago Díaz](https://www.worldcubeassociation.org/persons/2024DIAZ02) |
-| 6.46 | [Víctor Tretyakov Timofeyeva](https://www.worldcubeassociation.org/persons/2023TIMO01) |
 | 6.68 | [Ibai Tobar Argaiz](https://www.worldcubeassociation.org/persons/2018ARGA01) |
 | 6.75 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) |
-| 6.77 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |
 | 6.80 | [Alec Stromberg](https://www.worldcubeassociation.org/persons/2023STRO13) |
-| 6.99 | [Marcos Mora Prieto](https://www.worldcubeassociation.org/persons/2025PRIE04) |
+| 6.97 | [Javier Lizama Montoya](https://www.worldcubeassociation.org/persons/2022MONT31) |
 | 6.99 | [Marco Criado Gómez](https://www.worldcubeassociation.org/persons/2022GOME12) |
+| 7.03 | [Marcos Mora Prieto](https://www.worldcubeassociation.org/persons/2025PRIE04) |
 | 7.03 | [Álvaro Jiménez Peña](https://www.worldcubeassociation.org/persons/2024PENA02) |
-| 7.04 | [Arturo Lizama Montoya](https://www.worldcubeassociation.org/persons/2022MONT30) |
+| 7.07 | [Arturo Lizama Montoya](https://www.worldcubeassociation.org/persons/2022MONT30) |
 | 7.11 | [Ivan Ros Godia](https://www.worldcubeassociation.org/persons/2018GODI01) |
 | 7.13 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) |
+| 7.15 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |
 | 7.21 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) |
-| 7.51 | [Javier Lizama Montoya](https://www.worldcubeassociation.org/persons/2022MONT31) |
 | 7.54 | [Peio López de Biñaspre Jaureguibeitia](https://www.worldcubeassociation.org/persons/2024JAUR02) |
 | 7.57 | [Lucas Campaniello González](https://www.worldcubeassociation.org/persons/2023GONZ90) |
 | 7.60 | [Alejandro Delgado Barcia](https://www.worldcubeassociation.org/persons/2023BARC03) |
@@ -620,8 +620,8 @@
 | 2.13 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) |
 | 2.49 | [Jaime Calzado Gomez](https://www.worldcubeassociation.org/persons/2018GOME06) |
 | 3.13 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) |
-| 3.38 | [Héctor Haro Guerrero](https://www.worldcubeassociation.org/persons/2018GUER09) |
 | 3.38 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |
+| 3.38 | [Héctor Haro Guerrero](https://www.worldcubeassociation.org/persons/2018GUER09) |
 | 3.65 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) |
 | 3.97 | [Antoni Guiscafrè Rosselló](https://www.worldcubeassociation.org/persons/2017ROSS03) |
 | 4.02 | [Santiago Arias Ferreiro](https://www.worldcubeassociation.org/persons/2024FERR09) |
@@ -637,31 +637,31 @@
 | 4.43 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) |
 | 4.47 | [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) |
 | 4.57 | [Mar Gallego Vicente](https://www.worldcubeassociation.org/persons/2013VICE01) |
-| 4.68 | [Manuel Arjona Crespo](https://www.worldcubeassociation.org/persons/2014CRES02) |
 | 4.68 | [Diego Rica Reyes](https://www.worldcubeassociation.org/persons/2025REYE25) |
+| 4.68 | [Manuel Arjona Crespo](https://www.worldcubeassociation.org/persons/2014CRES02) |
 | 4.80 | [Ibai Tobar Argaiz](https://www.worldcubeassociation.org/persons/2018ARGA01) |
-| 4.84 | [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) |
 | 4.84 | [Alec Stromberg](https://www.worldcubeassociation.org/persons/2023STRO13) |
+| 4.84 | [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) |
 | 4.95 | [Ekaitz Rey González](https://www.worldcubeassociation.org/persons/2017GONZ50) |
 | 4.96 | [Lander Fernandez](https://www.worldcubeassociation.org/persons/2016FERN20) |
-| 4.96 | [Àlex Domingo Risco](https://www.worldcubeassociation.org/persons/2015RISC01) |
 | 4.96 | [Oscar Sánchez Najarro](https://www.worldcubeassociation.org/persons/2017NAJA02) |
+| 4.96 | [Àlex Domingo Risco](https://www.worldcubeassociation.org/persons/2015RISC01) |
 | 5.00 | [Liberto Ventura Mesa](https://www.worldcubeassociation.org/persons/2023MESA04) |
 | 5.01 | [Mikel Pérez Iniesto](https://www.worldcubeassociation.org/persons/2017INIE02) |
 | 5.05 | [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) |
-| 5.08 | [Rodrigo Delgado Martínez](https://www.worldcubeassociation.org/persons/2022MART63) |
 | 5.08 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) |
+| 5.08 | [Rodrigo Delgado Martínez](https://www.worldcubeassociation.org/persons/2022MART63) |
 | 5.11 | [Daniele Vanoli Hernández](https://www.worldcubeassociation.org/persons/2016HERN05) |
 | 5.13 | [Arturo José Sánchez Plaza](https://www.worldcubeassociation.org/persons/2024PLAZ03) |
 | 5.16 | [Ricardo Bayona Salvador](https://www.worldcubeassociation.org/persons/2014SALV02) |
 | 5.24 | [Javier López Fernández](https://www.worldcubeassociation.org/persons/2016FERN07) |
 | 5.24 | [Eki Gartzia González](https://www.worldcubeassociation.org/persons/2013GONZ05) |
-| 5.26 | [Javier Suescun Abinzano](https://www.worldcubeassociation.org/persons/2023ABIN01) |
 | 5.26 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
+| 5.26 | [Javier Suescun Abinzano](https://www.worldcubeassociation.org/persons/2023ABIN01) |
 | 5.28 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) |
 | 5.35 | [Arnau López García](https://www.worldcubeassociation.org/persons/2024GARC49) |
-| 5.38 | [Javier Tovar Castro](https://www.worldcubeassociation.org/persons/2016CAST23) |
 | 5.38 | [Diego Serrano Martínez](https://www.worldcubeassociation.org/persons/2016MART91) |
+| 5.38 | [Javier Tovar Castro](https://www.worldcubeassociation.org/persons/2016CAST23) |
 | 5.39 | [Arturo Pérez Anguita](https://www.worldcubeassociation.org/persons/2022ANGU03) |
 | 5.43 | [Miguel Martínez Montañes](https://www.worldcubeassociation.org/persons/2023MONT04) |
 | 5.44 | [Hugo de Miguel Monge](https://www.worldcubeassociation.org/persons/2019MONG05) |

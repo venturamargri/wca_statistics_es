@@ -1,7 +1,7 @@
 ## Mayor porcentaje de competiciones con al menos una medalla
 
 *Nota: Una medalla equivale a quedar entre los 3 primeros en una final. Solo competidores españoles con al menos 10 competiciones.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 | Porcentaje | Con medalla | Competiciones | Persona |
 | ---: | ---: | ---: | :--- |
@@ -12,10 +12,10 @@
 | 90.0% | 27 | 30 | [Jorge Castillo Matas](https://www.worldcubeassociation.org/persons/2011MATA01) |
 | 89.3% | 25 | 28 | [Carlos Tapp](https://www.worldcubeassociation.org/persons/2013TAPP01) |
 | 87.8% | 43 | 49 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) |
-| 87.3% | 110 | 126 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |
+| 87.4% | 111 | 127 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |
 | 86.5% | 64 | 74 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) |
 | 86.1% | 31 | 36 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) |
-| 85.9% | 79 | 92 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) |
+| 86.0% | 80 | 93 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) |
 | 85.8% | 91 | 106 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) |
 | 85.7% | 12 | 14 | [Jorge Morata Carrasco](https://www.worldcubeassociation.org/persons/2008MORA02) |
 | 83.3% | 15 | 18 | [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) |
@@ -77,19 +77,19 @@
 | 65.7% | 23 | 35 | [Rodrigo Pueblas Núñez](https://www.worldcubeassociation.org/persons/2014NUNE05) |
 | 65.2% | 15 | 23 | [Victor Sanchez Redondo](https://www.worldcubeassociation.org/persons/2013REDO01) |
 | 64.3% | 18 | 28 | [Pedro Sanz Rodriguez](https://www.worldcubeassociation.org/persons/2019RODR39) |
+| 63.6% | 28 | 44 | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) |
 | 63.6% | 14 | 22 | [Jorge Marín Segovia](https://www.worldcubeassociation.org/persons/2016SEGO02) |
 | 63.6% | 7 | 11 | [Santiago Arias Ferreiro](https://www.worldcubeassociation.org/persons/2024FERR09) |
 | 63.2% | 12 | 19 | [Carlos Carneros Torner](https://www.worldcubeassociation.org/persons/2013TORN02) |
-| 63.1% | 41 | 65 | [Diego Serrano Martínez](https://www.worldcubeassociation.org/persons/2016MART91) |
 | 62.9% | 22 | 35 | [Mikel Manterola Zarraga](https://www.worldcubeassociation.org/persons/2024ZARR01) |
-| 62.8% | 27 | 43 | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) |
 | 62.7% | 89 | 142 | [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) |
-| 62.5% | 30 | 48 | [David Sánchez Peris](https://www.worldcubeassociation.org/persons/2017PERI05) |
+| 62.5% | 30 | 48 | [Aitor Javier Rubio Pozuelo](https://www.worldcubeassociation.org/persons/2022POZU01) |
 | 62.5% | 25 | 40 | [Jose Angel Montesa Solaz](https://www.worldcubeassociation.org/persons/2011SOLA01) |
+| 62.1% | 41 | 66 | [Diego Serrano Martínez](https://www.worldcubeassociation.org/persons/2016MART91) |
 | 62.1% | 18 | 29 | [Daniel Borrajo Gutiérrez](https://www.worldcubeassociation.org/persons/2008BORR01) |
-| 61.7% | 29 | 47 | [Aitor Javier Rubio Pozuelo](https://www.worldcubeassociation.org/persons/2022POZU01) |
 | 61.5% | 16 | 26 | [David Calvo Vivas](https://www.worldcubeassociation.org/persons/2005CALV02) |
 | 61.5% | 16 | 26 | [Pol Juny Sánchez](https://www.worldcubeassociation.org/persons/2017SANC31) |
+| 61.2% | 30 | 49 | [David Sánchez Peris](https://www.worldcubeassociation.org/persons/2017PERI05) |
 | 60.0% | 9 | 15 | [Santiago Osorio Cristóbal](https://www.worldcubeassociation.org/persons/2015CRIS01) |
 | 60.0% | 6 | 10 | [Javier Vega Aramburu](https://www.worldcubeassociation.org/persons/2009ARAM01) |
 | 59.6% | 34 | 57 | [Alejandro Riveiro Rodríguez](https://www.worldcubeassociation.org/persons/2008RODR01) |

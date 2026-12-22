@@ -1,43 +1,43 @@
 ## Clasificación Kinch por año
 
 *Nota: Ranking Kinch calculado anualmente usando únicamente las marcas del formato principal WCA conseguidas en ese año, comparadas frente a la mejor marca española de ese mismo año (sobre las categorías oficiales con resultados españoles en dicho año).*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 
 ### 2026
 
 | Persona | Kinch |
 | :--- | ---: |
-| [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | 55.19 |
-| [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) | 54.83 |
-| [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 54.13 |
-| [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | 54.05 |
-| [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | 53.71 |
-| [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 51.66 |
-| [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) | 50.90 |
-| [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 49.23 |
-| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 48.73 |
+| [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | 55.16 |
+| [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) | 54.78 |
+| [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 54.09 |
+| [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | 54.01 |
+| [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | 53.67 |
+| [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 51.63 |
+| [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) | 50.85 |
+| [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 49.24 |
+| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 48.70 |
 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 47.91 |
-| [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | 45.74 |
-| [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 45.54 |
-| [Marco Criado Gómez](https://www.worldcubeassociation.org/persons/2022GOME12) | 43.48 |
-| [Ot Caminals Aleu](https://www.worldcubeassociation.org/persons/2022ALEU01) | 43.36 |
-| [Mikel Pérez Iniesto](https://www.worldcubeassociation.org/persons/2017INIE02) | 42.70 |
-| [Miguel Martínez Montañes](https://www.worldcubeassociation.org/persons/2023MONT04) | 42.07 |
-| [Miguel Ángel González-Herrero García](https://www.worldcubeassociation.org/persons/2016GARC47) | 41.72 |
+| [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | 45.71 |
+| [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 45.52 |
+| [Marco Criado Gómez](https://www.worldcubeassociation.org/persons/2022GOME12) | 43.44 |
+| [Ot Caminals Aleu](https://www.worldcubeassociation.org/persons/2022ALEU01) | 43.33 |
+| [Mikel Pérez Iniesto](https://www.worldcubeassociation.org/persons/2017INIE02) | 42.68 |
+| [Miguel Martínez Montañes](https://www.worldcubeassociation.org/persons/2023MONT04) | 42.04 |
+| [Miguel Ángel González-Herrero García](https://www.worldcubeassociation.org/persons/2016GARC47) | 41.70 |
 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | 41.46 |
-| [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) | 40.79 |
-| [Vidal Perea Cívico](https://www.worldcubeassociation.org/persons/2024CIVI01) | 40.73 |
-| [Marcos Plaza Nocito](https://www.worldcubeassociation.org/persons/2018NOCI01) | 39.91 |
+| [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) | 40.78 |
+| [Vidal Perea Cívico](https://www.worldcubeassociation.org/persons/2024CIVI01) | 40.71 |
+| [Marcos Plaza Nocito](https://www.worldcubeassociation.org/persons/2018NOCI01) | 39.88 |
 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 39.78 |
-| [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) | 39.71 |
+| [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) | 39.69 |
 | [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) | 38.93 |
-| [José Miguel Beguiristain](https://www.worldcubeassociation.org/persons/2019BEGU01) | 38.02 |
-| [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) | 38.00 |
-| [Diego Serrano Martínez](https://www.worldcubeassociation.org/persons/2016MART91) | 37.27 |
-| [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01) | 36.06 |
-| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 36.01 |
-| [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) | 35.54 |
+| [José Miguel Beguiristain](https://www.worldcubeassociation.org/persons/2019BEGU01) | 38.01 |
+| [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) | 37.97 |
+| [Diego Serrano Martínez](https://www.worldcubeassociation.org/persons/2016MART91) | 37.24 |
+| [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01) | 36.03 |
+| [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 35.99 |
+| [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) | 35.45 |
 
 ### 2025
 

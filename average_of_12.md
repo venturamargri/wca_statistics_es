@@ -1,7 +1,7 @@
 ## Average de 12
 
 *Nota: Se consideran 12 intentos oficiales consecutivos. Solo se incluyen competidores del top 200 nacional en single.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -176,13 +176,13 @@
 | 3.09 | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | 3.71, 2.81, 3.14, 3.87, 2.64, 2.84, 2.69, DNF, 2.98, 3.31, 2.87, 2.68 |
 | 3.18 | [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) | 2.72, 5.25, 3.28, 3.90, 2.33, 3.68, 4.16, 1.99, 3.03, 2.70, 2.81, 3.21 |
 | 3.37 | [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) | 2.91, DNF, 3.42, 3.53, 2.93, 3.42, 4.10, 3.53, 2.90, 3.16, 2.78, 3.78 |
-| 3.96 | [Aitor Javier Rubio Pozuelo](https://www.worldcubeassociation.org/persons/2022POZU01) | 3.15, 4.07, 3.12, 5.26, 3.39, 4.00, 4.61, 4.18, 4.52, 3.77, 3.79, 4.08 |
+| 3.83 | [Aitor Javier Rubio Pozuelo](https://www.worldcubeassociation.org/persons/2022POZU01) | 3.04, 3.48, 4.03, 4.01, 3.88, 4.50, 3.35, DNF, 3.50, 4.19, 3.28, 4.12 |
 | 4.13 | [Marcos Caballero Marsilla](https://www.worldcubeassociation.org/persons/2023MARS33) | 4.55, 4.86, 3.06, 3.79, 5.38, 2.88, 4.53, 3.22, 6.50, 4.64, 4.26, 2.97 |
 | 4.20 | [Rodrigo Delgado Martínez](https://www.worldcubeassociation.org/persons/2022MART63) | 4.26, 4.59, 3.45, 3.31, 2.84, 3.76, 7.47, 2.94, DNF, 3.74, 3.16, 5.30 |
 | 4.22 | [Francisco Javier García Góngora](https://www.worldcubeassociation.org/persons/2023GONG04) | 4.81, 4.32, 3.75, 4.02, 3.38, 7.22, 4.05, 3.23, 4.32, 4.31, 5.34, 3.87 |
 | 4.23 | [Lucía González Garcia-Moya](https://www.worldcubeassociation.org/persons/2024GARC06) | 4.93, 3.77, 4.01, 4.23, 4.39, 3.27, 4.28, 3.04, 8.43, 4.48, 4.91, 3.98 |
+| 4.30 | [Miguel Valero Olmo](https://www.worldcubeassociation.org/persons/2023VALE42) | 4.66, 4.10, 5.40, 3.80, 4.37, 4.52, 3.43, 4.32, 3.57, 4.45, 4.43, 4.74 |
 | 4.50 | [Alex Mora](https://www.worldcubeassociation.org/persons/2025MORA11) | 4.02, 3.61, DNF, 4.90, 5.78, 4.56, 4.64, 4.43, 3.67, 3.85, 5.14, 4.01 |
-| 4.52 | [Jaime Calzado Gomez](https://www.worldcubeassociation.org/persons/2018GOME06) | 3.88, 4.01, 4.44, 6.52, 3.42, 7.73, 3.36, 6.45, 4.48, 4.04, 3.81, 4.14 |
 
 ### Skewb
 

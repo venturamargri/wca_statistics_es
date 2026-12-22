@@ -1,7 +1,7 @@
 ## Media de competiciones previas de los delegados según número de delegados
 
 *Nota: Agrupa las competiciones según el número de delegados asignados y muestra aquellas con mayor media de competiciones disputadas por sus delegados hasta esa fecha.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 
 ### 19 Delegates
@@ -118,6 +118,7 @@
 | [Tomelloso Open 2026](https://www.worldcubeassociation.org/competitions/TomellosoOpen2026) | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01), [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 142.50 |
 | [Cayro Toledo Open 2026](https://www.worldcubeassociation.org/competitions/CayroToledoOpen2026) | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18), [Rocío Fernández Usero](https://www.worldcubeassociation.org/persons/2014USER01) | 133.00 |
 | [Cehegín Mental Breakdown 2025](https://www.worldcubeassociation.org/competitions/CeheginMentalBreakdown2025) | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01), [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 126.50 |
+| [Madrid Chess Open 2026](https://www.worldcubeassociation.org/competitions/MadridChessOpen2026) | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08), [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 126.50 |
 | [Poniente Almeriense Open 2026](https://www.worldcubeassociation.org/competitions/PonienteAlmerienseOpen2026) | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01), [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 126.00 |
 | [Guadix Open 2026](https://www.worldcubeassociation.org/competitions/GuadixOpen2026) | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01), [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 125.00 |
 | [Big Cubes Madrid 2026](https://www.worldcubeassociation.org/competitions/BigCubesMadrid2026) | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08), [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 121.50 |
@@ -132,7 +133,6 @@
 | [Tarraco Open 2025](https://www.worldcubeassociation.org/competitions/TarracoOpen2025) | [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01), [Anthony Brooks](https://www.worldcubeassociation.org/persons/2008SEAR01) | 110.50 |
 | [Mairena Open 2026](https://www.worldcubeassociation.org/competitions/MairenaOpen2026) | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01), [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 109.50 |
 | [Durango Open 2026](https://www.worldcubeassociation.org/competitions/DurangoOpen2026) | [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01), [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 108.00 |
-| [Ocaña BotijOpen 2026](https://www.worldcubeassociation.org/competitions/OcanaBotijOpen2026) | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01), [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 107.00 |
 
 ### 1 Delegate
 

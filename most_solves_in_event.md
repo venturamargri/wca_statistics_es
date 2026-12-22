@@ -1,7 +1,7 @@
 ## Más resoluciones en una categoría
 
 *Nota: Cuenta resoluciones completadas (sin DNF). Los intentos incluyen válidas y DNF (DNS excluidos).*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -159,10 +159,10 @@
 | Persona | Válidas | Intentos |
 | :--- | ---: | ---: |
 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | **463** | 767 |
-| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | **390** | 574 |
+| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | **393** | 579 |
 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | **334** | 502 |
 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | **280** | 501 |
-| [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | **258** | 482 |
+| [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | **262** | 487 |
 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) | **237** | 493 |
 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | **236** | 309 |
 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | **198** | 571 |
@@ -234,9 +234,9 @@
 | Persona | Válidas | Intentos |
 | :--- | ---: | ---: |
 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | **702** | 702 |
-| [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | **642** | 645 |
+| [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | **647** | 650 |
 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | **613** | 619 |
-| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | **558** | 560 |
+| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | **563** | 565 |
 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | **509** | 516 |
 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | **492** | 497 |
 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | **465** | 470 |
@@ -290,19 +290,19 @@
 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | **494** | 540 |
 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | **494** | 562 |
 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | **478** | 526 |
-| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | **467** | 516 |
+| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | **475** | 526 |
+| [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | **469** | 527 |
 | [Pau Vela García](https://www.worldcubeassociation.org/persons/2009GARC04) | **464** | 525 |
-| [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | **460** | 517 |
-| [Francisco Montañés Barbudo](https://www.worldcubeassociation.org/persons/2014BARB07) | **422** | 469 |
+| [Francisco Montañés Barbudo](https://www.worldcubeassociation.org/persons/2014BARB07) | **430** | 479 |
 | [Blanca Hidalgo Domingo](https://www.worldcubeassociation.org/persons/2022DOMI02) | **419** | 465 |
 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | **397** | 448 |
+| [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) | **386** | 436 |
 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | **377** | 420 |
-| [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) | **374** | 421 |
+| [Aitor Javier Rubio Pozuelo](https://www.worldcubeassociation.org/persons/2022POZU01) | **374** | 410 |
 | [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) | **366** | 397 |
 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | **364** | 390 |
 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | **362** | 404 |
-| [Aitor Javier Rubio Pozuelo](https://www.worldcubeassociation.org/persons/2022POZU01) | **361** | 395 |
-| [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | **332** | 375 |
+| [Raúl Serrano Martínez](https://www.worldcubeassociation.org/persons/2017MART16) | **344** | 397 |
 
 ### Skewb
 
@@ -358,13 +358,13 @@
 
 | Persona | Válidas | Intentos |
 | :--- | ---: | ---: |
-| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | **86** | 156 |
+| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | **88** | 159 |
 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | **63** | 170 |
 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | **48** | 121 |
 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) | **36** | 165 |
 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | **33** | 81 |
 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | **30** | 73 |
-| [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | **18** | 61 |
+| [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | **19** | 64 |
 | [Javier Hernandez Requena](https://www.worldcubeassociation.org/persons/2012REQU01) | **17** | 42 |
 | [Diego Millán Otón](https://www.worldcubeassociation.org/persons/2012OTAN01) | **17** | 47 |
 | [Ot Caminals Aleu](https://www.worldcubeassociation.org/persons/2022ALEU01) | **16** | 38 |
@@ -377,7 +377,7 @@
 | [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) | **9** | 78 |
 | [Rodrigo Pueblas Núñez](https://www.worldcubeassociation.org/persons/2014NUNE05) | **8** | 55 |
 | [David Ruscalleda Gómez](https://www.worldcubeassociation.org/persons/2013GOME02) | **7** | 29 |
-| [Jorge Rodón Leiva](https://www.worldcubeassociation.org/persons/2018LEIV03) | **7** | 33 |
+| [Muxi Yan](https://www.worldcubeassociation.org/persons/2022YANM02) | **7** | 35 |
 
 ### 5x5x5 Blindfolded
 

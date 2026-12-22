@@ -1,7 +1,7 @@
 ## Average de 25
 
 *Nota: Se consideran 25 intentos oficiales consecutivos. Solo se incluyen competidores del top 200 nacional en single.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -171,11 +171,11 @@
 | 3.75 | [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) | 3.42, 3.53, 2.93, 3.42, 4.10, 3.53, 2.90, 3.16, 2.78, 3.78, 3.38, DNF, 5.80, 2.93, 3.89, 3.16, 4.55, 3.13, 3.07, 4.39, 3.45, 3.37, DNF, 4.24, 5.48 |
 | 4.09 | [Aitor Javier Rubio Pozuelo](https://www.worldcubeassociation.org/persons/2022POZU01) | 3.15, 4.07, 3.12, 5.26, 3.39, 4.00, 4.61, 4.18, 4.52, 3.77, 3.79, 4.08, 7.14, 3.10, 4.05, 4.12, 3.41, 4.90, 4.17, 3.87, 5.48, 4.97, 4.36, 3.44, 3.85 |
 | 4.41 | [Rodrigo Delgado Martínez](https://www.worldcubeassociation.org/persons/2022MART63) | 4.44, 4.11, 3.77, 3.09, 4.34, DNF, 3.78, 4.39, 3.80, 5.88, 3.44, 5.77, 6.46, 4.76, 3.20, 3.69, 4.07, 4.44, 5.69, 5.03, DNF, 3.82, 3.34, 3.44, 4.06 |
+| 4.60 | [Miguel Valero Olmo](https://www.worldcubeassociation.org/persons/2023VALE42) | DNF, 4.46, 4.72, 5.52, 4.66, 4.10, 5.40, 3.80, 4.37, 4.52, 3.43, 4.32, 3.57, 4.45, 4.43, 4.74, 4.95, 5.57, 4.34, 4.74, 4.16, 4.95, 7.71, 4.13, 4.24 |
 | 4.61 | [Francisco Javier García Góngora](https://www.worldcubeassociation.org/persons/2023GONG04) | 7.11, 3.33, 4.01, 4.18, 4.82, 5.56, 6.80, DNF, 4.81, 4.32, 3.75, 4.02, 3.38, 7.22, 4.05, 3.23, 4.32, 4.31, 5.34, 3.87, 5.21, 5.71, 4.24, 3.20, 3.70 |
 | 4.61 | [Marcos Caballero Marsilla](https://www.worldcubeassociation.org/persons/2023MARS33) | 4.67, DNF, 5.01, 3.81, 6.64, 3.84, 3.52, 5.43, DNF, 5.01, 4.55, 4.86, 3.06, 3.79, 5.38, 2.88, 4.53, 3.22, 6.50, 4.64, 4.26, 2.97, 4.88, 6.26, 2.91 |
 | 4.74 | [Jaime Calzado Gomez](https://www.worldcubeassociation.org/persons/2018GOME06) | 4.62, 4.91, 4.88, 3.51, 4.22, 3.90, 7.17, 5.16, 4.94, 6.19, 4.67, 6.07, 4.30, 4.50, 5.01, 4.62, 5.00, 4.45, DNF, 4.58, 4.44, 4.17, 5.21, 3.79, 3.39 |
 | 4.75 | [Alex Mora](https://www.worldcubeassociation.org/persons/2025MORA11) | 5.54, 4.02, 3.61, DNF, 4.90, 5.78, 4.56, 4.64, 4.43, 3.67, 3.85, 5.14, 4.01, 4.94, 6.42, 9.29, 4.60, 4.40, 6.17, 4.73, 3.14, 3.45, 5.88, 4.48, 3.91 |
-| 4.88 | [Blanca Hidalgo Domingo](https://www.worldcubeassociation.org/persons/2022DOMI02) | 4.00, 6.76, 4.75, 5.19, 4.96, 4.89, 3.84, DNF, 4.12, 5.36, 4.72, 4.12, DNF, 4.20, 4.98, 4.95, 4.17, 4.75, 8.50, 4.54, 5.26, 4.32, 3.99, 4.02, 3.60 |
 
 ### Skewb
 

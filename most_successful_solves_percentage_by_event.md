@@ -1,7 +1,7 @@
 ## Mayor % de resoluciones válidas en cada categoría
 
 *Nota: Intentos individuales válidos frente al total (excluyendo DNS). Mínimo 10 intentos.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -160,7 +160,7 @@
 | ---: | ---: | ---: | :--- |
 | 76.38% | 236 | 309 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) |
 | 76.14% | 67 | 88 | [Ángel de Jaén Gotarredona](https://www.worldcubeassociation.org/persons/2007GOTA01) |
-| 67.94% | 390 | 574 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) |
+| 67.88% | 393 | 579 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) |
 | 66.53% | 334 | 502 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) |
 | 60.37% | 463 | 767 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
 | 60.27% | 135 | 224 | [Artur Miralles Hernàndez](https://www.worldcubeassociation.org/persons/2015HERN17) |
@@ -170,7 +170,7 @@
 | 56.73% | 97 | 171 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) |
 | 56.14% | 32 | 57 | [Blai Solernou Lòpez](https://www.worldcubeassociation.org/persons/2012LAPE01) |
 | 55.89% | 280 | 501 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) |
-| 53.53% | 258 | 482 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |
+| 53.80% | 262 | 487 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |
 | 52.94% | 9 | 17 | [Alejandro Martín López](https://www.worldcubeassociation.org/persons/2019LOPE30) |
 | 52.78% | 19 | 36 | [Diego Sanz Fernández-Regatillo](https://www.worldcubeassociation.org/persons/2025FERN42) |
 | 52.17% | 12 | 23 | [Javier Santos](https://www.worldcubeassociation.org/persons/2006SANT01) |
@@ -235,18 +235,18 @@
 | ---: | ---: | ---: | :--- |
 | 100.00% | 702 | 702 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) |
 | 100.00% | 380 | 380 | [Mar Gallego Vicente](https://www.worldcubeassociation.org/persons/2013VICE01) |
-| 100.00% | 291 | 291 | [Mikel Pérez Iniesto](https://www.worldcubeassociation.org/persons/2017INIE02) |
-| 100.00% | 265 | 265 | [Jorge Rodón Leiva](https://www.worldcubeassociation.org/persons/2018LEIV03) |
+| 100.00% | 296 | 296 | [Mikel Pérez Iniesto](https://www.worldcubeassociation.org/persons/2017INIE02) |
+| 100.00% | 270 | 270 | [Jorge Rodón Leiva](https://www.worldcubeassociation.org/persons/2018LEIV03) |
 | 100.00% | 239 | 239 | [Germán García Molina](https://www.worldcubeassociation.org/persons/2023MOLI01) |
 | 100.00% | 205 | 205 | [Elies Qin Lloret Garcia](https://www.worldcubeassociation.org/persons/2019GARC35) |
+| 100.00% | 196 | 196 | [Hugo Barjollo Morales](https://www.worldcubeassociation.org/persons/2024MORA08) |
 | 100.00% | 192 | 192 | [José Miguel Beguiristain](https://www.worldcubeassociation.org/persons/2019BEGU01) |
-| 100.00% | 191 | 191 | [Hugo Barjollo Morales](https://www.worldcubeassociation.org/persons/2024MORA08) |
-| 100.00% | 184 | 184 | [Joel Santamaría Arriola](https://www.worldcubeassociation.org/persons/2022ARRI02) |
+| 100.00% | 189 | 189 | [Joel Santamaría Arriola](https://www.worldcubeassociation.org/persons/2022ARRI02) |
 | 100.00% | 177 | 177 | [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) |
 | 100.00% | 150 | 150 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) |
 | 100.00% | 145 | 145 | [Daniele Vanoli Hernández](https://www.worldcubeassociation.org/persons/2016HERN05) |
+| 100.00% | 141 | 141 | [Eduardo Lucas Muñoz de Lucas](https://www.worldcubeassociation.org/persons/2022LUCA04) |
 | 100.00% | 139 | 139 | [Arabel•la Puig Villacorta](https://www.worldcubeassociation.org/persons/2023VILL48) |
-| 100.00% | 136 | 136 | [Eduardo Lucas Muñoz de Lucas](https://www.worldcubeassociation.org/persons/2022LUCA04) |
 | 100.00% | 136 | 136 | [Leonardo Jiménez Arias](https://www.worldcubeassociation.org/persons/2023ARIA06) |
 | 100.00% | 127 | 127 | [Marc Serra Torres](https://www.worldcubeassociation.org/persons/2019TORR29) |
 | 100.00% | 122 | 122 | [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01) |
@@ -358,7 +358,7 @@
 
 | % | Válidas | Total | Persona |
 | ---: | ---: | ---: | :--- |
-| 55.13% | 86 | 156 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) |
+| 55.35% | 88 | 159 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) |
 | 55.00% | 11 | 20 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) |
 | 50.00% | 5 | 10 | [Blai Solernou Lòpez](https://www.worldcubeassociation.org/persons/2012LAPE01) |
 | 47.62% | 10 | 21 | [Artur Miralles Hernàndez](https://www.worldcubeassociation.org/persons/2015HERN17) |
@@ -371,7 +371,7 @@
 | 36.36% | 4 | 11 | [Iván García Vidal](https://www.worldcubeassociation.org/persons/2022VIDA02) |
 | 36.17% | 17 | 47 | [Diego Millán Otón](https://www.worldcubeassociation.org/persons/2012OTAN01) |
 | 31.58% | 6 | 19 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) |
-| 29.51% | 18 | 61 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |
+| 29.69% | 19 | 64 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |
 | 28.57% | 4 | 14 | [Sergio Bodega Herráiz](https://www.worldcubeassociation.org/persons/2014HERR08) |
 | 24.14% | 7 | 29 | [David Ruscalleda Gómez](https://www.worldcubeassociation.org/persons/2013GOME02) |
 | 23.08% | 12 | 52 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) |

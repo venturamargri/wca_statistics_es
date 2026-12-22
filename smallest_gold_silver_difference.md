@@ -1,7 +1,7 @@
 ## Menor diferencia entre el oro y la plata
 
 *Nota: Finales en cualquier competición donde el 1.º y el 2.º puesto fueron conseguidos por competidores españoles. Incluye empates exactos (0.00) resueltos por single o empatados en el 1.º puesto.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -224,10 +224,10 @@
 | 16.95 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | 2:29.93 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 2:46.88 | [Martorell Open 2023](https://www.worldcubeassociation.org/competitions/MartorellOpen2023/results/all#e444bf_f) |
 | 17.09 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | 4:09.42 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 4:26.51 | [Parla Open 2022](https://www.worldcubeassociation.org/competitions/ParlaOpen2022/results/all#e444bf_f) |
 | 27.00 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 10:23.00 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 10:50.00 | [Aldeílla Mental Breakdown 2022](https://www.worldcubeassociation.org/competitions/AldeillaMentalBreakdown2022/results/all#e444bf_f) |
+| 38.00 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 10:49.00 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 11:27.00 | [Madrid Chess Open 2026](https://www.worldcubeassociation.org/competitions/MadridChessOpen2026/results/all#e444bf_f) |
 | 39.16 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 7:08.10 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 7:47.26 | [Sum of Ranks Granada 2023](https://www.worldcubeassociation.org/competitions/SumofRanksGranada2023/results/all#e444bf_f) |
 | 40.10 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | 2:38.84 | [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) | 3:18.94 | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025/results/all#e444bf_f) |
 | 46.47 | [Rodrigo Pueblas Núñez](https://www.worldcubeassociation.org/persons/2014NUNE05) | 6:53.00 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | 7:39.47 | [Spanish Championship 2016](https://www.worldcubeassociation.org/competitions/SpanishChampionship2016/results/all#e444bf_f) |
-| 55.33 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | 2:34.31 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 3:29.64 | [Lazarillo Open 2023](https://www.worldcubeassociation.org/competitions/LazarilloOpen2023/results/all#e444bf_f) |
 
 ### 5x5x5 Blindfolded
 

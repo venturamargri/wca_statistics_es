@@ -1,7 +1,7 @@
 ## Cuota media de inscripción por provincia
 
 *Nota: Provincia o ciudad autónoma calculada a partir de las coordenadas de la competición (50 provincias y 2 ciudades autónomas). Solo se incluyen competiciones en EUR.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 
 ### 2026
@@ -34,7 +34,7 @@
 | Valencia | 12.50 € | 5 |
 | Lugo | 12.00 € | 1 |
 | Pontevedra | 12.00 € | 2 |
-| Madrid | 11.85 € | 20 |
+| Madrid | 11.76 € | 21 |
 | Navarra | 11.67 € | 6 |
 | Huelva | 10.00 € | 1 |
 | Palencia | 10.00 € | 1 |

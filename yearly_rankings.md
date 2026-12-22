@@ -1,7 +1,7 @@
 ## Rankings anuales
 
 *Nota: Incluye únicamente resultados del año en curso.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 
 ### 3x3x3 Cube - Single
@@ -224,7 +224,7 @@
 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | **20** | [FMC Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/FMCSpanishChampionship2026) | 24, 20, 27 |
 | [Roberto Lloréns Dueñas](https://www.worldcubeassociation.org/persons/2024DUEN04) | **24** | [Begastri Open 2026](https://www.worldcubeassociation.org/competitions/BegastriOpen2026) | 40, 32, 24 |
 | [Javier Cabezuelo Sánchez](https://www.worldcubeassociation.org/persons/2007SANC01) | **25** | [Europe FMC Friends Winter 2026](https://www.worldcubeassociation.org/competitions/EuropeFMCFriendsWinter2026) | 25, DNF, 30 |
-| [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) | **25** | [Begastri Open 2026](https://www.worldcubeassociation.org/competitions/BegastriOpen2026) | 33, 35, 25 |
+| [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) | **25** | [FMC Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/FMCSpanishChampionship2026) | 30, 34, 25 |
 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | **26** | [Europe FMC Friends Winter 2026](https://www.worldcubeassociation.org/competitions/EuropeFMCFriendsWinter2026) | 28, 34, 26 |
 | [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | **26** | [FMC Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/FMCSpanishChampionship2026) | 35, 37, 26 |
 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | **27** | [FMC Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/FMCSpanishChampionship2026) | 27, 34, 34 |
@@ -284,8 +284,8 @@
 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | **32.57** | [Madrid Norte Open 2026](https://www.worldcubeassociation.org/competitions/MadridNorteOpen2026) | 39.79, 42.88, 34.74, 36.18, 32.57 |
 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | **32.70** | [Nexta Andorra Championship 2026](https://www.worldcubeassociation.org/competitions/NextaAndorraChampionship2026) | 42.61, 32.70, 37.17, 36.33, 41.42 |
 | [Diego Garcia Pino](https://www.worldcubeassociation.org/persons/2022PINO01) | **36.52** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026) | 44.91, 41.17, 43.92, 36.52, 46.41 |
+| [Hugo Barjollo Morales](https://www.worldcubeassociation.org/persons/2024MORA08) | **39.92** | [Madrid Chess Open 2026](https://www.worldcubeassociation.org/competitions/MadridChessOpen2026) | 47.34, 45.10, 57.00, 55.11, 39.92 |
 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | **40.81** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026) | 40.81, 52.33, 51.54, 57.00, 1:01.47 |
-| [Hugo Barjollo Morales](https://www.worldcubeassociation.org/persons/2024MORA08) | **41.09** | [Mejorada Open 2026](https://www.worldcubeassociation.org/competitions/MejoradaOpen2026) | 44.73, 48.91, 51.19, 41.09, 44.73 |
 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | **42.30** | [Gasteiz Open 2026](https://www.worldcubeassociation.org/competitions/GasteizOpen2026) | 44.31, 50.92, 42.30, 55.79, 56.21 |
 | [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) | **42.73** | [French Championship 2026](https://www.worldcubeassociation.org/competitions/FrenchChampionship2026) | 45.76, 46.70, 50.03, 46.24, 42.73 |
 
@@ -325,7 +325,7 @@
 | :--- | ---: | :--- | :--- |
 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | **1.30** | [Gasteiz Open 2026](https://www.worldcubeassociation.org/competitions/GasteizOpen2026) | 1.36, 0.98, 1.13, 2.63, 1.40 |
 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | **1.66** | [Couffoul'Events 2026](https://www.worldcubeassociation.org/competitions/CouffoulEvents2026) | 1.64, 1.03, 1.84, 1.73, 1.62 |
-| [Asier Prieto Manzarraga](https://www.worldcubeassociation.org/persons/2023MANZ03) | **1.81** | [Barakaldo Miniopen ABK 2026](https://www.worldcubeassociation.org/competitions/BarakaldoMiniopenABK2026) | 3.17, 1.92, 1.44, 1.77, 1.74 |
+| [Asier Prieto Manzarraga](https://www.worldcubeassociation.org/persons/2023MANZ03) | **1.81** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026) | 1.69, 3.64, 1.93, 1.81, 1.61 |
 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | **1.91** | [Granada Open 2026](https://www.worldcubeassociation.org/competitions/GranadaOpen2026) | 2.19, 1.64, 3.27, 1.79, 1.76 |
 | [Oriol Mas Alarcón](https://www.worldcubeassociation.org/persons/2023ALAR04) | **2.03** | [Santpedor Open 2026](https://www.worldcubeassociation.org/competitions/SantpedorOpen2026) | 1.65, 2.46, 1.68, 4.48, 1.96 |
 | [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) | **2.03** | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026) | 1.16, 1.61, 2.11, 2.37, 2.82 |
@@ -353,16 +353,16 @@
 
 | Persona | Resultado | Competición | Detalles |
 | :--- | ---: | :--- | :--- |
+| [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | **2.81** | [Madrid Chess Open 2026](https://www.worldcubeassociation.org/competitions/MadridChessOpen2026) | 2.92, 2.60, 3.26, 2.20, 2.90 |
 | [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) | **2.85** | [Móstoles Open 2026](https://www.worldcubeassociation.org/competitions/MostolesOpen2026) | 2.30, 3.02, 2.63, DNF, 2.91 |
 | [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) | **2.85** | [Cervantes Cubea Alcalá 2026](https://www.worldcubeassociation.org/competitions/CervantesCubeaAlcala2026) | 4.16, 1.99, 3.03, 2.70, 2.81 |
-| [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | **2.92** | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026) | 3.31, 2.82, 2.54, 3.69, 2.62 |
 | [Rodrigo Delgado Martínez](https://www.worldcubeassociation.org/persons/2022MART63) | **3.34** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026) | 3.31, 2.84, 3.76, 7.47, 2.94 |
 | [Aitor Javier Rubio Pozuelo](https://www.worldcubeassociation.org/persons/2022POZU01) | **3.40** | [Arganda Open 2026](https://www.worldcubeassociation.org/competitions/ArgandaOpen2026) | 4.73, 3.34, 2.78, 3.12, 3.74 |
 | [Marcos Caballero Marsilla](https://www.worldcubeassociation.org/persons/2023MARS33) | **3.75** | [Granada Open 2026](https://www.worldcubeassociation.org/competitions/GranadaOpen2026) | 9.98, 3.26, 4.28, 3.12, 3.71 |
+| [Hugo Barjollo Morales](https://www.worldcubeassociation.org/persons/2024MORA08) | **3.89** | [Madrid Chess Open 2026](https://www.worldcubeassociation.org/competitions/MadridChessOpen2026) | 3.50, 3.38, 5.37, 4.06, 4.11 |
 | [Lucía González Garcia-Moya](https://www.worldcubeassociation.org/persons/2024GARC06) | **3.93** | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026) | 4.23, 4.39, 3.27, 4.28, 3.04 |
 | [Francisco Javier García Góngora](https://www.worldcubeassociation.org/persons/2023GONG04) | **3.94** | [Chiclana Open 2026](https://www.worldcubeassociation.org/competitions/ChiclanaOpen2026) | 3.75, 4.02, 3.38, 7.22, 4.05 |
-| [Alex Mora](https://www.worldcubeassociation.org/persons/2025MORA11) | **4.19** | [Torrent: La Torre Open 2026](https://www.worldcubeassociation.org/competitions/TorrentLaTorreOpen2026) | 4.40, 6.17, 4.73, 3.14, 3.45 |
-| [Aleix Foguet](https://www.worldcubeassociation.org/persons/2023FOGU01) | **4.20** | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026) | 4.94, 3.33, 2.98, DNF, 4.32 |
+| [Miguel Valero Olmo](https://www.worldcubeassociation.org/persons/2023VALE42) | **4.11** | [Madrid Chess Open 2026](https://www.worldcubeassociation.org/competitions/MadridChessOpen2026) | 3.43, 4.32, 3.57, 4.45, 4.43 |
 
 ### Skewb - Single
 

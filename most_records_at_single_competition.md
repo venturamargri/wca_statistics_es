@@ -1,6 +1,6 @@
 ## Más récords en una misma competición
 
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 
 ### Mundial
@@ -9,7 +9,6 @@
 | ---: | :--- | :--- |
 | 1 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | [World Championship 2011](https://www.worldcubeassociation.org/competitions/WC2011/results/by_person#2009TIRA01) |
 | 1 | [Javier París](https://www.worldcubeassociation.org/persons/2005PARI01) | [Murcia Open 2008](https://www.worldcubeassociation.org/competitions/MurciaOpen2008/results/by_person#2005PARI01) |
-| 0 | [Rodrigo Pueblas Núñez](https://www.worldcubeassociation.org/persons/2014NUNE05) | [Arnold Classic Rubik 2015](https://www.worldcubeassociation.org/competitions/ArnoldClassicRubik2015/results/by_person#2014NUNE05) |
 | 0 | [Rodrigo Pueblas Núñez](https://www.worldcubeassociation.org/persons/2014NUNE05) | [Cubéate Weekend 2016](https://www.worldcubeassociation.org/competitions/CubeateWeekend2016/results/by_person#2014NUNE05) |
 | 0 | [Rodrigo Pueblas Núñez](https://www.worldcubeassociation.org/persons/2014NUNE05) | [Archena Open 2016](https://www.worldcubeassociation.org/competitions/ArchenaOpen2016/results/by_person#2014NUNE05) |
 | 0 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | [Spanish Championship 2015](https://www.worldcubeassociation.org/competitions/SpanishChampionship2015/results/by_person#2014PARR02) |
@@ -26,7 +25,7 @@
 | 0 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | [Iruña Open 2017](https://www.worldcubeassociation.org/competitions/IrunaOpen2017/results/by_person#2014PARR02) |
 | 0 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | [Murcia 10th Anniversary 2017](https://www.worldcubeassociation.org/competitions/Murcia10thAnniversary2017/results/by_person#2014PARR02) |
 | 0 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | [El Escorial 2017](https://www.worldcubeassociation.org/competitions/ElEscorialOpen2017/results/by_person#2014PARR02) |
-| 0 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | [Minyons de Terrassa Open 2015](https://www.worldcubeassociation.org/competitions/MinyonsdeTerrassaOpen2015/results/by_person#2011SANC02) |
+| 0 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | [World Championship 2017](https://www.worldcubeassociation.org/competitions/WC2017/results/by_person#2014PARR02) |
 | 0 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | [Tio Pep Cubea 2023](https://www.worldcubeassociation.org/competitions/TioPepCubea2023/results/by_person#2014LOPE04) |
 | 0 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | [ZGZ Open 2023](https://www.worldcubeassociation.org/competitions/ZGZOpen2023/results/by_person#2014LOPE04) |
 | 0 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | [Spanish Championship 2023](https://www.worldcubeassociation.org/competitions/SpanishChampionship2023/results/by_person#2014LOPE04) |
@@ -44,8 +43,8 @@
 | 0 | [Julio Perugorria Lorente](https://www.worldcubeassociation.org/persons/2014LORE02) | [World Championship 2017](https://www.worldcubeassociation.org/competitions/WC2017/results/by_person#2014LORE02) |
 | 0 | [Julio Perugorria Lorente](https://www.worldcubeassociation.org/persons/2014LORE02) | [Fuenlabrada Open 2017](https://www.worldcubeassociation.org/competitions/FuenlabradaOpen2017/results/by_person#2014LORE02) |
 | 0 | [Julio Perugorria Lorente](https://www.worldcubeassociation.org/persons/2014LORE02) | [Spain 2018](https://www.worldcubeassociation.org/competitions/Spain2018/results/by_person#2014LORE02) |
-| 0 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | [World Championship 2017](https://www.worldcubeassociation.org/competitions/WC2017/results/by_person#2014PARR02) |
-| 0 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | [Cerbuna Open 2016](https://www.worldcubeassociation.org/competitions/CerbunaOpen2016/results/by_person#2015ANTO04) |
+| 0 | [Rodrigo Pueblas Núñez](https://www.worldcubeassociation.org/persons/2014NUNE05) | [Arnold Classic Rubik 2015](https://www.worldcubeassociation.org/competitions/ArnoldClassicRubik2015/results/by_person#2014NUNE05) |
+| 0 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | [Italian Open 2017](https://www.worldcubeassociation.org/competitions/ItalianOpen2017/results/by_person#2014PARR02) |
 | 0 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | [Madrid Open 2017](https://www.worldcubeassociation.org/competitions/MadridOpen2017/results/by_person#2015ANTO04) |
 | 0 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | [CVDB Open 2017](https://www.worldcubeassociation.org/competitions/CVDBOpen2017/results/by_person#2015ANTO04) |
 | 0 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | [World Championship 2017](https://www.worldcubeassociation.org/competitions/WC2017/results/by_person#2015ANTO04) |
@@ -63,7 +62,7 @@
 | 0 | [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | [Spanish Championship 2022](https://www.worldcubeassociation.org/competitions/SpanishChampionship2022/results/by_person#2015GONZ08) |
 | 0 | [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | [Madrid Norte Open 2025](https://www.worldcubeassociation.org/competitions/MadridNorteOpen2025/results/by_person#2015GONZ08) |
 | 0 | [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | [Granollers Open 2026](https://www.worldcubeassociation.org/competitions/GranollersOpen2026/results/by_person#2015GONZ08) |
-| 0 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | [Italian Open 2017](https://www.worldcubeassociation.org/competitions/ItalianOpen2017/results/by_person#2014PARR02) |
+| 0 | [Ibai Tobar Argaiz](https://www.worldcubeassociation.org/persons/2018ARGA01) | [Bilbao Open 2023](https://www.worldcubeassociation.org/competitions/BilbaoOpen2023/results/by_person#2018ARGA01) |
 | 0 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | [Andorra 2017](https://www.worldcubeassociation.org/competitions/Andorra2017/results/by_person#2014PARR02) |
 | 0 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | [Italian Championship 2017](https://www.worldcubeassociation.org/competitions/ItalianChampionship2017/results/by_person#2014PARR02) |
 | 0 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | [Iruña Open 2018](https://www.worldcubeassociation.org/competitions/IrunaOpen2018/results/by_person#2014PARR02) |
@@ -81,6 +80,8 @@
 | 0 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | [Parla Open 2023](https://www.worldcubeassociation.org/competitions/ParlaOpen2023/results/by_person#2014PARR02) |
 | 0 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | [El Escorial Open 2016](https://www.worldcubeassociation.org/competitions/ElEscorialOpen2016/results/by_person#2015ANTO04) |
 | 0 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | [Spanish Championship 2016](https://www.worldcubeassociation.org/competitions/SpanishChampionship2016/results/by_person#2015ANTO04) |
+| 0 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | [Cerbuna Open 2016](https://www.worldcubeassociation.org/competitions/CerbunaOpen2016/results/by_person#2015ANTO04) |
+| 0 | [Ernesto Fernández Regueira](https://www.worldcubeassociation.org/persons/2004FERN01) | [World Championship 2007](https://www.worldcubeassociation.org/competitions/WC2007/results/by_person#2004FERN01) |
 | 0 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | [WCA European Championship 2022](https://www.worldcubeassociation.org/competitions/Euro2022/results/by_person#2012GONZ10) |
 | 0 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | [Spanish Championship 2022](https://www.worldcubeassociation.org/competitions/SpanishChampionship2022/results/by_person#2012GONZ10) |
 | 0 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | [Arrigorriaga Side Events 2023](https://www.worldcubeassociation.org/competitions/ArrigorriagaSideEvents2023/results/by_person#2012GONZ10) |
@@ -153,8 +154,6 @@
 | 0 | [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) | [Basauri Open 2018](https://www.worldcubeassociation.org/competitions/BasauriOpen2018/results/by_person#2014IRIA01) |
 | 0 | [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) | [Euskadi Open Portugalete 2019](https://www.worldcubeassociation.org/competitions/EuskadiOpenPortugalete2019/results/by_person#2014IRIA01) |
 | 0 | [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) | [Jesuitinas Txantrea Open 2022](https://www.worldcubeassociation.org/competitions/JesuitinasTxantreaOpen2022/results/by_person#2014IRIA01) |
-| 0 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | [Spanish Championship 2022](https://www.worldcubeassociation.org/competitions/SpanishChampionship2022/results/by_person#2015SALO01) |
-| 0 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | [WCA European Championship 2024](https://www.worldcubeassociation.org/competitions/Euro2024/results/by_person#2021SAMP01) |
 | 0 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | [Couffoul'Events 2024](https://www.worldcubeassociation.org/competitions/CouffoulEvents2024/results/by_person#2021SAMP01) |
 | 0 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | [Lleida Open 2024](https://www.worldcubeassociation.org/competitions/LleidaOpen2024/results/by_person#2021SAMP01) |
 | 0 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | [Andorran Championship 2024](https://www.worldcubeassociation.org/competitions/AndorranChampionship2024/results/by_person#2021SAMP01) |
@@ -172,7 +171,7 @@
 | 0 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | [Gasteiz Open 2026](https://www.worldcubeassociation.org/competitions/GasteizOpen2026/results/by_person#2022LARR02) |
 | 0 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | [Esprit Cube Labenne 2026](https://www.worldcubeassociation.org/competitions/EspritCubeLabenne2026/results/by_person#2022LARR02) |
 | 0 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | [Baztan Side Events 2023](https://www.worldcubeassociation.org/competitions/BaztanSideEvents2023/results/by_person#2023LOPE09) |
-| 0 | [Ibai Tobar Argaiz](https://www.worldcubeassociation.org/persons/2018ARGA01) | [Bilbao Open 2023](https://www.worldcubeassociation.org/competitions/BilbaoOpen2023/results/by_person#2018ARGA01) |
+| 0 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | [Parla Open 2024](https://www.worldcubeassociation.org/competitions/ParlaOpen2024/results/by_person#2023LOPE09) |
 | 0 | [Ibai Tobar Argaiz](https://www.worldcubeassociation.org/persons/2018ARGA01) | [Amore Open 2024](https://www.worldcubeassociation.org/competitions/AmoreOpen2024/results/by_person#2018ARGA01) |
 | 0 | [Héctor Haro Guerrero](https://www.worldcubeassociation.org/persons/2018GUER09) | [Bilbao Open 2019](https://www.worldcubeassociation.org/competitions/BilbaoOpen2019/results/by_person#2018GUER09) |
 | 0 | [Álvaro González Vizuete](https://www.worldcubeassociation.org/persons/2018VIZU01) | [Ruta Cubera: Tenerife Open 2025](https://www.worldcubeassociation.org/competitions/RutaCuberaTenerifeOpen2025/results/by_person#2018VIZU01) |
@@ -190,6 +189,7 @@
 | 0 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | [CubingVic 2024](https://www.worldcubeassociation.org/competitions/CubingVic2024/results/by_person#2021SAMP01) |
 | 0 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | [Vilafranca Open 2024](https://www.worldcubeassociation.org/competitions/VilafrancaOpen2024/results/by_person#2021SAMP01) |
 | 0 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | [Santpedor Open 2024](https://www.worldcubeassociation.org/competitions/SantpedorOpen2024/results/by_person#2021SAMP01) |
+| 0 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | [WCA European Championship 2024](https://www.worldcubeassociation.org/competitions/Euro2024/results/by_person#2021SAMP01) |
 | 0 | [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) | [Móstoles Open 2026](https://www.worldcubeassociation.org/competitions/MostolesOpen2026/results/by_person#2023MEZA02) |
 | 0 | [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | [Tercer Aldeilla 2024](https://www.worldcubeassociation.org/competitions/TercerAldeilla2024/results/by_person#2023VELA19) |
 | 0 | [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | [Cuarto Aldeilla Open 2024](https://www.worldcubeassociation.org/competitions/CuartoAldeillaOpen2024/results/by_person#2023VELA19) |
@@ -208,7 +208,6 @@
 | 0 | [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) | [Lugo Open 2026](https://www.worldcubeassociation.org/competitions/LugoOpen2026/results/by_person#2023FERN54) |
 | 0 | [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) | [Cervantes Cubea Alcalá 2026](https://www.worldcubeassociation.org/competitions/CervantesCubeaAlcala2026/results/by_person#2023FERN54) |
 | 0 | [Mikel Manterola Zarraga](https://www.worldcubeassociation.org/persons/2024ZARR01) | [Bilbao Open 2026](https://www.worldcubeassociation.org/competitions/BilbaoOpen2026/results/by_person#2024ZARR01) |
-| 0 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | [Parla Open 2024](https://www.worldcubeassociation.org/competitions/ParlaOpen2024/results/by_person#2023LOPE09) |
 | 0 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | [Warm Up Portugalete 2024](https://www.worldcubeassociation.org/competitions/WarmUpPortugalete2024/results/by_person#2023LOPE09) |
 | 0 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | [WCA European Championship 2024](https://www.worldcubeassociation.org/competitions/Euro2024/results/by_person#2023LOPE09) |
 | 0 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | [Cuarto Aldeilla Open 2024](https://www.worldcubeassociation.org/competitions/CuartoAldeillaOpen2024/results/by_person#2023LOPE09) |
@@ -226,6 +225,8 @@
 | 0 | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | [X-Madrid Open 2025](https://www.worldcubeassociation.org/competitions/XMadridOpen2025/results/by_person#2023DIAZ20) |
 | 0 | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | [Plaza Río 2 Open 2025](https://www.worldcubeassociation.org/competitions/PlazaRio2Open2025/results/by_person#2023DIAZ20) |
 | 0 | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025/results/by_person#2023DIAZ20) |
+| 0 | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | [Madrid Chess Open 2026](https://www.worldcubeassociation.org/competitions/MadridChessOpen2026/results/by_person#2023DIAZ20) |
+| 0 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | [Spanish Championship 2022](https://www.worldcubeassociation.org/competitions/SpanishChampionship2022/results/by_person#2015SALO01) |
 | 0 | [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) | [Albacete Open 2025](https://www.worldcubeassociation.org/competitions/AlbaceteOpen2025/results/by_person#2016RUIZ05) |
 | 0 | [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) | [Amore Amorebieta Open 2026](https://www.worldcubeassociation.org/competitions/AmoreAmorebietaOpen2026/results/by_person#2016RUIZ05) |
 | 0 | [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) | [No Veas Ocaña 2026](https://www.worldcubeassociation.org/competitions/NoVeasOcana2026/results/by_person#2016RUIZ05) |
@@ -298,7 +299,6 @@
 | 0 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | [Ventanal de la Sierra Open 2023](https://www.worldcubeassociation.org/competitions/VentanaldelaSierraOpen2023/results/by_person#2017REDO02) |
 | 0 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | [Madrid Norte Open 2023](https://www.worldcubeassociation.org/competitions/MadridNorteOpen2023/results/by_person#2017REDO02) |
 | 0 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | [Velilla Open 2024](https://www.worldcubeassociation.org/competitions/VelillaOpen2024/results/by_person#2017REDO02) |
-| 0 | [Ernesto Fernández Regueira](https://www.worldcubeassociation.org/persons/2004FERN01) | [World Championship 2007](https://www.worldcubeassociation.org/competitions/WC2007/results/by_person#2004FERN01) |
 | 0 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | [Spanish Championship 2009](https://www.worldcubeassociation.org/competitions/SpanishChampionship2009/results/by_person#2008BAOY01) |
 | 0 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | [Toulouse Open 2010](https://www.worldcubeassociation.org/competitions/ToulouseOpen2010/results/by_person#2008BAOY01) |
 | 0 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | [Murcia Open 2010](https://www.worldcubeassociation.org/competitions/MurciaOpen2010/results/by_person#2008BAOY01) |
@@ -443,7 +443,7 @@
 | 0 | [Alejandro Aguado Barahona](https://www.worldcubeassociation.org/persons/2007AGUA01) | [Madrid Open 2009](https://www.worldcubeassociation.org/competitions/MadridOpen2009/results/by_person#2007AGUA01) |
 | 0 | [Alejandro Aguado Barahona](https://www.worldcubeassociation.org/persons/2007AGUA01) | [World Championship 2009](https://www.worldcubeassociation.org/competitions/WC2009/results/by_person#2007AGUA01) |
 | 0 | [Alejandro Aguado Barahona](https://www.worldcubeassociation.org/persons/2007AGUA01) | [Spanish Championship 2009](https://www.worldcubeassociation.org/competitions/SpanishChampionship2009/results/by_person#2007AGUA01) |
-| 0 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | [Cervantes Cubea 2019](https://www.worldcubeassociation.org/competitions/CervantesCubea2019/results/by_person#2010GARC02) |
+| 0 | [Alejandro Riveiro Rodríguez](https://www.worldcubeassociation.org/persons/2008RODR01) | [French Open 2009](https://www.worldcubeassociation.org/competitions/FrenchOpen2009/results/by_person#2008RODR01) |
 | 0 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | [Spanish Championship 2019](https://www.worldcubeassociation.org/competitions/SpanishChampionship2019/results/by_person#2010GARC02) |
 | 0 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | [Cervantes Cubea 2022](https://www.worldcubeassociation.org/competitions/CervantesCubea2022/results/by_person#2010GARC02) |
 | 0 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | [Dacada San Fernando Open 2022](https://www.worldcubeassociation.org/competitions/DacadaSanFernandoOpen2022/results/by_person#2010GARC02) |
@@ -461,7 +461,7 @@
 | 0 | [Gonzalo Orellana Barrasa](https://www.worldcubeassociation.org/persons/2010OREL02) | [Asturias Open 2016](https://www.worldcubeassociation.org/competitions/AsturiasOpen2016/results/by_person#2010OREL02) |
 | 0 | [Gonzalo Orellana Barrasa](https://www.worldcubeassociation.org/persons/2010OREL02) | [Villanueva Open 2016](https://www.worldcubeassociation.org/competitions/VillanuevaOpen2016/results/by_person#2010OREL02) |
 | 0 | [Elisabet Delgado Mas](https://www.worldcubeassociation.org/persons/2011DELG01) | [Spanish Championship 2014](https://www.worldcubeassociation.org/competitions/SpanishChampionship2014/results/by_person#2011DELG01) |
-| 0 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | [Rubikaz Anniversary Open 2012](https://www.worldcubeassociation.org/competitions/Rubikaz10thAnniversary2012/results/by_person#2010GARC02) |
+| 0 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) | [Basauri Open 2012](https://www.worldcubeassociation.org/competitions/BasauriOpen2012/results/by_person#2011FIOL01) |
 | 0 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | [Euro 2012](https://www.worldcubeassociation.org/competitions/Euro2012/results/by_person#2010GARC02) |
 | 0 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | [Spanish Championship 2012](https://www.worldcubeassociation.org/competitions/SpanishChampionship2012/results/by_person#2010GARC02) |
 | 0 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | [UAM Open 2013](https://www.worldcubeassociation.org/competitions/UAMOpen2013/results/by_person#2010GARC02) |
@@ -479,7 +479,7 @@
 | 0 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | [Murcia 2018](https://www.worldcubeassociation.org/competitions/Murcia2018/results/by_person#2010GARC02) |
 | 0 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | [Chanquete Open 2018](https://www.worldcubeassociation.org/competitions/ChanqueteOpen2018/results/by_person#2010GARC02) |
 | 0 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | [Spain 2018](https://www.worldcubeassociation.org/competitions/Spain2018/results/by_person#2010GARC02) |
-| 0 | [Jorge Castillo Matas](https://www.worldcubeassociation.org/persons/2011MATA01) | [Spanish Championship 2014](https://www.worldcubeassociation.org/competitions/SpanishChampionship2014/results/by_person#2011MATA01) |
+| 0 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | [Cervantes Cubea 2019](https://www.worldcubeassociation.org/competitions/CervantesCubea2019/results/by_person#2010GARC02) |
 | 0 | [Jorge Castillo Matas](https://www.worldcubeassociation.org/persons/2011MATA01) | [Alhambra LMO 2014](https://www.worldcubeassociation.org/competitions/AlhambraLMO2014/results/by_person#2011MATA01) |
 | 0 | [Jorge Castillo Matas](https://www.worldcubeassociation.org/persons/2011MATA01) | [MAD Cube Weekend 2015](https://www.worldcubeassociation.org/competitions/MADCubeWeekend2015/results/by_person#2011MATA01) |
 | 0 | [Jorge Castillo Matas](https://www.worldcubeassociation.org/persons/2011MATA01) | [KubeKings Weekend 2015](https://www.worldcubeassociation.org/competitions/KubeKingsWeekend2015/results/by_person#2011MATA01) |
@@ -497,7 +497,7 @@
 | 0 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | [Castellon Open 2015](https://www.worldcubeassociation.org/competitions/CastellonOpen2015/results/by_person#2011SANC02) |
 | 0 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | [Barcelona FME Open 2015](https://www.worldcubeassociation.org/competitions/BarcelonaFMEOpen2015/results/by_person#2011SANC02) |
 | 0 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | [Spanish Championship 2015](https://www.worldcubeassociation.org/competitions/SpanishChampionship2015/results/by_person#2011SANC02) |
-| 0 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) | [Basauri Open 2012](https://www.worldcubeassociation.org/competitions/BasauriOpen2012/results/by_person#2011FIOL01) |
+| 0 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | [Minyons de Terrassa Open 2015](https://www.worldcubeassociation.org/competitions/MinyonsdeTerrassaOpen2015/results/by_person#2011SANC02) |
 | 0 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) | [Spanish Championship 2012](https://www.worldcubeassociation.org/competitions/SpanishChampionship2012/results/by_person#2011FIOL01) |
 | 0 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) | [Gernika Open 2015](https://www.worldcubeassociation.org/competitions/GernikaOpen2015/results/by_person#2011FIOL01) |
 | 0 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) | [Arnold Classic Rubik 2015](https://www.worldcubeassociation.org/competitions/ArnoldClassicRubik2015/results/by_person#2011FIOL01) |
@@ -515,7 +515,7 @@
 | 0 | [Jorge Castillo Matas](https://www.worldcubeassociation.org/persons/2011MATA01) | [Spanish Championship 2013](https://www.worldcubeassociation.org/competitions/SpanishChampionships2013/results/by_person#2011MATA01) |
 | 0 | [Jorge Castillo Matas](https://www.worldcubeassociation.org/persons/2011MATA01) | [Molina Open 2014](https://www.worldcubeassociation.org/competitions/MolinaOpen2014/results/by_person#2011MATA01) |
 | 0 | [Jorge Castillo Matas](https://www.worldcubeassociation.org/persons/2011MATA01) | [Moratalla Open 2014](https://www.worldcubeassociation.org/competitions/MoratallaOpenRubik2014/results/by_person#2011MATA01) |
-| 0 | [Rodrigo Septién Rodríguez](https://www.worldcubeassociation.org/persons/2008SEPT01) | [Spanish Championship 2010](https://www.worldcubeassociation.org/competitions/SpanishChampionship2010/results/by_person#2008SEPT01) |
+| 0 | [Jorge Castillo Matas](https://www.worldcubeassociation.org/persons/2011MATA01) | [Spanish Championship 2014](https://www.worldcubeassociation.org/competitions/SpanishChampionship2014/results/by_person#2011MATA01) |
 | 0 | [Ignacio Soto Bustos](https://www.worldcubeassociation.org/persons/2008SOTO01) | [Portugal Open 2009](https://www.worldcubeassociation.org/competitions/PortugalOpen2009/results/by_person#2008SOTO01) |
 | 0 | [Javier Vega Aramburu](https://www.worldcubeassociation.org/persons/2009ARAM01) | [Madrid Open Rubik 2010](https://www.worldcubeassociation.org/competitions/MadridOpenRubik2010/results/by_person#2009ARAM01) |
 | 0 | [Javier Vega Aramburu](https://www.worldcubeassociation.org/persons/2009ARAM01) | [Basauri Open 2010](https://www.worldcubeassociation.org/competitions/BasauriOpen2010/results/by_person#2009ARAM01) |
@@ -533,7 +533,7 @@
 | 0 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | [Spanish Championship 2014](https://www.worldcubeassociation.org/competitions/SpanishChampionship2014/results/by_person#2009ORTI01) |
 | 0 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | [Basauri Open 2014](https://www.worldcubeassociation.org/competitions/BasauriOpen2014/results/by_person#2009ORTI01) |
 | 0 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | [Euskadi Open 2014](https://www.worldcubeassociation.org/competitions/EuskadiOpen2014/results/by_person#2009ORTI01) |
-| 0 | [Alejandro Riveiro Rodríguez](https://www.worldcubeassociation.org/persons/2008RODR01) | [French Open 2009](https://www.worldcubeassociation.org/competitions/FrenchOpen2009/results/by_person#2008RODR01) |
+| 0 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | [Cerbuna Open 2015](https://www.worldcubeassociation.org/competitions/CerbunaOpen2015/results/by_person#2009ORTI01) |
 | 0 | [Alejandro Riveiro Rodríguez](https://www.worldcubeassociation.org/persons/2008RODR01) | [Barcelona Open 2009](https://www.worldcubeassociation.org/competitions/BarcelonaOpen2009/results/by_person#2008RODR01) |
 | 0 | [Alejandro Riveiro Rodríguez](https://www.worldcubeassociation.org/persons/2008RODR01) | [Madrid Open 2009](https://www.worldcubeassociation.org/competitions/MadridOpen2009/results/by_person#2008RODR01) |
 | 0 | [Alejandro Riveiro Rodríguez](https://www.worldcubeassociation.org/persons/2008RODR01) | [Spanish Championship 2009](https://www.worldcubeassociation.org/competitions/SpanishChampionship2009/results/by_person#2008RODR01) |
@@ -551,7 +551,7 @@
 | 0 | [Rodrigo Septién Rodríguez](https://www.worldcubeassociation.org/persons/2008SEPT01) | [Zaragoza Open 2010](https://www.worldcubeassociation.org/competitions/ZaragozaOpen2010/results/by_person#2008SEPT01) |
 | 0 | [Rodrigo Septién Rodríguez](https://www.worldcubeassociation.org/persons/2008SEPT01) | [Madrid Open Rubik 2010](https://www.worldcubeassociation.org/competitions/MadridOpenRubik2010/results/by_person#2008SEPT01) |
 | 0 | [Rodrigo Septién Rodríguez](https://www.worldcubeassociation.org/persons/2008SEPT01) | [Basauri Open 2010](https://www.worldcubeassociation.org/competitions/BasauriOpen2010/results/by_person#2008SEPT01) |
-| 0 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | [Granada Open 2012](https://www.worldcubeassociation.org/competitions/GranadaOpen2012/results/by_person#2009TIRA01) |
+| 0 | [Rodrigo Septién Rodríguez](https://www.worldcubeassociation.org/persons/2008SEPT01) | [Spanish Championship 2010](https://www.worldcubeassociation.org/competitions/SpanishChampionship2010/results/by_person#2008SEPT01) |
 | 0 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | [Euro 2014](https://www.worldcubeassociation.org/competitions/Euro2014/results/by_person#2009TIRA01) |
 | 0 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | [Archena Open 2015](https://www.worldcubeassociation.org/competitions/ArchenaOpen2015/results/by_person#2009TIRA01) |
 | 0 | [Pablo Aguilar Dominguez](https://www.worldcubeassociation.org/persons/2010AGUI04) | [Castellon Open 2011](https://www.worldcubeassociation.org/competitions/CastellonOpen2011/results/by_person#2010AGUI04) |
@@ -569,7 +569,7 @@
 | 0 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | [Murcia Open 2011](https://www.worldcubeassociation.org/competitions/MurciaOpen2011/results/by_person#2010GARC02) |
 | 0 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | [Castellon Open 2011](https://www.worldcubeassociation.org/competitions/CastellonOpen2011/results/by_person#2010GARC02) |
 | 0 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | [Spanish Championship 2011](https://www.worldcubeassociation.org/competitions/SpanishChampionship2011/results/by_person#2010GARC02) |
-| 0 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | [Cerbuna Open 2015](https://www.worldcubeassociation.org/competitions/CerbunaOpen2015/results/by_person#2009ORTI01) |
+| 0 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | [Rubikaz Anniversary Open 2012](https://www.worldcubeassociation.org/competitions/Rubikaz10thAnniversary2012/results/by_person#2010GARC02) |
 | 0 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | [Basauri Open 2015](https://www.worldcubeassociation.org/competitions/BasauriOpen2015/results/by_person#2009ORTI01) |
 | 0 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | [Plentzia Open 2016](https://www.worldcubeassociation.org/competitions/PlentziaOpen2016/results/by_person#2009ORTI01) |
 | 0 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | [Spanish Championship 2016](https://www.worldcubeassociation.org/competitions/SpanishChampionship2016/results/by_person#2009ORTI01) |
@@ -587,23 +587,24 @@
 | 0 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | [Italian Open 2010](https://www.worldcubeassociation.org/competitions/CubeNRoll2010/results/by_person#2009TIRA01) |
 | 0 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | [Madrid Open Rubik 2010](https://www.worldcubeassociation.org/competitions/MadridOpenRubik2010/results/by_person#2009TIRA01) |
 | 0 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | [Basauri Open 2011](https://www.worldcubeassociation.org/competitions/BasauriOpen2011/results/by_person#2009TIRA01) |
+| 0 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | [Granada Open 2012](https://www.worldcubeassociation.org/competitions/GranadaOpen2012/results/by_person#2009TIRA01) |
 
 ### Continental
 
 | Récords | Persona | Resultados |
 | ---: | :--- | :--- |
 | 2 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | [Mental Breakdown Germany 2019](https://www.worldcubeassociation.org/competitions/MentalBreakdownGermany2019/results/by_person#2014PARR02) |
-| 1 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | [Iruña Open 2019](https://www.worldcubeassociation.org/competitions/IrunaOpen2019/results/by_person#2014PARR02) |
 | 1 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | [Atoutcubes Open 2019](https://www.worldcubeassociation.org/competitions/AtoutcubesOpen2019/results/by_person#2014PARR02) |
 | 1 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | [Cervantes Cubea 2022](https://www.worldcubeassociation.org/competitions/CervantesCubea2022/results/by_person#2014PARR02) |
-| 1 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | [Granada Open 2012](https://www.worldcubeassociation.org/competitions/GranadaOpen2012/results/by_person#2009TIRA01) |
 | 1 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | [Lazarillo Open 2022](https://www.worldcubeassociation.org/competitions/LazarilloOpen2022/results/by_person#2010GARC02) |
-| 1 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | [Bilbao La Perrera Sides 2024](https://www.worldcubeassociation.org/competitions/LaPerreraSideEvents2024/results/by_person#2023LANG03) |
+| 1 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | [Iruña Open 2019](https://www.worldcubeassociation.org/competitions/IrunaOpen2019/results/by_person#2014PARR02) |
+| 1 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | [Granada Open 2012](https://www.worldcubeassociation.org/competitions/GranadaOpen2012/results/by_person#2009TIRA01) |
 | 1 | [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) | [Aldeilla FMC Open 2023](https://www.worldcubeassociation.org/competitions/AldeillaFMCOpen2023/results/by_person#2016LOPE44) |
+| 1 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | [Bilbao La Perrera Sides 2024](https://www.worldcubeassociation.org/competitions/LaPerreraSideEvents2024/results/by_person#2023LANG03) |
 | 1 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | [World Championship 2011](https://www.worldcubeassociation.org/competitions/WC2011/results/by_person#2009TIRA01) |
 | 1 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | [Basauri Open 2011](https://www.worldcubeassociation.org/competitions/BasauriOpen2011/results/by_person#2009TIRA01) |
-| 1 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | [Madrid Open Rubik 2010](https://www.worldcubeassociation.org/competitions/MadridOpenRubik2010/results/by_person#2009TIRA01) |
 | 1 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | [Nhood Alcalá Mystery Open 2023](https://www.worldcubeassociation.org/competitions/NhoodAlcalaMysteryOpen2023/results/by_person#2010GARC02) |
+| 1 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | [Madrid Open Rubik 2010](https://www.worldcubeassociation.org/competitions/MadridOpenRubik2010/results/by_person#2009TIRA01) |
 | 1 | [Rodrigo Septién Rodríguez](https://www.worldcubeassociation.org/persons/2008SEPT01) | [Basauri Open 2010](https://www.worldcubeassociation.org/competitions/BasauriOpen2010/results/by_person#2008SEPT01) |
 | 1 | [Ernesto Fernández Regueira](https://www.worldcubeassociation.org/persons/2004FERN01) | [Madrid Open Rubik 2010](https://www.worldcubeassociation.org/competitions/MadridOpenRubik2010/results/by_person#2004FERN01) |
 | 1 | [Javier París](https://www.worldcubeassociation.org/persons/2005PARI01) | [Murcia Open 2008](https://www.worldcubeassociation.org/competitions/MurciaOpen2008/results/by_person#2005PARI01) |
@@ -611,15 +612,14 @@
 | 1 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | [El Escorial 2017](https://www.worldcubeassociation.org/competitions/ElEscorialOpen2017/results/by_person#2014PARR02) |
 | 1 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | [Gasteiz Open 2026](https://www.worldcubeassociation.org/competitions/GasteizOpen2026/results/by_person#2022LARR02) |
 | 1 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | [Baztan Open 2023](https://www.worldcubeassociation.org/competitions/BaztanOpen2023/results/by_person#2015ANTO04) |
-| 0 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | [Valencia Open 2015](https://www.worldcubeassociation.org/competitions/ValenciaOpen2015/results/by_person#2014PARR02) |
 | 0 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | [Minyons de Terrassa Open 2015](https://www.worldcubeassociation.org/competitions/MinyonsdeTerrassaOpen2015/results/by_person#2014PARR02) |
 | 0 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | [Zaragoza Open 2016](https://www.worldcubeassociation.org/competitions/ZaragozaOpen2016/results/by_person#2014PARR02) |
 | 0 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | [El Escorial Open 2016](https://www.worldcubeassociation.org/competitions/ElEscorialOpen2016/results/by_person#2014PARR02) |
 | 0 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | [Euro 2016](https://www.worldcubeassociation.org/competitions/Euro2016/results/by_person#2014PARR02) |
 | 0 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | [Spanish Championship 2016](https://www.worldcubeassociation.org/competitions/SpanishChampionship2016/results/by_person#2014PARR02) |
 | 0 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | [Villanueva Open 2016](https://www.worldcubeassociation.org/competitions/VillanuevaOpen2016/results/by_person#2014PARR02) |
-| 0 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | [Parla Open 2023](https://www.worldcubeassociation.org/competitions/ParlaOpen2023/results/by_person#2014PARR02) |
-| 0 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | [Ciu Open 2023](https://www.worldcubeassociation.org/competitions/CiuOpen2023/results/by_person#2012GONZ10) |
+| 0 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | [FME & Cubo y Calla 2016](https://www.worldcubeassociation.org/competitions/FMECuboyCalla2016/results/by_person#2014PARR02) |
+| 0 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | [El Escorial Open 2016](https://www.worldcubeassociation.org/competitions/ElEscorialOpen2016/results/by_person#2015ANTO04) |
 | 0 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | [Ruta Valenciana II: Tio Pep 2024](https://www.worldcubeassociation.org/competitions/RutaValencianaIITioPep2024/results/by_person#2014LOPE04) |
 | 0 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | [The End of Autotalo 2024](https://www.worldcubeassociation.org/competitions/TheEndofAutotalo2024/results/by_person#2014LOPE04) |
 | 0 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | [Tio Pep Cubea Muro d'Alcoi 2025](https://www.worldcubeassociation.org/competitions/TioPepCubeaMurodAlcoi2025/results/by_person#2014LOPE04) |
@@ -638,7 +638,7 @@
 | 0 | [Rodrigo Pueblas Núñez](https://www.worldcubeassociation.org/persons/2014NUNE05) | [Cubéate Weekend 2016](https://www.worldcubeassociation.org/competitions/CubeateWeekend2016/results/by_person#2014NUNE05) |
 | 0 | [Rodrigo Pueblas Núñez](https://www.worldcubeassociation.org/persons/2014NUNE05) | [Archena Open 2016](https://www.worldcubeassociation.org/competitions/ArchenaOpen2016/results/by_person#2014NUNE05) |
 | 0 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | [Spanish Championship 2015](https://www.worldcubeassociation.org/competitions/SpanishChampionship2015/results/by_person#2014PARR02) |
-| 0 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | [El Escorial Open 2016](https://www.worldcubeassociation.org/competitions/ElEscorialOpen2016/results/by_person#2015ANTO04) |
+| 0 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | [Valencia Open 2015](https://www.worldcubeassociation.org/competitions/ValenciaOpen2015/results/by_person#2014PARR02) |
 | 0 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | [Spanish Championship 2016](https://www.worldcubeassociation.org/competitions/SpanishChampionship2016/results/by_person#2015ANTO04) |
 | 0 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | [Cerbuna Open 2016](https://www.worldcubeassociation.org/competitions/CerbunaOpen2016/results/by_person#2015ANTO04) |
 | 0 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | [Madrid Open 2017](https://www.worldcubeassociation.org/competitions/MadridOpen2017/results/by_person#2015ANTO04) |
@@ -654,7 +654,7 @@
 | 0 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | [Margarita Open 2023](https://www.worldcubeassociation.org/competitions/MargaritaOpen2023/results/by_person#2015ANTO04) |
 | 0 | [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | [Montpellier Open 2022](https://www.worldcubeassociation.org/competitions/MontpellierOpen2022/results/by_person#2015GONZ08) |
 | 0 | [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | [Baztan Open 2022](https://www.worldcubeassociation.org/competitions/BaztanOpen2022/results/by_person#2015GONZ08) |
-| 0 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | [FME & Cubo y Calla 2016](https://www.worldcubeassociation.org/competitions/FMECuboyCalla2016/results/by_person#2014PARR02) |
+| 0 | [Jaime Calzado Gomez](https://www.worldcubeassociation.org/persons/2018GOME06) | [Móstoles Open 2024](https://www.worldcubeassociation.org/competitions/MostolesOpen2024/results/by_person#2018GOME06) |
 | 0 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | [Cerbuna Open 2016](https://www.worldcubeassociation.org/competitions/CerbunaOpen2016/results/by_person#2014PARR02) |
 | 0 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | [Calisay Open 2017](https://www.worldcubeassociation.org/competitions/CalisayOpen2017/results/by_person#2014PARR02) |
 | 0 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | [Iruña Open 2017](https://www.worldcubeassociation.org/competitions/IrunaOpen2017/results/by_person#2014PARR02) |
@@ -671,6 +671,8 @@
 | 0 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | [Spanish Championship 2022](https://www.worldcubeassociation.org/competitions/SpanishChampionship2022/results/by_person#2014PARR02) |
 | 0 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | [Amore Open 2023](https://www.worldcubeassociation.org/competitions/AmoreOpen2023/results/by_person#2014PARR02) |
 | 0 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | [Martorell Open 2023](https://www.worldcubeassociation.org/competitions/MartorellOpen2023/results/by_person#2014PARR02) |
+| 0 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | [Parla Open 2023](https://www.worldcubeassociation.org/competitions/ParlaOpen2023/results/by_person#2014PARR02) |
+| 0 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | [Ciu Open 2023](https://www.worldcubeassociation.org/competitions/CiuOpen2023/results/by_person#2012GONZ10) |
 | 0 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | [Nhood Alcalá Mystery Open 2023](https://www.worldcubeassociation.org/competitions/NhoodAlcalaMysteryOpen2023/results/by_person#2012GONZ10) |
 | 0 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | [Portugalete Open 2023](https://www.worldcubeassociation.org/competitions/PortugaleteOpen2023/results/by_person#2012GONZ10) |
 | 0 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | [Baztan Open 2024](https://www.worldcubeassociation.org/competitions/BaztanOpen2024/results/by_person#2012GONZ10) |
@@ -688,7 +690,7 @@
 | 0 | [Diego Millán Otón](https://www.worldcubeassociation.org/persons/2012OTAN01) | [Les Santes Open 2014](https://www.worldcubeassociation.org/competitions/LesSantesOpen2014/results/by_person#2012OTAN01) |
 | 0 | [Diego Millán Otón](https://www.worldcubeassociation.org/persons/2012OTAN01) | [Rebild Open 2014](https://www.worldcubeassociation.org/competitions/RebildOpen2014/results/by_person#2012OTAN01) |
 | 0 | [Eki Gartzia González](https://www.worldcubeassociation.org/persons/2013GONZ05) | [Gernika Open 2015](https://www.worldcubeassociation.org/competitions/GernikaOpen2015/results/by_person#2013GONZ05) |
-| 0 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | [Spanish Championship 2016](https://www.worldcubeassociation.org/competitions/SpanishChampionship2016/results/by_person#2011SANC02) |
+| 0 | [Javier Cabezuelo Sánchez](https://www.worldcubeassociation.org/persons/2007SANC01) | [Alicante Open 2016](https://www.worldcubeassociation.org/competitions/AlicanteOpen2016/results/by_person#2007SANC01) |
 | 0 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | [Les Franqueses Open 2017](https://www.worldcubeassociation.org/competitions/LesFranquesesOpen2017/results/by_person#2011SANC02) |
 | 0 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | [IPM Open 2017](https://www.worldcubeassociation.org/competitions/IPMOpen2017/results/by_person#2011SANC02) |
 | 0 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | [World Championship 2017](https://www.worldcubeassociation.org/competitions/WC2017/results/by_person#2011SANC02) |
@@ -742,8 +744,6 @@
 | 0 | [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) | [La Perrera Open 2023](https://www.worldcubeassociation.org/competitions/KonektaLaPerreraOpen2023/results/by_person#2014IRIA01) |
 | 0 | [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) | [Bayonne Atoutcubes Open 2024](https://www.worldcubeassociation.org/competitions/BayonneAtoutcubesOpen2024/results/by_person#2014IRIA01) |
 | 0 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | [MAD Cube Weekend 2015](https://www.worldcubeassociation.org/competitions/MADCubeWeekend2015/results/by_person#2014LOPE04) |
-| 0 | [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | [Spanish Championship 2022](https://www.worldcubeassociation.org/competitions/SpanishChampionship2022/results/by_person#2015GONZ08) |
-| 0 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | [Vilafranca Open 2024](https://www.worldcubeassociation.org/competitions/VilafrancaOpen2024/results/by_person#2021SAMP01) |
 | 0 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | [Santpedor Open 2024](https://www.worldcubeassociation.org/competitions/SantpedorOpen2024/results/by_person#2021SAMP01) |
 | 0 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | [WCA European Championship 2024](https://www.worldcubeassociation.org/competitions/Euro2024/results/by_person#2021SAMP01) |
 | 0 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | [Couffoul'Events 2024](https://www.worldcubeassociation.org/competitions/CouffoulEvents2024/results/by_person#2021SAMP01) |
@@ -761,7 +761,7 @@
 | 0 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | [Sarriguren Open 2025](https://www.worldcubeassociation.org/competitions/SarrigurenOpen2025/results/by_person#2022LARR02) |
 | 0 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | [Palencia con P de Pyraminx 2026](https://www.worldcubeassociation.org/competitions/PalenciaconPdePyraminx2026/results/by_person#2022LARR02) |
 | 0 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | [Esprit Cube Labenne 2026](https://www.worldcubeassociation.org/competitions/EspritCubeLabenne2026/results/by_person#2022LARR02) |
-| 0 | [Jaime Calzado Gomez](https://www.worldcubeassociation.org/persons/2018GOME06) | [Móstoles Open 2024](https://www.worldcubeassociation.org/competitions/MostolesOpen2024/results/by_person#2018GOME06) |
+| 0 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | [Baztan Side Events 2023](https://www.worldcubeassociation.org/competitions/BaztanSideEvents2023/results/by_person#2023LOPE09) |
 | 0 | [Jaime Calzado Gomez](https://www.worldcubeassociation.org/persons/2018GOME06) | [Burjassot Mini 2024](https://www.worldcubeassociation.org/competitions/BurjassotMini2024/results/by_person#2018GOME06) |
 | 0 | [Ibai Tobar Argaiz](https://www.worldcubeassociation.org/persons/2018ARGA01) | [Bilbao Open 2023](https://www.worldcubeassociation.org/competitions/BilbaoOpen2023/results/by_person#2018ARGA01) |
 | 0 | [Ibai Tobar Argaiz](https://www.worldcubeassociation.org/persons/2018ARGA01) | [Amore Open 2024](https://www.worldcubeassociation.org/competitions/AmoreOpen2024/results/by_person#2018ARGA01) |
@@ -779,6 +779,7 @@
 | 0 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | [Ivars d'Urgell Open 2024](https://www.worldcubeassociation.org/competitions/IvarsdUrgellOpen2024/results/by_person#2021SAMP01) |
 | 0 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | [Parets Open 2024](https://www.worldcubeassociation.org/competitions/ParetsOpen2024/results/by_person#2021SAMP01) |
 | 0 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | [CubingVic 2024](https://www.worldcubeassociation.org/competitions/CubingVic2024/results/by_person#2021SAMP01) |
+| 0 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | [Vilafranca Open 2024](https://www.worldcubeassociation.org/competitions/VilafrancaOpen2024/results/by_person#2021SAMP01) |
 | 0 | [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) | [Móstoles Open 2026](https://www.worldcubeassociation.org/competitions/MostolesOpen2026/results/by_person#2023MEZA02) |
 | 0 | [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | [Tercer Aldeilla 2024](https://www.worldcubeassociation.org/competitions/TercerAldeilla2024/results/by_person#2023VELA19) |
 | 0 | [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | [Cuarto Aldeilla Open 2024](https://www.worldcubeassociation.org/competitions/CuartoAldeillaOpen2024/results/by_person#2023VELA19) |
@@ -797,7 +798,6 @@
 | 0 | [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) | [Lugo Open 2026](https://www.worldcubeassociation.org/competitions/LugoOpen2026/results/by_person#2023FERN54) |
 | 0 | [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) | [Cervantes Cubea Alcalá 2026](https://www.worldcubeassociation.org/competitions/CervantesCubeaAlcala2026/results/by_person#2023FERN54) |
 | 0 | [Mikel Manterola Zarraga](https://www.worldcubeassociation.org/persons/2024ZARR01) | [Bilbao Open 2026](https://www.worldcubeassociation.org/competitions/BilbaoOpen2026/results/by_person#2024ZARR01) |
-| 0 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | [Baztan Side Events 2023](https://www.worldcubeassociation.org/competitions/BaztanSideEvents2023/results/by_person#2023LOPE09) |
 | 0 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | [Parla Open 2024](https://www.worldcubeassociation.org/competitions/ParlaOpen2024/results/by_person#2023LOPE09) |
 | 0 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | [Warm Up Portugalete 2024](https://www.worldcubeassociation.org/competitions/WarmUpPortugalete2024/results/by_person#2023LOPE09) |
 | 0 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | [WCA European Championship 2024](https://www.worldcubeassociation.org/competitions/Euro2024/results/by_person#2023LOPE09) |
@@ -815,6 +815,8 @@
 | 0 | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | [X-Madrid Open 2025](https://www.worldcubeassociation.org/competitions/XMadridOpen2025/results/by_person#2023DIAZ20) |
 | 0 | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | [Plaza Río 2 Open 2025](https://www.worldcubeassociation.org/competitions/PlazaRio2Open2025/results/by_person#2023DIAZ20) |
 | 0 | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025/results/by_person#2023DIAZ20) |
+| 0 | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | [Madrid Chess Open 2026](https://www.worldcubeassociation.org/competitions/MadridChessOpen2026/results/by_person#2023DIAZ20) |
+| 0 | [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | [Spanish Championship 2022](https://www.worldcubeassociation.org/competitions/SpanishChampionship2022/results/by_person#2015GONZ08) |
 | 0 | [Javier López Fernández](https://www.worldcubeassociation.org/persons/2016FERN07) | [Basauri Open 2021](https://www.worldcubeassociation.org/competitions/BasauriOpen2021/results/by_person#2016FERN07) |
 | 0 | [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) | [Cuarto Aldeilla Open 2024](https://www.worldcubeassociation.org/competitions/CuartoAldeillaOpen2024/results/by_person#2016RUIZ05) |
 | 0 | [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) | [Begastri Open 2025](https://www.worldcubeassociation.org/competitions/BegastriOpen2025/results/by_person#2016RUIZ05) |
@@ -887,7 +889,6 @@
 | 0 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | [Ciu Open 2023](https://www.worldcubeassociation.org/competitions/CiuOpen2023/results/by_person#2017REDO02) |
 | 0 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | [Chanquete Open 2023](https://www.worldcubeassociation.org/competitions/ChanqueteOpen2023/results/by_person#2017REDO02) |
 | 0 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | [Ventanal de la Sierra Open 2023](https://www.worldcubeassociation.org/competitions/VentanaldelaSierraOpen2023/results/by_person#2017REDO02) |
-| 0 | [Javier Cabezuelo Sánchez](https://www.worldcubeassociation.org/persons/2007SANC01) | [Alicante Open 2016](https://www.worldcubeassociation.org/competitions/AlicanteOpen2016/results/by_person#2007SANC01) |
 | 0 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | [Spanish Championship 2009](https://www.worldcubeassociation.org/competitions/SpanishChampionship2009/results/by_person#2008BAOY01) |
 | 0 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | [Toulouse Open 2010](https://www.worldcubeassociation.org/competitions/ToulouseOpen2010/results/by_person#2008BAOY01) |
 | 0 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | [Murcia Open 2010](https://www.worldcubeassociation.org/competitions/MurciaOpen2010/results/by_person#2008BAOY01) |
@@ -940,7 +941,7 @@
 | 0 | [Alejandro Riveiro Rodríguez](https://www.worldcubeassociation.org/persons/2008RODR01) | [Madrid Open 2008](https://www.worldcubeassociation.org/competitions/MadridOpen2008/results/by_person#2008RODR01) |
 | 0 | [Alejandro Riveiro Rodríguez](https://www.worldcubeassociation.org/persons/2008RODR01) | [Barcelona Open 2008](https://www.worldcubeassociation.org/competitions/BarcelonaOpen2008/results/by_person#2008RODR01) |
 | 0 | [Alejandro Riveiro Rodríguez](https://www.worldcubeassociation.org/persons/2008RODR01) | [Euro 2008](https://www.worldcubeassociation.org/competitions/Euro2008/results/by_person#2008RODR01) |
-| 0 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | [Cervantes Cubea 2022](https://www.worldcubeassociation.org/competitions/CervantesCubea2022/results/by_person#2010GARC02) |
+| 0 | [Alejandro Riveiro Rodríguez](https://www.worldcubeassociation.org/persons/2008RODR01) | [Spanish Championship 2008](https://www.worldcubeassociation.org/competitions/Spain2008/results/by_person#2008RODR01) |
 | 0 | [Guillermo Conde Gil](https://www.worldcubeassociation.org/persons/2008COND01) | [Portugal Open 2009](https://www.worldcubeassociation.org/competitions/PortugalOpen2009/results/by_person#2008COND01) |
 | 0 | [Guillermo Conde Gil](https://www.worldcubeassociation.org/persons/2008COND01) | [Spanish Championship 2009](https://www.worldcubeassociation.org/competitions/SpanishChampionship2009/results/by_person#2008COND01) |
 | 0 | [Guillermo Conde Gil](https://www.worldcubeassociation.org/persons/2008COND01) | [French Open 2010](https://www.worldcubeassociation.org/competitions/FrenchOpen2010/results/by_person#2008COND01) |
@@ -1047,8 +1048,8 @@
 | 0 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) | [Spanish Championship 2012](https://www.worldcubeassociation.org/competitions/SpanishChampionship2012/results/by_person#2011FIOL01) |
 | 0 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) | [Gernika Open 2015](https://www.worldcubeassociation.org/competitions/GernikaOpen2015/results/by_person#2011FIOL01) |
 | 0 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) | [Arnold Classic Rubik 2015](https://www.worldcubeassociation.org/competitions/ArnoldClassicRubik2015/results/by_person#2011FIOL01) |
-| 0 | [Rodrigo Septién Rodríguez](https://www.worldcubeassociation.org/persons/2008SEPT01) | [Madrid Open Rubik 2010](https://www.worldcubeassociation.org/competitions/MadridOpenRubik2010/results/by_person#2008SEPT01) |
-| 0 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | [Spanish Championship 2012](https://www.worldcubeassociation.org/competitions/SpanishChampionship2012/results/by_person#2010GARC02) |
+| 0 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) | [Cubéate Weekend 2016](https://www.worldcubeassociation.org/competitions/CubeateWeekend2016/results/by_person#2011FIOL01) |
+| 0 | [Rodrigo Septién Rodríguez](https://www.worldcubeassociation.org/persons/2008SEPT01) | [Spanish Championship 2010](https://www.worldcubeassociation.org/competitions/SpanishChampionship2010/results/by_person#2008SEPT01) |
 | 0 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | [UAM Open 2013](https://www.worldcubeassociation.org/competitions/UAMOpen2013/results/by_person#2010GARC02) |
 | 0 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | [Murcia Open 2013](https://www.worldcubeassociation.org/competitions/MurciaOpen2013/results/by_person#2010GARC02) |
 | 0 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | [Valencia Open 2013](https://www.worldcubeassociation.org/competitions/ValenciaSummerOpen2013/results/by_person#2010GARC02) |
@@ -1065,7 +1066,7 @@
 | 0 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | [Spain 2018](https://www.worldcubeassociation.org/competitions/Spain2018/results/by_person#2010GARC02) |
 | 0 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | [Cervantes Cubea 2019](https://www.worldcubeassociation.org/competitions/CervantesCubea2019/results/by_person#2010GARC02) |
 | 0 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | [Spanish Championship 2019](https://www.worldcubeassociation.org/competitions/SpanishChampionship2019/results/by_person#2010GARC02) |
-| 0 | [Jorge Castillo Matas](https://www.worldcubeassociation.org/persons/2011MATA01) | [Mijas Open 2015](https://www.worldcubeassociation.org/competitions/MijasOpen2015/results/by_person#2011MATA01) |
+| 0 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | [Cervantes Cubea 2022](https://www.worldcubeassociation.org/competitions/CervantesCubea2022/results/by_person#2010GARC02) |
 | 0 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | [Barcelona Winter Open 2012](https://www.worldcubeassociation.org/competitions/BarcelonaWinterOpen2012/results/by_person#2011SANC02) |
 | 0 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | [Spanish Championship 2012](https://www.worldcubeassociation.org/competitions/SpanishChampionship2012/results/by_person#2011SANC02) |
 | 0 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | [Castellon Open 2013](https://www.worldcubeassociation.org/competitions/CastellonOpen2013/results/by_person#2011SANC02) |
@@ -1083,7 +1084,7 @@
 | 0 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | [Euro 2016](https://www.worldcubeassociation.org/competitions/Euro2016/results/by_person#2011SANC02) |
 | 0 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | [Open Rubik Vall d'Uixó 2016](https://www.worldcubeassociation.org/competitions/OpenRubikVallDuixo2016/results/by_person#2011SANC02) |
 | 0 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | [Arnold Open 2016](https://www.worldcubeassociation.org/competitions/ArnoldOpen2016/results/by_person#2011SANC02) |
-| 0 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) | [Cubéate Weekend 2016](https://www.worldcubeassociation.org/competitions/CubeateWeekend2016/results/by_person#2011FIOL01) |
+| 0 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | [Spanish Championship 2016](https://www.worldcubeassociation.org/competitions/SpanishChampionship2016/results/by_person#2011SANC02) |
 | 0 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) | [El Escorial Open 2016](https://www.worldcubeassociation.org/competitions/ElEscorialOpen2016/results/by_person#2011FIOL01) |
 | 0 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) | [Quijote Open 2016](https://www.worldcubeassociation.org/competitions/QuijoteOpen2016/results/by_person#2011FIOL01) |
 | 0 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) | [Arnold Open 2016](https://www.worldcubeassociation.org/competitions/ArnoldOpen2016/results/by_person#2011FIOL01) |
@@ -1101,7 +1102,7 @@
 | 0 | [Jorge Castillo Matas](https://www.worldcubeassociation.org/persons/2011MATA01) | [Alhambra LMO 2014](https://www.worldcubeassociation.org/competitions/AlhambraLMO2014/results/by_person#2011MATA01) |
 | 0 | [Jorge Castillo Matas](https://www.worldcubeassociation.org/persons/2011MATA01) | [MAD Cube Weekend 2015](https://www.worldcubeassociation.org/competitions/MADCubeWeekend2015/results/by_person#2011MATA01) |
 | 0 | [Jorge Castillo Matas](https://www.worldcubeassociation.org/persons/2011MATA01) | [KubeKings Weekend 2015](https://www.worldcubeassociation.org/competitions/KubeKingsWeekend2015/results/by_person#2011MATA01) |
-| 0 | [Rodrigo Septién Rodríguez](https://www.worldcubeassociation.org/persons/2008SEPT01) | [Spanish Championship 2010](https://www.worldcubeassociation.org/competitions/SpanishChampionship2010/results/by_person#2008SEPT01) |
+| 0 | [Jorge Castillo Matas](https://www.worldcubeassociation.org/persons/2011MATA01) | [Mijas Open 2015](https://www.worldcubeassociation.org/competitions/MijasOpen2015/results/by_person#2011MATA01) |
 | 0 | [Ignacio Soto Bustos](https://www.worldcubeassociation.org/persons/2008SOTO01) | [Portugal Open 2009](https://www.worldcubeassociation.org/competitions/PortugalOpen2009/results/by_person#2008SOTO01) |
 | 0 | [Javier Vega Aramburu](https://www.worldcubeassociation.org/persons/2009ARAM01) | [Madrid Open Rubik 2010](https://www.worldcubeassociation.org/competitions/MadridOpenRubik2010/results/by_person#2009ARAM01) |
 | 0 | [Javier Vega Aramburu](https://www.worldcubeassociation.org/persons/2009ARAM01) | [Basauri Open 2010](https://www.worldcubeassociation.org/competitions/BasauriOpen2010/results/by_person#2009ARAM01) |
@@ -1118,7 +1119,7 @@
 | 0 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | [Gernika Open 2014](https://www.worldcubeassociation.org/competitions/GernikaOpen2014/results/by_person#2009ORTI01) |
 | 0 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | [Spanish Championship 2014](https://www.worldcubeassociation.org/competitions/SpanishChampionship2014/results/by_person#2009ORTI01) |
 | 0 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | [Basauri Open 2014](https://www.worldcubeassociation.org/competitions/BasauriOpen2014/results/by_person#2009ORTI01) |
-| 0 | [Alejandro Riveiro Rodríguez](https://www.worldcubeassociation.org/persons/2008RODR01) | [Spanish Championship 2008](https://www.worldcubeassociation.org/competitions/Spain2008/results/by_person#2008RODR01) |
+| 0 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | [Euskadi Open 2014](https://www.worldcubeassociation.org/competitions/EuskadiOpen2014/results/by_person#2009ORTI01) |
 | 0 | [Alejandro Riveiro Rodríguez](https://www.worldcubeassociation.org/persons/2008RODR01) | [Murcia Open 2009](https://www.worldcubeassociation.org/competitions/MurciaOpen2009/results/by_person#2008RODR01) |
 | 0 | [Alejandro Riveiro Rodríguez](https://www.worldcubeassociation.org/persons/2008RODR01) | [French Open 2009](https://www.worldcubeassociation.org/competitions/FrenchOpen2009/results/by_person#2008RODR01) |
 | 0 | [Alejandro Riveiro Rodríguez](https://www.worldcubeassociation.org/persons/2008RODR01) | [Barcelona Open 2009](https://www.worldcubeassociation.org/competitions/BarcelonaOpen2009/results/by_person#2008RODR01) |
@@ -1136,7 +1137,7 @@
 | 0 | [Rodrigo Septién Rodríguez](https://www.worldcubeassociation.org/persons/2008SEPT01) | [Murcia Open 2010](https://www.worldcubeassociation.org/competitions/MurciaOpen2010/results/by_person#2008SEPT01) |
 | 0 | [Rodrigo Septién Rodríguez](https://www.worldcubeassociation.org/persons/2008SEPT01) | [Madrid Open 2010](https://www.worldcubeassociation.org/competitions/MadridOpen2010/results/by_person#2008SEPT01) |
 | 0 | [Rodrigo Septién Rodríguez](https://www.worldcubeassociation.org/persons/2008SEPT01) | [Zaragoza Open 2010](https://www.worldcubeassociation.org/competitions/ZaragozaOpen2010/results/by_person#2008SEPT01) |
-| 0 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | [Archena Open 2015](https://www.worldcubeassociation.org/competitions/ArchenaOpen2015/results/by_person#2009TIRA01) |
+| 0 | [Rodrigo Septién Rodríguez](https://www.worldcubeassociation.org/persons/2008SEPT01) | [Madrid Open Rubik 2010](https://www.worldcubeassociation.org/competitions/MadridOpenRubik2010/results/by_person#2008SEPT01) |
 | 0 | [Pablo Aguilar Dominguez](https://www.worldcubeassociation.org/persons/2010AGUI04) | [Castellon Open 2011](https://www.worldcubeassociation.org/competitions/CastellonOpen2011/results/by_person#2010AGUI04) |
 | 0 | [Pablo Aguilar Dominguez](https://www.worldcubeassociation.org/persons/2010AGUI04) | [Barcelona Open 2011](https://www.worldcubeassociation.org/competitions/BarcelonaSummerOpen2011/results/by_person#2010AGUI04) |
 | 0 | [Pablo Aguilar Dominguez](https://www.worldcubeassociation.org/persons/2010AGUI04) | [Spanish Championship 2011](https://www.worldcubeassociation.org/competitions/SpanishChampionship2011/results/by_person#2010AGUI04) |
@@ -1154,7 +1155,7 @@
 | 0 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | [Spanish Championship 2011](https://www.worldcubeassociation.org/competitions/SpanishChampionship2011/results/by_person#2010GARC02) |
 | 0 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | [Rubikaz Anniversary Open 2012](https://www.worldcubeassociation.org/competitions/Rubikaz10thAnniversary2012/results/by_person#2010GARC02) |
 | 0 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | [Euro 2012](https://www.worldcubeassociation.org/competitions/Euro2012/results/by_person#2010GARC02) |
-| 0 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | [Euskadi Open 2014](https://www.worldcubeassociation.org/competitions/EuskadiOpen2014/results/by_person#2009ORTI01) |
+| 0 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | [Spanish Championship 2012](https://www.worldcubeassociation.org/competitions/SpanishChampionship2012/results/by_person#2010GARC02) |
 | 0 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | [Cerbuna Open 2015](https://www.worldcubeassociation.org/competitions/CerbunaOpen2015/results/by_person#2009ORTI01) |
 | 0 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | [Basauri Open 2015](https://www.worldcubeassociation.org/competitions/BasauriOpen2015/results/by_person#2009ORTI01) |
 | 0 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | [Plentzia Open 2016](https://www.worldcubeassociation.org/competitions/PlentziaOpen2016/results/by_person#2009ORTI01) |
@@ -1172,6 +1173,7 @@
 | 0 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | [French Open 2010](https://www.worldcubeassociation.org/competitions/FrenchOpen2010/results/by_person#2009TIRA01) |
 | 0 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | [Italian Open 2010](https://www.worldcubeassociation.org/competitions/CubeNRoll2010/results/by_person#2009TIRA01) |
 | 0 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | [Euro 2014](https://www.worldcubeassociation.org/competitions/Euro2014/results/by_person#2009TIRA01) |
+| 0 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | [Archena Open 2015](https://www.worldcubeassociation.org/competitions/ArchenaOpen2015/results/by_person#2009TIRA01) |
 
 ### Nacional
 
@@ -1180,27 +1182,27 @@
 | 12 | [David Calvo Vivas](https://www.worldcubeassociation.org/persons/2005CALV02) | [Dutch Open 2007](https://www.worldcubeassociation.org/competitions/DutchOpen2007/results/by_person#2005CALV02) |
 | 8 | [David Calvo Vivas](https://www.worldcubeassociation.org/persons/2005CALV02) | [Spain 2006](https://www.worldcubeassociation.org/competitions/Spain2006/results/by_person#2005CALV02) |
 | 8 | [Antonio Gallego Zambrano](https://www.worldcubeassociation.org/persons/2004GALL01) | [Polish Open 2005](https://www.worldcubeassociation.org/competitions/PolishOpen2005/results/by_person#2004GALL01) |
-| 7 | [David Calvo Vivas](https://www.worldcubeassociation.org/persons/2005CALV02) | [Murcia Open 2007](https://www.worldcubeassociation.org/competitions/MurciaOpen2007/results/by_person#2005CALV02) |
-| 7 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | [Couffoul'Events 2024](https://www.worldcubeassociation.org/competitions/CouffoulEvents2024/results/by_person#2021SAMP01) |
-| 7 | [David Calvo Vivas](https://www.worldcubeassociation.org/persons/2005CALV02) | [Euro 2006](https://www.worldcubeassociation.org/competitions/Euro2006/results/by_person#2005CALV02) |
 | 7 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | [Castellon Open 2013](https://www.worldcubeassociation.org/competitions/CastellonOpen2013/results/by_person#2011SANC02) |
+| 7 | [David Calvo Vivas](https://www.worldcubeassociation.org/persons/2005CALV02) | [Euro 2006](https://www.worldcubeassociation.org/competitions/Euro2006/results/by_person#2005CALV02) |
+| 7 | [David Calvo Vivas](https://www.worldcubeassociation.org/persons/2005CALV02) | [Murcia Open 2007](https://www.worldcubeassociation.org/competitions/MurciaOpen2007/results/by_person#2005CALV02) |
 | 7 | [Ernesto Fernández Regueira](https://www.worldcubeassociation.org/persons/2004FERN01) | [World Championship 2005](https://www.worldcubeassociation.org/competitions/WC2005/results/by_person#2004FERN01) |
 | 7 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | [Santpedor Open 2024](https://www.worldcubeassociation.org/competitions/SantpedorOpen2024/results/by_person#2021SAMP01) |
+| 7 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | [Couffoul'Events 2024](https://www.worldcubeassociation.org/competitions/CouffoulEvents2024/results/by_person#2021SAMP01) |
 | 6 | [David Calvo Vivas](https://www.worldcubeassociation.org/persons/2005CALV02) | [Spanish Open 2007](https://www.worldcubeassociation.org/competitions/SpanishOpen2007/results/by_person#2005CALV02) |
-| 6 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | [IPM Open 2017](https://www.worldcubeassociation.org/competitions/IPMOpen2017/results/by_person#2011SANC02) |
 | 6 | [David Calvo Vivas](https://www.worldcubeassociation.org/persons/2005CALV02) | [Spain 2005](https://www.worldcubeassociation.org/competitions/Spain2005/results/by_person#2005CALV02) |
-| 5 | [Alejandro Riveiro Rodríguez](https://www.worldcubeassociation.org/persons/2008RODR01) | [Toulouse Open 2010](https://www.worldcubeassociation.org/competitions/ToulouseOpen2010/results/by_person#2008RODR01) |
-| 5 | [Pablo Aguilar Dominguez](https://www.worldcubeassociation.org/persons/2010AGUI04) | [Granada Open 2012](https://www.worldcubeassociation.org/competitions/GranadaOpen2012/results/by_person#2010AGUI04) |
-| 5 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | [Tuam Re-Open Saturday 2021](https://www.worldcubeassociation.org/competitions/TuamSaturday2021/results/by_person#2012GONZ10) |
-| 5 | [Guillermo Conde Gil](https://www.worldcubeassociation.org/persons/2008COND01) | [Madrid Open 2010](https://www.worldcubeassociation.org/competitions/MadridOpen2010/results/by_person#2008COND01) |
-| 5 | [Guillermo Conde Gil](https://www.worldcubeassociation.org/persons/2008COND01) | [Barcelona Open 2010](https://www.worldcubeassociation.org/competitions/BarcelonaOpen2010/results/by_person#2008COND01) |
-| 5 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | [Euro 2014](https://www.worldcubeassociation.org/competitions/Euro2014/results/by_person#2011SANC02) |
+| 6 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | [IPM Open 2017](https://www.worldcubeassociation.org/competitions/IPMOpen2017/results/by_person#2011SANC02) |
 | 5 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | [MIR Open 2013](https://www.worldcubeassociation.org/competitions/MIROpen2013/results/by_person#2011SANC02) |
-| 5 | [Alejandro Riveiro Rodríguez](https://www.worldcubeassociation.org/persons/2008RODR01) | [Barcelona Open 2009](https://www.worldcubeassociation.org/competitions/BarcelonaOpen2009/results/by_person#2008RODR01) |
-| 5 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | [Parets Open 2024](https://www.worldcubeassociation.org/competitions/ParetsOpen2024/results/by_person#2021SAMP01) |
-| 5 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | [Ivars d'Urgell Open 2024](https://www.worldcubeassociation.org/competitions/IvarsdUrgellOpen2024/results/by_person#2021SAMP01) |
-| 5 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | [Spanish Championship 2023](https://www.worldcubeassociation.org/competitions/SpanishChampionship2023/results/by_person#2021SAMP01) |
+| 5 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | [Tuam Re-Open Saturday 2021](https://www.worldcubeassociation.org/competitions/TuamSaturday2021/results/by_person#2012GONZ10) |
+| 5 | [Pablo Aguilar Dominguez](https://www.worldcubeassociation.org/persons/2010AGUI04) | [Granada Open 2012](https://www.worldcubeassociation.org/competitions/GranadaOpen2012/results/by_person#2010AGUI04) |
 | 5 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | [Euro 2012](https://www.worldcubeassociation.org/competitions/Euro2012/results/by_person#2010GARC02) |
+| 5 | [Alejandro Riveiro Rodríguez](https://www.worldcubeassociation.org/persons/2008RODR01) | [Barcelona Open 2009](https://www.worldcubeassociation.org/competitions/BarcelonaOpen2009/results/by_person#2008RODR01) |
+| 5 | [Alejandro Riveiro Rodríguez](https://www.worldcubeassociation.org/persons/2008RODR01) | [Toulouse Open 2010](https://www.worldcubeassociation.org/competitions/ToulouseOpen2010/results/by_person#2008RODR01) |
+| 5 | [Guillermo Conde Gil](https://www.worldcubeassociation.org/persons/2008COND01) | [Barcelona Open 2010](https://www.worldcubeassociation.org/competitions/BarcelonaOpen2010/results/by_person#2008COND01) |
+| 5 | [Guillermo Conde Gil](https://www.worldcubeassociation.org/persons/2008COND01) | [Madrid Open 2010](https://www.worldcubeassociation.org/competitions/MadridOpen2010/results/by_person#2008COND01) |
+| 5 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | [Spanish Championship 2023](https://www.worldcubeassociation.org/competitions/SpanishChampionship2023/results/by_person#2021SAMP01) |
+| 5 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | [Euro 2014](https://www.worldcubeassociation.org/competitions/Euro2014/results/by_person#2011SANC02) |
+| 5 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | [Ivars d'Urgell Open 2024](https://www.worldcubeassociation.org/competitions/IvarsdUrgellOpen2024/results/by_person#2021SAMP01) |
+| 5 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | [Parets Open 2024](https://www.worldcubeassociation.org/competitions/ParetsOpen2024/results/by_person#2021SAMP01) |
 
 
 <a href="https://github.com/venturamargri/wca_statistics_es" class="github-corner" aria-label="View source on Github"><svg width="80" height="80" viewBox="0 0 250 250" style="fill:#151513; color:#fff; position: absolute; top: 0; border: 0; right: 0;" aria-hidden="true"><path d="M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z"></path><path d="M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2" fill="currentColor" style="transform-origin: 130px 106px;" class="octo-arm"></path><path d="M115.0,115.0 C114.9,115.1 118.7,116.5 119.8,115.4 L133.7,101.6 C136.9,99.2 139.9,98.4 142.2,98.6 C133.8,88.0 127.5,74.4 143.8,58.0 C148.5,53.4 154.0,51.2 159.7,51.0 C160.3,49.4 163.2,43.6 171.4,40.1 C171.4,40.1 176.1,42.5 178.8,56.2 C183.1,58.6 187.2,61.8 190.9,65.4 C194.5,69.0 197.7,73.2 200.1,77.6 C213.8,80.2 216.3,84.9 216.3,84.9 C212.7,93.1 206.9,96.0 205.4,96.6 C205.1,102.4 203.0,107.8 198.3,112.5 C181.9,128.9 168.3,122.5 157.7,114.1 C157.9,116.9 156.7,120.9 152.7,124.9 L141.0,136.5 C139.8,137.7 141.6,141.9 141.8,141.8 Z" fill="currentColor" class="octo-body"></path></svg></a><style>.github-corner:hover .octo-arm{animation:octocat-wave 560ms ease-in-out}@keyframes octocat-wave{0%,100%{transform:rotate(0)}20%,60%{transform:rotate(-25deg)}40%,80%{transform:rotate(10deg)}}@media (max-width:500px){.github-corner:hover .octo-arm{animation:none}.github-corner .octo-arm{animation:octocat-wave 560ms ease-in-out}}</style>

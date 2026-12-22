@@ -1,7 +1,7 @@
 ## Mejores podios en competiciones en España
 
 *Nota: Podios en competiciones celebradas en España, independientemente de la nacionalidad de los medallistas.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -209,10 +209,10 @@
 | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026) | [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) (3.60), [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) (3.63), [Aitor Javier Rubio Pozuelo](https://www.worldcubeassociation.org/persons/2022POZU01) (3.66) | 10.89 |
 | [Mirasierra Open 2026](https://www.worldcubeassociation.org/competitions/MirasierraOpen2026) | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) (3.34), [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) (4.05), [Aitor Javier Rubio Pozuelo](https://www.worldcubeassociation.org/persons/2022POZU01) (4.20) | 11.59 |
 | [Arganda Open 2026](https://www.worldcubeassociation.org/competitions/ArgandaOpen2026) | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) (3.30), [Rodrigo Delgado Martínez](https://www.worldcubeassociation.org/persons/2022MART63) (4.07), [Aitor Javier Rubio Pozuelo](https://www.worldcubeassociation.org/persons/2022POZU01) (4.28) | 11.65 |
+| [Madrid Chess Open 2026](https://www.worldcubeassociation.org/competitions/MadridChessOpen2026) | [Hugo Barjollo Morales](https://www.worldcubeassociation.org/persons/2024MORA08) (3.89), [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) (4.01), [Aitor Javier Rubio Pozuelo](https://www.worldcubeassociation.org/persons/2022POZU01) (4.20) | 12.10 |
 | [Madrid Miniopen 2026](https://www.worldcubeassociation.org/competitions/MadridMiniopen2026) | [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) (3.20), [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) (4.32), [Alex Mora](https://www.worldcubeassociation.org/persons/2025MORA11) (4.68) | 12.20 |
 | [Móstoles Open 2026](https://www.worldcubeassociation.org/competitions/MostolesOpen2026) | [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) (2.85), [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) (4.86), [Fernando Granado Torres](https://www.worldcubeassociation.org/persons/2022TORR12) (4.93) | 12.64 |
 | [Alcobendas Open 2026](https://www.worldcubeassociation.org/competitions/AlcobendasOpen2026) | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) (3.65), [Aitor Javier Rubio Pozuelo](https://www.worldcubeassociation.org/persons/2022POZU01) (4.37), [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) (4.98) | 13.00 |
-| [Getafe Open 2026](https://www.worldcubeassociation.org/competitions/GetafeOpen2026) | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) (4.08), [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) (4.37), [Aitor Javier Rubio Pozuelo](https://www.worldcubeassociation.org/persons/2022POZU01) (4.57) | 13.02 |
 
 ### Skewb
 

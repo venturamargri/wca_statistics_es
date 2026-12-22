@@ -1,7 +1,7 @@
 ## Más comunidades autónomas distintas con podios
 
 *Nota: Competidores españoles que han conseguido al menos un podio oficial en más comunidades o ciudades autónomas distintas de España.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 | Persona | Comunidades | Comunidades autónomas |
 | :--- | ---: | :--- |

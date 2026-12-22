@@ -1,7 +1,7 @@
 ## Menor % de competiciones disputadas en la comunidad autónoma de la primera competición
 
 *Nota: Comunidad o ciudad autónoma calculada a partir de las coordenadas de la competición (17 comunidades autónomas y 2 ciudades autónomas). Porcentaje de competiciones disputadas en la comunidad autónoma del debut respecto al total de competiciones (incluyendo extranjero). Mínimo 10 competiciones.The ratio is computed against all competitions attended, including those abroad. Requires at least 10 total competitions.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 | Persona | Primera competición | Comunidad autónoma | En la comunidad autónoma | Total | Porcentaje |
 | :--- | :--- | :--- | ---: | ---: | ---: |
@@ -14,7 +14,7 @@
 | [David Ruscalleda Gómez](https://www.worldcubeassociation.org/persons/2013GOME02) | [Gernika Open 2013](https://www.worldcubeassociation.org/competitions/GernikaOpen2013) | País Vasco | 1 | 34 | 2.9% |
 | [Astrid Gómez Martin](https://www.worldcubeassociation.org/persons/2022MART26) | [Lleida Open 2022](https://www.worldcubeassociation.org/competitions/LleidaOpen2022) | Cataluña | 2 | 67 | 3.0% |
 | [Lía Medina Ortells](https://www.worldcubeassociation.org/persons/2022MEDI03) | [Iruña Open 2022](https://www.worldcubeassociation.org/competitions/IrunaOpen2022) | Comunidad Foral de Navarra | 1 | 32 | 3.1% |
-| [Miguel Valero Olmo](https://www.worldcubeassociation.org/persons/2023VALE42) | [ZGZ Open 2023](https://www.worldcubeassociation.org/competitions/ZGZOpen2023) | Aragón | 1 | 31 | 3.2% |
+| [Miguel Valero Olmo](https://www.worldcubeassociation.org/persons/2023VALE42) | [ZGZ Open 2023](https://www.worldcubeassociation.org/competitions/ZGZOpen2023) | Aragón | 1 | 32 | 3.1% |
 | [Enrique De Vicente Carrasquilla](https://www.worldcubeassociation.org/persons/2023CARR07) | [Amore Open 2023](https://www.worldcubeassociation.org/competitions/AmoreOpen2023) | País Vasco | 1 | 29 | 3.4% |
 | [Carlos Cascos González](https://www.worldcubeassociation.org/persons/2022GONZ04) | [Iruña Open 2022](https://www.worldcubeassociation.org/competitions/IrunaOpen2022) | Comunidad Foral de Navarra | 2 | 54 | 3.7% |
 | [Alberto Pisa Ibarz](https://www.worldcubeassociation.org/persons/2022IBAR02) | [Bilbao Open 2022](https://www.worldcubeassociation.org/competitions/BilbaoOpen2022) | País Vasco | 1 | 26 | 3.8% |
@@ -38,10 +38,10 @@
 | [Rubén Jiménez Márquez](https://www.worldcubeassociation.org/persons/2007JIME01) | [Spanish Championship 2007](https://www.worldcubeassociation.org/competitions/Spain2007) | Cataluña | 1 | 16 | 6.2% |
 | [Zhiqi Zhou Xie](https://www.worldcubeassociation.org/persons/2023XIEZ01) | [Lazarillo Open 2023](https://www.worldcubeassociation.org/competitions/LazarilloOpen2023) | Castilla y León | 1 | 16 | 6.2% |
 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | [Campeonato de España 2022](https://www.worldcubeassociation.org/competitions/SpanishChampionship2022) | Comunidad de Madrid | 5 | 78 | 6.4% |
+| [Rafael Saez Ribas](https://www.worldcubeassociation.org/persons/2014RIBA01) | [Murcia Open 2014](https://www.worldcubeassociation.org/competitions/MurciaOpen2014) | Región de Murcia | 2 | 31 | 6.5% |
 | [Izan Cantero Herrera](https://www.worldcubeassociation.org/persons/2018HERR18) | [Fuengirola Cubea 2018](https://www.worldcubeassociation.org/competitions/FuengirolaCubea2018) | Andalucía | 1 | 15 | 6.7% |
 | [José Javier Gázquez Navarro](https://www.worldcubeassociation.org/persons/2017NAVA01) | [Imaginalia Open 2017](https://www.worldcubeassociation.org/competitions/ImaginaliaOpen2017) | Castilla-La Mancha | 1 | 15 | 6.7% |
 | [Liam Nilsson González](https://www.worldcubeassociation.org/persons/2023GONZ35) | [X-Madrid Open 2023](https://www.worldcubeassociation.org/competitions/XMadridOpen2023) | Comunidad de Madrid | 1 | 15 | 6.7% |
-| [Rafael Saez Ribas](https://www.worldcubeassociation.org/persons/2014RIBA01) | [Murcia Open 2014](https://www.worldcubeassociation.org/competitions/MurciaOpen2014) | Región de Murcia | 2 | 30 | 6.7% |
 | [Javier Fernandes Chornet](https://www.worldcubeassociation.org/persons/2010CHOR01) | [Zaragoza Open 2010](https://www.worldcubeassociation.org/competitions/ZaragozaOpen2010) | Aragón | 2 | 29 | 6.9% |
 | [Irene Rábago Bagüés](https://www.worldcubeassociation.org/persons/2022BAGU01) | [Lazarillo Open 2022](https://www.worldcubeassociation.org/competitions/LazarilloOpen2022) | Castilla y León | 3 | 43 | 7.0% |
 | [Alejandro Albor Soto](https://www.worldcubeassociation.org/persons/2023SOTO18) | [Camino de la Plata Open 2023](https://www.worldcubeassociation.org/competitions/CaminodelaPlataOpen2023) | Castilla y León | 1 | 14 | 7.1% |

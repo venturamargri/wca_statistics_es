@@ -1,7 +1,7 @@
 ## Mejor resultado fuera del podio
 
 *Nota: Solo se tienen en cuenta finales disputadas por competidores españoles en cualquier competición.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -178,11 +178,11 @@
 | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | 2.09 | **4.00** | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026/results/all#eclock_f) | 9 |
 | [Alex Mora](https://www.worldcubeassociation.org/persons/2025MORA11) | 3.67 | **4.31** | [Arganda Open 2026](https://www.worldcubeassociation.org/competitions/ArgandaOpen2026/results/all#eclock_f) | 4 |
 | [Miguel Valero Olmo](https://www.worldcubeassociation.org/persons/2023VALE42) | 3.80 | **4.33** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#eclock_f) | 6 |
+| [Miguel Valero Olmo](https://www.worldcubeassociation.org/persons/2023VALE42) | 4.13 | **4.45** | [Madrid Chess Open 2026](https://www.worldcubeassociation.org/competitions/MadridChessOpen2026/results/all#eclock_c) | 4 |
 | [Alex Mora](https://www.worldcubeassociation.org/persons/2025MORA11) | 4.17 | **4.59** | [Getafe Open 2026](https://www.worldcubeassociation.org/competitions/GetafeOpen2026/results/all#eclock_f) | 4 |
 | [Rodrigo Delgado Martínez](https://www.worldcubeassociation.org/persons/2022MART63) | 3.16 | **4.67** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026/results/all#eclock_f) | 7 |
 | [Alex Mora](https://www.worldcubeassociation.org/persons/2025MORA11) | 3.99 | **4.78** | [X-Madrid Open 2026](https://www.worldcubeassociation.org/competitions/XMadridOpen2026/results/all#eclock_f) | 4 |
 | [Rodrigo Delgado Martínez](https://www.worldcubeassociation.org/persons/2022MART63) | 4.16 | **4.79** | [Getafe Open 2026](https://www.worldcubeassociation.org/competitions/GetafeOpen2026/results/all#eclock_f) | 5 |
-| [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) | 2.15 | **4.90** | [Arganda Open 2026](https://www.worldcubeassociation.org/competitions/ArgandaOpen2026/results/all#eclock_f) | 5 |
 
 ### Skewb
 

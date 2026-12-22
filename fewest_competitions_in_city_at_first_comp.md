@@ -1,11 +1,11 @@
 ## Menor % de competiciones disputadas en la misma ciudad que la primera competición
 
 *Nota: Calcula qué porcentaje del total de competiciones de un competidor español (incluyendo el extranjero) tuvo lugar en la ciudad de su debut. Mínimo 10 competiciones.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 | Persona | Primera competición | Ciudad | En la ciudad | Total | Porcentaje |
 | :--- | :--- | :--- | ---: | ---: | ---: |
-| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | [Madrid Open 2013](https://www.worldcubeassociation.org/competitions/MadridOpen2013) | San Sebastian de los Reyes - Madrid | 1 | 159 | 0.6% |
+| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | [Madrid Open 2013](https://www.worldcubeassociation.org/competitions/MadridOpen2013) | San Sebastian de los Reyes - Madrid | 1 | 160 | 0.6% |
 | [Rafael Rodriguez Santana](https://www.worldcubeassociation.org/persons/2012SANT12) | [Rubikaz 10th Anniversary Open 2012](https://www.worldcubeassociation.org/competitions/Rubikaz10thAnniversary2012) | Puente Tocinos | 1 | 140 | 0.7% |
 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | [Alicante Open 2016](https://www.worldcubeassociation.org/competitions/AlicanteOpen2016) | Alicante | 1 | 140 | 0.7% |
 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | [Mijas Open 2015](https://www.worldcubeassociation.org/competitions/MijasOpen2015) | Mijas, Málaga | 1 | 140 | 0.7% |
@@ -27,7 +27,7 @@
 | [Astrid Gómez Martin](https://www.worldcubeassociation.org/persons/2022MART26) | [Lleida Open 2022](https://www.worldcubeassociation.org/competitions/LleidaOpen2022) | Lleida | 1 | 67 | 1.5% |
 | [Luis J. Iáñez](https://www.worldcubeassociation.org/persons/2009PARE02) | [Spanish Championship 2009](https://www.worldcubeassociation.org/competitions/SpanishChampionship2009) | San Martín de la Vega | 1 | 67 | 1.5% |
 | [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | [Montgròs Open 2015](https://www.worldcubeassociation.org/competitions/MontgrosOpen2015) | Sant Pere de Ribes, Barcelona | 1 | 66 | 1.5% |
-| [Diego Serrano Martínez](https://www.worldcubeassociation.org/persons/2016MART91) | [Dual Games Alicante 2016](https://www.worldcubeassociation.org/competitions/DualGamesAlicante2016) | Alicante | 1 | 65 | 1.5% |
+| [Diego Serrano Martínez](https://www.worldcubeassociation.org/persons/2016MART91) | [Dual Games Alicante 2016](https://www.worldcubeassociation.org/competitions/DualGamesAlicante2016) | Alicante | 1 | 66 | 1.5% |
 | [Sergio Chaparro Díaz-Cano](https://www.worldcubeassociation.org/persons/2023DIAZ45) | [Sum of Ranks Granada 2023](https://www.worldcubeassociation.org/competitions/SumofRanksGranada2023) | Maracena, Granada | 1 | 65 | 1.5% |
 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | [Valencia Open 2015](https://www.worldcubeassociation.org/competitions/ValenciaOpen2015) | Valencia | 3 | 181 | 1.7% |
 | [Adrián Martínez Macías](https://www.worldcubeassociation.org/persons/2013MACI01) | [Madrid Open 2013](https://www.worldcubeassociation.org/competitions/MadridOpen2013) | San Sebastian de los Reyes - Madrid | 1 | 60 | 1.7% |
@@ -38,8 +38,8 @@
 | [Leny De Pablo Hosty](https://www.worldcubeassociation.org/persons/2023HOST01) | [Balaguer Medieval 2023](https://www.worldcubeassociation.org/competitions/BalaguerMedieval2023) | Balaguer, Lleida | 1 | 51 | 2.0% |
 | [Asier Cardoso Sánchez](https://www.worldcubeassociation.org/persons/2009SANC06) | [Spanish Championship 2009](https://www.worldcubeassociation.org/competitions/SpanishChampionship2009) | San Martín de la Vega | 1 | 50 | 2.0% |
 | [Daniel Cofreces Jaureguizar](https://www.worldcubeassociation.org/persons/2011COFR01) | [Barcelona Rubik's Summer Open 2011](https://www.worldcubeassociation.org/competitions/BarcelonaSummerOpen2011) | Sant Cugat (Barcelona) | 1 | 50 | 2.0% |
+| [Raúl Serrano Martínez](https://www.worldcubeassociation.org/persons/2017MART16) | [Alzira mueve las piezas 2017](https://www.worldcubeassociation.org/competitions/Alziramuevelaspiezas2017) | Alzira, Valencia | 1 | 49 | 2.0% |
 | [Alejandro Soriano Compta](https://www.worldcubeassociation.org/persons/2018SORI06) | [El Escorial Open 2018](https://www.worldcubeassociation.org/competitions/ElEscorialOpen2018) | El Escorial, Madrid | 1 | 48 | 2.1% |
-| [Raúl Serrano Martínez](https://www.worldcubeassociation.org/persons/2017MART16) | [Alzira mueve las piezas 2017](https://www.worldcubeassociation.org/competitions/Alziramuevelaspiezas2017) | Alzira, Valencia | 1 | 48 | 2.1% |
 | [Xènia Subirats](https://www.worldcubeassociation.org/persons/2016SUBI02) | [Arnold Open 2016](https://www.worldcubeassociation.org/competitions/ArnoldOpen2016) | L'Hospitalet de Llobregat | 1 | 48 | 2.1% |
 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | [Murcia Open 2010](https://www.worldcubeassociation.org/competitions/MurciaOpen2010) | Puente Tocinos | 3 | 141 | 2.1% |
 | [Enzo Perez De Sousa](https://www.worldcubeassociation.org/persons/2023SOUS01) | [FMC Spain 2023](https://www.worldcubeassociation.org/competitions/FMCSpain2023) | Multiple cities | 1 | 46 | 2.2% |
@@ -49,7 +49,7 @@
 | [Elisabet Delgado Mas](https://www.worldcubeassociation.org/persons/2011DELG01) | [Barcelona Rubik's Summer Open 2011](https://www.worldcubeassociation.org/competitions/BarcelonaSummerOpen2011) | Sant Cugat (Barcelona) | 1 | 43 | 2.3% |
 | [Guillermo Conde Gil](https://www.worldcubeassociation.org/persons/2008COND01) | [Spanish Championship 2008](https://www.worldcubeassociation.org/competitions/Spain2008) | La Coruña | 1 | 43 | 2.3% |
 | [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01) | [Aldeilla Winter Open 2025](https://www.worldcubeassociation.org/competitions/AldeillaWinterOpen2025) | Santa María del Águila, Almería | 1 | 43 | 2.3% |
-| [Mikel Pérez Iniesto](https://www.worldcubeassociation.org/persons/2017INIE02) | [Quijote Open 2017](https://www.worldcubeassociation.org/competitions/QuijoteOpen2017) | Argamasilla de Alba, Ciudad Real | 2 | 85 | 2.4% |
+| [Mikel Pérez Iniesto](https://www.worldcubeassociation.org/persons/2017INIE02) | [Quijote Open 2017](https://www.worldcubeassociation.org/competitions/QuijoteOpen2017) | Argamasilla de Alba, Ciudad Real | 2 | 86 | 2.3% |
 | [Almudena Gómez-Sancha López-Barajas](https://www.worldcubeassociation.org/persons/2022GOME03) | [Ronda Open 2022](https://www.worldcubeassociation.org/competitions/RondaOpen2022) | Ronda, Málaga | 1 | 42 | 2.4% |
 | [Peio Calonge Aurtenetxe](https://www.worldcubeassociation.org/persons/2019CALO01) | [Euskadi Open Portugalete 2019](https://www.worldcubeassociation.org/competitions/EuskadiOpenPortugalete2019) | Portugalete | 1 | 42 | 2.4% |
 | [Jaime Calzado Gomez](https://www.worldcubeassociation.org/persons/2018GOME06) | [Guildford Open 2018](https://www.worldcubeassociation.org/competitions/GuildfordOpen2018) | Guildford, Surrey | 2 | 83 | 2.4% |
@@ -67,8 +67,8 @@
 | [Ángel Quintana Mota](https://www.worldcubeassociation.org/persons/2022MOTA01) | [Dacada San Fernando Open 2022](https://www.worldcubeassociation.org/competitions/DacadaSanFernandoOpen2022) | San Fernando, Cádiz | 1 | 38 | 2.6% |
 | [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) | [Getafe Continúa 2020](https://www.worldcubeassociation.org/competitions/GetafeContinua2020) | Getafe, Madrid | 1 | 37 | 2.7% |
 | [Marisa Revaliente Ruiz](https://www.worldcubeassociation.org/persons/2022RUIZ02) | [Ronda Open 2022](https://www.worldcubeassociation.org/competitions/RondaOpen2022) | Ronda, Málaga | 1 | 37 | 2.7% |
+| [Adriano Pallares](https://www.worldcubeassociation.org/persons/2018PALL03) | [Ticino Open 2018](https://www.worldcubeassociation.org/competitions/TicinoOpen2018) | Carabbia | 1 | 36 | 2.8% |
 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | [Basauri Open 2012](https://www.worldcubeassociation.org/competitions/BasauriOpen2012) | Basauri (Bilbao) | 3 | 106 | 2.8% |
-| [Adriano Pallares](https://www.worldcubeassociation.org/persons/2018PALL03) | [Ticino Open 2018](https://www.worldcubeassociation.org/competitions/TicinoOpen2018) | Carabbia | 1 | 35 | 2.9% |
 | [Gonzalo Blanco Herrero](https://www.worldcubeassociation.org/persons/2015HERR12) | [Spanish Championship 2015](https://www.worldcubeassociation.org/competitions/SpanishChampionship2015) | Granada | 1 | 35 | 2.9% |
 | [Jacobo Vélez Gómez](https://www.worldcubeassociation.org/persons/2024GOME34) | [Lazarillo Open 2024](https://www.worldcubeassociation.org/competitions/LazarilloOpen2024) | Salamanca | 1 | 35 | 2.9% |
 | [Nur Navarro Figueras](https://www.worldcubeassociation.org/persons/2024FIGU06) | [El Masnou Open 2024](https://www.worldcubeassociation.org/competitions/ElMasnouOpen2024) | El Masnou | 1 | 35 | 2.9% |
@@ -77,18 +77,18 @@
 | [Leovigildo Sánchez Casado](https://www.worldcubeassociation.org/persons/2009CASA01) | [French Open 2009](https://www.worldcubeassociation.org/competitions/FrenchOpen2009) | Serris (Paris) | 1 | 34 | 2.9% |
 | [María Ángeles García Franco](https://www.worldcubeassociation.org/persons/2018FRAN17) | [El Escorial Open 2018](https://www.worldcubeassociation.org/competitions/ElEscorialOpen2018) | El Escorial, Madrid | 1 | 34 | 2.9% |
 | [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) | [Archena Open 2022](https://www.worldcubeassociation.org/competitions/ArchenaOpen2022) | Archena, Murcia | 2 | 67 | 3.0% |
+| [Cristina Ruiz Fernández](https://www.worldcubeassociation.org/persons/2024FERN23) | [Bayonne Atoutcubes Open 2024](https://www.worldcubeassociation.org/competitions/BayonneAtoutcubesOpen2024) | Bayonne | 1 | 32 | 3.1% |
 | [Lía Medina Ortells](https://www.worldcubeassociation.org/persons/2022MEDI03) | [Iruña Open 2022](https://www.worldcubeassociation.org/competitions/IrunaOpen2022) | Pamplona, Navarra | 1 | 32 | 3.1% |
 | [Manuel López Sheriff](https://www.worldcubeassociation.org/persons/2007LOPE01) | [Spanish Open 2007](https://www.worldcubeassociation.org/competitions/SpanishOpen2007) | Murcia | 1 | 32 | 3.1% |
+| [Miguel Valero Olmo](https://www.worldcubeassociation.org/persons/2023VALE42) | [ZGZ Open 2023](https://www.worldcubeassociation.org/competitions/ZGZOpen2023) | Zaragoza | 1 | 32 | 3.1% |
 | [Unai Castillo Erro](https://www.worldcubeassociation.org/persons/2017ERRO01) | [Basauri Open 2017](https://www.worldcubeassociation.org/competitions/BasauriOpen2017) | Basauri (País Vasco) | 1 | 32 | 3.1% |
 | [Marcos Ameijeiras Moreno](https://www.worldcubeassociation.org/persons/2008MORE01) | [Madrid Open 2008](https://www.worldcubeassociation.org/competitions/MadridOpen2008) | Madrid | 4 | 126 | 3.2% |
 | [Celia López Martín](https://www.worldcubeassociation.org/persons/2014MART44) | [Camarma Open 2014](https://www.worldcubeassociation.org/competitions/CamarmaOpen2014) | Camarma de Esteruelas, Madrid | 1 | 31 | 3.2% |
-| [Cristina Ruiz Fernández](https://www.worldcubeassociation.org/persons/2024FERN23) | [Bayonne Atoutcubes Open 2024](https://www.worldcubeassociation.org/competitions/BayonneAtoutcubesOpen2024) | Bayonne | 1 | 31 | 3.2% |
 | [Leire Azurmendi Largo](https://www.worldcubeassociation.org/persons/2023LARG01) | [Erandio TxikiOpen 2023](https://www.worldcubeassociation.org/competitions/ErandioTxikiOpen2023) | Erandio, Bizkaia | 1 | 31 | 3.2% |
-| [Miguel Valero Olmo](https://www.worldcubeassociation.org/persons/2023VALE42) | [ZGZ Open 2023](https://www.worldcubeassociation.org/competitions/ZGZOpen2023) | Zaragoza | 1 | 31 | 3.2% |
+| [Rafael Saez Ribas](https://www.worldcubeassociation.org/persons/2014RIBA01) | [Murcia Open 2014](https://www.worldcubeassociation.org/competitions/MurciaOpen2014) | Puente Tocinos, Murcia | 1 | 31 | 3.2% |
 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | [Lleida Winter Open 2023](https://www.worldcubeassociation.org/competitions/LleidaWinter2023) | Lleida | 2 | 62 | 3.2% |
 | [Héctor Sanchis Miedes](https://www.worldcubeassociation.org/persons/2022MIED01) | [Burjassot Open 2022](https://www.worldcubeassociation.org/competitions/BurjassotOpen2022) | Burjassot | 1 | 30 | 3.3% |
 | [Nadia Ghadban Gimeno](https://www.worldcubeassociation.org/persons/2017GIME01) | [Alzira mueve las piezas 2017](https://www.worldcubeassociation.org/competitions/Alziramuevelaspiezas2017) | Alzira, Valencia | 1 | 30 | 3.3% |
-| [Rafael Saez Ribas](https://www.worldcubeassociation.org/persons/2014RIBA01) | [Murcia Open 2014](https://www.worldcubeassociation.org/competitions/MurciaOpen2014) | Puente Tocinos, Murcia | 1 | 30 | 3.3% |
 | [Rubén Moreno Martinez](https://www.worldcubeassociation.org/persons/2013MART02) | [Molina Open 2013](https://www.worldcubeassociation.org/competitions/MolinaOpen2013) | Molina de Segura | 3 | 90 | 3.3% |
 | [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) | [Iruña Open 2017](https://www.worldcubeassociation.org/competitions/IrunaOpen2017) | Pamplona | 3 | 88 | 3.4% |
 | [Enrique De Vicente Carrasquilla](https://www.worldcubeassociation.org/persons/2023CARR07) | [Amore Open 2023](https://www.worldcubeassociation.org/competitions/AmoreOpen2023) | Amorebieta, Bizkaia | 1 | 29 | 3.4% |

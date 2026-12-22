@@ -1,7 +1,7 @@
 ## Racha más larga invicto en finales de una categoría
 
 *Nota: Mayor número de finales consecutivas ganadas por un competidor español en la misma categoría (mínimo 2 victorias seguidas). Se muestra la mejor racha de cada persona por categoría.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -222,9 +222,9 @@
 | 5 | [Diego Millán Otón](https://www.worldcubeassociation.org/persons/2012OTAN01) | 1&nbsp;mar&nbsp;2014 | 18&nbsp;jul&nbsp;2014 |
 | 4 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | 19&nbsp;nov&nbsp;2016 | 11&nbsp;mar&nbsp;2017 |
 | 4 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 6&nbsp;dic&nbsp;2024 | 1&nbsp;may&nbsp;2025 |
+| 3 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 16&nbsp;may&nbsp;2026 | 19&nbsp;dic&nbsp;2026 (en curso) |
 | 3 | [Javier Hernandez Requena](https://www.worldcubeassociation.org/persons/2012REQU01) | 13&nbsp;feb&nbsp;2016 | 21&nbsp;may&nbsp;2016 |
 | 3 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 16&nbsp;feb&nbsp;2019 | 8&nbsp;jun&nbsp;2019 |
-| 2 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 16&nbsp;may&nbsp;2026 | 4&nbsp;jul&nbsp;2026 (en curso) |
 | 2 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) | 4&nbsp;nov&nbsp;2017 | 11&nbsp;nov&nbsp;2017 |
 | 2 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) | 30&nbsp;ago&nbsp;2014 | 26&nbsp;sep&nbsp;2014 |
 | 2 | [Rodrigo Pueblas Núñez](https://www.worldcubeassociation.org/persons/2014NUNE05) | 7&nbsp;oct&nbsp;2016 | 29&nbsp;oct&nbsp;2016 |

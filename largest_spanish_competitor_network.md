@@ -1,7 +1,7 @@
 ## Mayor red de competidores españoles distintos
 
 *Nota: Competidores españoles que han coincidido en competición (en cualquier país) con el mayor número de otros competidores españoles distintos, junto al porcentaje sobre el censo histórico español.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 | Persona | Españoles distintos | % del histórico |
 | :--- | ---: | ---: |
@@ -41,7 +41,7 @@
 | [Miguel Ángel González-Herrero García](https://www.worldcubeassociation.org/persons/2016GARC47) | 1638 | 29.22% |
 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 1635 | 29.17% |
 | [Sergi Sabat](https://www.worldcubeassociation.org/persons/2010SABA01) | 1633 | 29.13% |
-| [Sofía Guerrero Neto](https://www.worldcubeassociation.org/persons/2017NETO02) | 1630 | 29.08% |
+| [Sofía Guerrero Neto](https://www.worldcubeassociation.org/persons/2017NETO02) | 1632 | 29.11% |
 | [Iván Brigidano Pérez](https://www.worldcubeassociation.org/persons/2016PERE44) | 1603 | 28.59% |
 | [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) | 1592 | 28.40% |
 | [Luis Palomar París](https://www.worldcubeassociation.org/persons/2018PARI11) | 1586 | 28.29% |

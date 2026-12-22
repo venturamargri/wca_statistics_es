@@ -1,43 +1,43 @@
 ## Competiciones disputadas por comunidad autónoma
 
 *Nota: Comunidad o ciudad autónoma calculada a partir de las coordenadas de la competición (17 comunidades autónomas y 2 ciudades autónomas).*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 
 ### Comunidad de Madrid
-_Total de competiciones: 101_
+_Total de competiciones: 102_
 
 | Persona | Competiciones |
 | :--- | ---: |
+| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 80 |
 | [Mar Gallego Vicente](https://www.worldcubeassociation.org/persons/2013VICE01) | 80 |
-| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 79 |
-| [Francisco Montañés Barbudo](https://www.worldcubeassociation.org/persons/2014BARB07) | 75 |
-| [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 74 |
+| [Francisco Montañés Barbudo](https://www.worldcubeassociation.org/persons/2014BARB07) | 76 |
+| [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 75 |
 | [Iván Brigidano Pérez](https://www.worldcubeassociation.org/persons/2016PERE44) | 66 |
-| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 62 |
+| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 63 |
 | [Sergio Torrijos Santano](https://www.worldcubeassociation.org/persons/2013SANT13) | 60 |
+| [Mikel Pérez Iniesto](https://www.worldcubeassociation.org/persons/2017INIE02) | 53 |
 | [Santiago Borrego Verde](https://www.worldcubeassociation.org/persons/2016VERD05) | 53 |
-| [Mikel Pérez Iniesto](https://www.worldcubeassociation.org/persons/2017INIE02) | 52 |
+| [Sofía Guerrero Neto](https://www.worldcubeassociation.org/persons/2017NETO02) | 48 |
 | [Jesús Masanet García](https://www.worldcubeassociation.org/persons/2004MASA01) | 48 |
-| [Sofía Guerrero Neto](https://www.worldcubeassociation.org/persons/2017NETO02) | 47 |
 | [Laura Freitas Martín](https://www.worldcubeassociation.org/persons/2018MART18) | 47 |
-| [Víctor Tretyakov Timofeyeva](https://www.worldcubeassociation.org/persons/2023TIMO01) | 45 |
-| [Eduardo Lucas Muñoz de Lucas](https://www.worldcubeassociation.org/persons/2022LUCA04) | 43 |
-| [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) | 42 |
-| [Joel Santamaría Arriola](https://www.worldcubeassociation.org/persons/2022ARRI02) | 42 |
+| [Víctor Tretyakov Timofeyeva](https://www.worldcubeassociation.org/persons/2023TIMO01) | 46 |
+| [Eduardo Lucas Muñoz de Lucas](https://www.worldcubeassociation.org/persons/2022LUCA04) | 44 |
+| [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) | 43 |
+| [Joel Santamaría Arriola](https://www.worldcubeassociation.org/persons/2022ARRI02) | 43 |
 | [Germán García Molina](https://www.worldcubeassociation.org/persons/2023MOLI01) | 40 |
 | [Carlos Cascos González](https://www.worldcubeassociation.org/persons/2022GONZ04) | 40 |
+| [Javier Lizama Montoya](https://www.worldcubeassociation.org/persons/2022MONT31) | 39 |
 | [Rodrigo Delgado Martínez](https://www.worldcubeassociation.org/persons/2022MART63) | 39 |
 | [César Pérez García](https://www.worldcubeassociation.org/persons/2008PERE01) | 38 |
-| [Javier Lizama Montoya](https://www.worldcubeassociation.org/persons/2022MONT31) | 38 |
-| [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | 37 |
 | [Rocío Fernández Usero](https://www.worldcubeassociation.org/persons/2014USER01) | 37 |
-| [Yago Malleiro Cellitti](https://www.worldcubeassociation.org/persons/2023CELL01) | 36 |
-| [Sara Herrero Vela](https://www.worldcubeassociation.org/persons/2023VELA28) | 36 |
+| [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | 37 |
 | [Daniel Ortega Pastor](https://www.worldcubeassociation.org/persons/2014PAST03) | 36 |
-| [Arturo Lizama Montoya](https://www.worldcubeassociation.org/persons/2022MONT30) | 35 |
+| [Sara Herrero Vela](https://www.worldcubeassociation.org/persons/2023VELA28) | 36 |
+| [Arturo Lizama Montoya](https://www.worldcubeassociation.org/persons/2022MONT30) | 36 |
+| [Yago Malleiro Cellitti](https://www.worldcubeassociation.org/persons/2023CELL01) | 36 |
 | [Pablo Aguilar Dominguez](https://www.worldcubeassociation.org/persons/2010AGUI04) | 35 |
-| [Jorge Rodón Leiva](https://www.worldcubeassociation.org/persons/2018LEIV03) | 33 |
+| [Jorge Rodón Leiva](https://www.worldcubeassociation.org/persons/2018LEIV03) | 34 |
 | [Rafael Alférez Robisco](https://www.worldcubeassociation.org/persons/2015ROBI03) | 33 |
 
 ### Andalucía
@@ -518,8 +518,8 @@ _Total de competiciones: 2_
 | [José María Cabezas Parejo](https://www.worldcubeassociation.org/persons/2016PARE06) | 2 |
 | [Alejandro Ramos Grande](https://www.worldcubeassociation.org/persons/2016GRAN07) | 2 |
 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 2 |
-| [Benito Benítez Ruiz](https://www.worldcubeassociation.org/persons/2015RUIZ08) | 2 |
 | [Mario Murillo Casasola](https://www.worldcubeassociation.org/persons/2016CASA06) | 2 |
+| [Benito Benítez Ruiz](https://www.worldcubeassociation.org/persons/2015RUIZ08) | 2 |
 | [Carlos Barriga Aparicio](https://www.worldcubeassociation.org/persons/2016APAR01) | 2 |
 | [Luis Sáez Sabido](https://www.worldcubeassociation.org/persons/2016SABI02) | 1 |
 | [José Ángel Piñeiro Toro](https://www.worldcubeassociation.org/persons/2016TORO04) | 1 |

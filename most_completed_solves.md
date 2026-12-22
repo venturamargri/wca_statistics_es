@@ -1,6 +1,6 @@
 ## Más resoluciones completadas
 
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 
 ### Competición
@@ -33,7 +33,7 @@
 |  | Válidas | Intentos |
 | :--- | ---: | ---: |
 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | **11284** | 11947 |
-| [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | **10379** | 10862 |
+| [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | **10398** | 10885 |
 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | **10217** | 10530 |
 | [Rafael Rodriguez Santana](https://www.worldcubeassociation.org/persons/2012SANT12) | **9395** | 9903 |
 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | **9246** | 9559 |
@@ -43,10 +43,10 @@
 | [Fernando Sáez Lázaro](https://www.worldcubeassociation.org/persons/2016LAZA03) | **8200** | 8378 |
 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) | **7539** | 8108 |
 | [Pau Vela García](https://www.worldcubeassociation.org/persons/2009GARC04) | **7204** | 7442 |
-| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | **6825** | 6916 |
+| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | **6839** | 6931 |
 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) | **6627** | 7246 |
 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | **6440** | 6491 |
-| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | **6379** | 6789 |
+| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | **6397** | 6812 |
 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | **6355** | 6628 |
 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) | **6242** | 6531 |
 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | **6127** | 6479 |
@@ -57,7 +57,7 @@
 
 |  | Válidas | Intentos |
 | :--- | ---: | ---: |
-| 2026 | **164355** | 172805 |
+| 2026 | **164780** | 173344 |
 | 2025 | **161951** | 169318 |
 | 2024 | **155035** | 162144 |
 | 2023 | **125898** | 131367 |
@@ -82,17 +82,17 @@
 
 |  | Válidas | Intentos |
 | :--- | ---: | ---: |
-| 3x3x3 Cube | **264946** | 269891 |
-| 2x2x2 Cube | **186496** | 190865 |
-| Pyraminx | **132325** | 135372 |
-| Skewb | **111139** | 113355 |
+| 3x3x3 Cube | **264954** | 269901 |
+| 2x2x2 Cube | **186499** | 190870 |
+| Pyraminx | **132330** | 135377 |
+| Skewb | **111144** | 113360 |
 | 4x4x4 Cube | **89546** | 92117 |
 | 3x3x3 One-Handed | **68385** | 70291 |
-| Clock | **43537** | 49701 |
+| Clock | **43811** | 50006 |
 | 5x5x5 Cube | **38300** | 39280 |
 | Square-1 | **35813** | 36932 |
-| Megaminx | **33004** | 34124 |
-| 3x3x3 Blindfolded | **7932** | 23504 |
+| Megaminx | **33106** | 34228 |
+| 3x3x3 Blindfolded | **7957** | 23589 |
 | 6x6x6 Cube | **6598** | 6842 |
 | 7x7x7 Cube | **5098** | 5400 |
 | 3x3x3 Fewest Moves | **4029** | 5780 |
@@ -100,7 +100,7 @@
 | 3x3x3 With Feet | **1274** | 1382 |
 | 3x3x3 Multi-Blind | **1106** | 1944 |
 | Master Magic | **1082** | 1125 |
-| 4x4x4 Blindfolded | **563** | 2282 |
+| 4x4x4 Blindfolded | **566** | 2302 |
 | 5x5x5 Blindfolded | **149** | 714 |
 
 

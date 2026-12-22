@@ -1,7 +1,7 @@
 ## Más competiciones delegadas junto a otro delegado
 
 *Nota: Muestra cuántas veces ha co-delegado cada delegado español con otros compañeros.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 
 ### [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01)
@@ -152,7 +152,7 @@ _Total de competiciones delegadas: 71 (0 en España)_
 | [Leovigildo Sánchez Casado](https://www.worldcubeassociation.org/persons/2009CASA01) | 1 |
 
 ### [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08)
-_Total de competiciones delegadas: 92 (0 en España)_
+_Total de competiciones delegadas: 93 (0 en España)_
 
 | Co-delegado | Competiciones |
 | :--- | ---: |
@@ -160,8 +160,8 @@ _Total de competiciones delegadas: 92 (0 en España)_
 | [Rubén López de Juan](https://www.worldcubeassociation.org/persons/2016LOPE37) | 18 |
 | [Albert Garriga Gea](https://www.worldcubeassociation.org/persons/2019GEAA01) | 15 |
 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 14 |
+| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 12 |
 | [Rocío Fernández Usero](https://www.worldcubeassociation.org/persons/2014USER01) | 11 |
-| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 11 |
 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 9 |
 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 6 |
 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 6 |
@@ -239,11 +239,11 @@ _Total de competiciones delegadas: 66 (0 en España)_
 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 1 |
 
 ### [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02)
-_Total de competiciones delegadas: 14 (0 en España)_
+_Total de competiciones delegadas: 15 (0 en España)_
 
 | Co-delegado | Competiciones |
 | :--- | ---: |
-| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 11 |
+| [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 12 |
 | [Rocío Fernández Usero](https://www.worldcubeassociation.org/persons/2014USER01) | 8 |
 | [Iván Brigidano Pérez](https://www.worldcubeassociation.org/persons/2016PERE44) | 5 |
 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 3 |

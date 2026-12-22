@@ -1,7 +1,7 @@
 ## Número de récords por persona
 
 *Nota: Cada récord cuenta una sola vez en su nivel más alto (WR > ER > NR).*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 | Persona | Total | WR | ER | NR |
 | :--- | ---: | ---: | ---: | ---: |
@@ -37,10 +37,10 @@
 | [Javier París](https://www.worldcubeassociation.org/persons/2005PARI01) | 10 | 1 | 0 | 9 |
 | [Carlos Tapp](https://www.worldcubeassociation.org/persons/2013TAPP01) | 10 | 0 | 0 | 10 |
 | [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) | 10 | 0 | 0 | 10 |
+| [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | 9 | 0 | 0 | 9 |
 | [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | 9 | 0 | 0 | 9 |
 | [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) | 8 | 0 | 1 | 7 |
 | [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) | 8 | 0 | 0 | 8 |
-| [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | 8 | 0 | 0 | 8 |
 | [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | 8 | 0 | 0 | 8 |
 | [Diego Millán Otón](https://www.worldcubeassociation.org/persons/2012OTAN01) | 8 | 0 | 0 | 8 |
 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | 8 | 0 | 0 | 8 |

@@ -1,23 +1,23 @@
 ## Media de resoluciones válidas por competición
 
 *Nota: Cuenta intentos individuales válidos (valor > 0). Se excluyen DNS e intentos vacíos. Mínimo 20 competiciones.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 | Persona | Media válidas | Total válidas | Competiciones |
 | :--- | ---: | ---: | ---: |
 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) | 84.35 | 6242 | 74 |
 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 83.07 | 10217 | 123 |
-| [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 82.37 | 10379 | 126 |
+| [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 81.87 | 10398 | 127 |
 | [Miguel Martínez Montañes](https://www.worldcubeassociation.org/persons/2023MONT04) | 79.72 | 2312 | 29 |
 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | 75.65 | 6355 | 84 |
 | [Miguel Ángel González-Herrero García](https://www.worldcubeassociation.org/persons/2016GARC47) | 75.15 | 4509 | 60 |
 | [Alec Stromberg](https://www.worldcubeassociation.org/persons/2023STRO13) | 74.83 | 1796 | 24 |
-| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 74.18 | 6825 | 92 |
 | [Samuel María Liñares](https://www.worldcubeassociation.org/persons/2022LINA04) | 73.93 | 2218 | 30 |
-| [Diego Serrano Martínez](https://www.worldcubeassociation.org/persons/2016MART91) | 73.69 | 4790 | 65 |
+| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 73.54 | 6839 | 93 |
 | [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | 73.41 | 3010 | 41 |
 | [Jaime Calzado Gomez](https://www.worldcubeassociation.org/persons/2018GOME06) | 73.23 | 6078 | 83 |
 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 72.79 | 3785 | 52 |
+| [Diego Serrano Martínez](https://www.worldcubeassociation.org/persons/2016MART91) | 72.79 | 4804 | 66 |
 | [Jorge Alfageme Sotillos](https://www.worldcubeassociation.org/persons/2016SOTI01) | 72.66 | 2761 | 38 |
 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | 70.97 | 8303 | 117 |
 | [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) | 70.03 | 2591 | 37 |

@@ -1,7 +1,7 @@
 ## Participación femenina en organización y delegación
 
 *Nota: Mujeres que más competiciones oficiales celebradas en España han organizado o delegado. El total cuenta competiciones distintas (si ejerció ambos roles en el mismo torneo, cuenta una sola vez).*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 | Persona | Organizadas | Delegadas | Total |
 | :--- | ---: | ---: | ---: |
@@ -19,9 +19,9 @@
 | [Jaione Bengoetxea Azurmendi](https://www.worldcubeassociation.org/persons/2023AZUR01) | 3 | 2 | 5 |
 | [Ainara Aldako Arratxe](https://www.worldcubeassociation.org/persons/2017ARRA04) | 5 | 0 | 5 |
 | [Ana Varnhagen Osorio](https://www.worldcubeassociation.org/persons/2023OSOR03) | 5 | 0 | 5 |
+| [Cristina Ruiz Fernández](https://www.worldcubeassociation.org/persons/2024FERN23) | 5 | 0 | 5 |
 | [Almudena Gómez-Sancha López-Barajas](https://www.worldcubeassociation.org/persons/2022GOME03) | 4 | 0 | 4 |
 | [Cristina Orenes Conesa](https://www.worldcubeassociation.org/persons/2012CONE01) | 4 | 0 | 4 |
-| [Cristina Ruiz Fernández](https://www.worldcubeassociation.org/persons/2024FERN23) | 4 | 0 | 4 |
 | [Lorea Eriz Ávila](https://www.worldcubeassociation.org/persons/2019AVIL07) | 4 | 0 | 4 |
 | [Andrea Magro Canas](https://www.worldcubeassociation.org/persons/2019CANA02) | 3 | 0 | 3 |
 | [Laura Freitas Martín](https://www.worldcubeassociation.org/persons/2018MART18) | 3 | 0 | 3 |

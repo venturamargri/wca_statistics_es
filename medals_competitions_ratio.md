@@ -1,14 +1,14 @@
 ## Proporción de medallas por competición
 
 *Nota: Solo se incluyen competidores españoles con una media superior a 2 medallas por competición.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 | Persona | Medallas | Competiciones | Media |
 | :--- | ---: | ---: | ---: |
 | [Jorge Castillo Matas](https://www.worldcubeassociation.org/persons/2011MATA01) | 197 | 30 | 6.57 |
 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 709 | 141 | 5.03 |
-| [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 585 | 126 | 4.64 |
 | [Alberto Pérez de Rada Fiol](https://www.worldcubeassociation.org/persons/2011FIOL01) | 343 | 74 | 4.64 |
+| [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 587 | 127 | 4.62 |
 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 210 | 52 | 4.04 |
 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | 142 | 36 | 3.94 |
 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) | 352 | 91 | 3.87 |
@@ -30,7 +30,7 @@
 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | 128 | 49 | 2.61 |
 | [Christopher Fernández Trejo](https://www.worldcubeassociation.org/persons/2013TREJ01) | 23 | 9 | 2.56 |
 | [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | 104 | 41 | 2.54 |
-| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 233 | 92 | 2.53 |
+| [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 234 | 93 | 2.52 |
 | [Miguel Ángel González-Herrero García](https://www.worldcubeassociation.org/persons/2016GARC47) | 143 | 60 | 2.38 |
 | [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) | 209 | 92 | 2.27 |
 | [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) | 122 | 55 | 2.22 |

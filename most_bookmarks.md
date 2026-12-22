@@ -1,6 +1,6 @@
 ## Más favoritos (bookmarks) respecto al límite de competidores
 
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 | Competición | Favoritos | Límite | Proporción |
 | ---: | :--- | :--- | :--- |

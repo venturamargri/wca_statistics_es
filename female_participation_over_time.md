@@ -1,11 +1,11 @@
 ## Porcentaje de participación femenina a través del tiempo
 
 *Nota: Porcentaje de asistencias femeninas sobre el total de asistencias (de cualquier nacionalidad) en competiciones oficiales celebradas en España cada año. Cada competición a la que asiste una persona cuenta como una participación.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 | Año | % |
 | :--: | ---: |
-| 2026 | 14.90% |
+| 2026 | 14.88% |
 | 2025 | 14.74% |
 | 2024 | 13.13% |
 | 2023 | 13.51% |
@@ -15,7 +15,7 @@
 | 2019 | 11.05% |
 | 2018 | 10.31% |
 | 2017 | 9.86% |
-| 2016 | 10.76% |
+| 2016 | 10.69% |
 | 2015 | 10.48% |
 | 2014 | 12.97% |
 | 2013 | 12.98% |

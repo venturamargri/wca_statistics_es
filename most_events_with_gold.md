@@ -1,7 +1,7 @@
 ## Más categorías distintas con oro
 
 *Nota: Competidores españoles que han ganado al menos una final en el mayor número de categorías oficiales actuales (sobre 17).*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 | Categorías | Persona | Total oros | Categorías ganadas |
 | ---: | :--- | ---: | :--- |
@@ -18,7 +18,7 @@
 | 10 / 17 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 112 | 3x3x3 Cube, 2x2x2 Cube, 4x4x4 Cube, 5x5x5 Cube, 6x6x6 Cube, 3x3x3 Blindfolded, 3x3x3 Fewest Moves, 3x3x3 One-Handed, Square-1, 3x3x3 Multi-Blind |
 | 10 / 17 | [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | 49 | 3x3x3 Cube, 2x2x2 Cube, 4x4x4 Cube, 5x5x5 Cube, 6x6x6 Cube, 3x3x3 One-Handed, Clock, Megaminx, Skewb, Square-1 |
 | 9 / 17 | [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) | 82 | 3x3x3 Cube, 4x4x4 Cube, 3x3x3 Fewest Moves, 3x3x3 One-Handed, Clock, Megaminx, Pyraminx, Skewb, Square-1 |
-| 9 / 17 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 75 | 3x3x3 Cube, 2x2x2 Cube, 4x4x4 Cube, 5x5x5 Cube, 6x6x6 Cube, 7x7x7 Cube, Megaminx, Skewb, Square-1 |
+| 9 / 17 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 76 | 3x3x3 Cube, 2x2x2 Cube, 4x4x4 Cube, 5x5x5 Cube, 6x6x6 Cube, 7x7x7 Cube, Megaminx, Skewb, Square-1 |
 | 9 / 17 | [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) | 68 | 3x3x3 Cube, 2x2x2 Cube, 4x4x4 Cube, 5x5x5 Cube, 3x3x3 Blindfolded, 3x3x3 One-Handed, Square-1, 4x4x4 Blindfolded, 3x3x3 Multi-Blind |
 | 8 / 17 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) | 107 | 3x3x3 Cube, 2x2x2 Cube, 4x4x4 Cube, 5x5x5 Cube, 6x6x6 Cube, 7x7x7 Cube, 3x3x3 One-Handed, Megaminx |
 | 8 / 17 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | 99 | 3x3x3 Cube, 4x4x4 Cube, 5x5x5 Cube, 6x6x6 Cube, 7x7x7 Cube, 3x3x3 Blindfolded, 3x3x3 One-Handed, Megaminx |
@@ -45,7 +45,7 @@
 | 6 / 17 | [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) | 23 | 3x3x3 Cube, 2x2x2 Cube, Clock, Pyraminx, Skewb, Square-1 |
 | 6 / 17 | [Rodrigo Septién Rodríguez](https://www.worldcubeassociation.org/persons/2008SEPT01) | 21 | 3x3x3 Cube, 4x4x4 Cube, 5x5x5 Cube, 3x3x3 Fewest Moves, Pyraminx, Square-1 |
 | 5 / 17 | [Arián Martín Núñez](https://www.worldcubeassociation.org/persons/2020NUNE01) | 25 | 4x4x4 Cube, 5x5x5 Cube, 6x6x6 Cube, 7x7x7 Cube, Megaminx |
-| 5 / 17 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 23 | 3x3x3 Blindfolded, Clock, 4x4x4 Blindfolded, 5x5x5 Blindfolded, 3x3x3 Multi-Blind |
+| 5 / 17 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) | 24 | 3x3x3 Blindfolded, Clock, 4x4x4 Blindfolded, 5x5x5 Blindfolded, 3x3x3 Multi-Blind |
 | 5 / 17 | [Rodrigo Pueblas Núñez](https://www.worldcubeassociation.org/persons/2014NUNE05) | 17 | 3x3x3 Cube, 3x3x3 Blindfolded, 3x3x3 One-Handed, 4x4x4 Blindfolded, 3x3x3 Multi-Blind |
 | 5 / 17 | [Pau Vela García](https://www.worldcubeassociation.org/persons/2009GARC04) | 14 | 3x3x3 Cube, 2x2x2 Cube, 3x3x3 One-Handed, Clock, Megaminx |
 | 5 / 17 | [Pedro Sanz Rodriguez](https://www.worldcubeassociation.org/persons/2019RODR39) | 14 | 3x3x3 Cube, 2x2x2 Cube, 4x4x4 Cube, 5x5x5 Cube, 6x6x6 Cube |

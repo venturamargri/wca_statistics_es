@@ -1,7 +1,7 @@
 ## Clasificación Sum of Ranks (SoR) por año
 
 *Nota: Sum of Ranks anual usando únicamente las marcas del formato principal WCA logradas ese año. En las categorías oficiales vigentes de ese año en las que no se registró marca, se asigna el puesto (total de clasificados españoles ese año + 1).*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 
 ### 2026
@@ -13,31 +13,31 @@
 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) | 287 |
 | [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | 327 |
 | [Jose Sánchez García](https://www.worldcubeassociation.org/persons/2022GARC19) | 362 |
-| [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 366 |
+| [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) | 367 |
 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) | 461 |
-| [Miguel Ángel González-Herrero García](https://www.worldcubeassociation.org/persons/2016GARC47) | 518 |
+| [Miguel Ángel González-Herrero García](https://www.worldcubeassociation.org/persons/2016GARC47) | 519 |
 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) | 523 |
-| [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | 528 |
-| [Mikel Pérez Iniesto](https://www.worldcubeassociation.org/persons/2017INIE02) | 536 |
+| [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | 529 |
+| [Mikel Pérez Iniesto](https://www.worldcubeassociation.org/persons/2017INIE02) | 538 |
 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 550 |
-| [Marco Criado Gómez](https://www.worldcubeassociation.org/persons/2022GOME12) | 558 |
 | [Miguel Martínez Montañes](https://www.worldcubeassociation.org/persons/2023MONT04) | 558 |
+| [Marco Criado Gómez](https://www.worldcubeassociation.org/persons/2022GOME12) | 559 |
 | [Jaime Calzado Gomez](https://www.worldcubeassociation.org/persons/2018GOME06) | 661 |
 | [Ot Caminals Aleu](https://www.worldcubeassociation.org/persons/2022ALEU01) | 677 |
 | [Diego Serrano Martínez](https://www.worldcubeassociation.org/persons/2016MART91) | 725 |
 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | 767 |
-| [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) | 777 |
+| [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) | 778 |
 | [Óscar Gervasini Lois](https://www.worldcubeassociation.org/persons/2023LOIS01) | 785 |
 | [José Miguel Beguiristain](https://www.worldcubeassociation.org/persons/2019BEGU01) | 819 |
 | [Marcos Plaza Nocito](https://www.worldcubeassociation.org/persons/2018NOCI01) | 843 |
 | [Ibai Tobar Argaiz](https://www.worldcubeassociation.org/persons/2018ARGA01) | 862 |
 | [Samuel María Liñares](https://www.worldcubeassociation.org/persons/2022LINA04) | 877 |
-| [Lucas Campaniello González](https://www.worldcubeassociation.org/persons/2023GONZ90) | 917 |
-| [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 918 |
+| [Lucas Campaniello González](https://www.worldcubeassociation.org/persons/2023GONZ90) | 918 |
+| [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | 921 |
 | [Arnau López García](https://www.worldcubeassociation.org/persons/2024GARC49) | 923 |
 | [Gael Galeote Flores](https://www.worldcubeassociation.org/persons/2025FLOR26) | 924 |
 | [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) | 949 |
-| [Lucía González Garcia-Moya](https://www.worldcubeassociation.org/persons/2024GARC06) | 953 |
+| [Lucía González Garcia-Moya](https://www.worldcubeassociation.org/persons/2024GARC06) | 954 |
 
 ### 2025
 

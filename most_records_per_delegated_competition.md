@@ -1,7 +1,7 @@
 ## Más récords por competición delegada
 
 *Nota: Solo incluye delegados españoles.*
-*Actualizado el 19 de diciembre de 2026*
+*Actualizado el 22 de diciembre de 2026*
 
 | Media | Récords | Competiciones | Delegado |
 | ---: | ---: | ---: | :--- |
@@ -21,7 +21,7 @@
 | 3.51 | 309 | 88 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |
 | 3.27 | 232 | 71 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) |
 | 3.14 | 176 | 56 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) |
-| 2.92 | 269 | 92 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) |
+| 2.90 | 270 | 93 | [Jesús Lindo García](https://www.worldcubeassociation.org/persons/2013GARC08) |
 | 2.48 | 77 | 31 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) |
 | 2.11 | 38 | 18 | [Rocío Fernández Usero](https://www.worldcubeassociation.org/persons/2014USER01) |
 | 1.80 | 119 | 66 | [Raúl Cuevas Castillo](https://www.worldcubeassociation.org/persons/2018CAST11) |
@@ -29,7 +29,7 @@
 | 1.50 | 21 | 14 | [Alberto Masó Molina](https://www.worldcubeassociation.org/persons/2011MOLI01) |
 | 1.33 | 4 | 3 | [Ventura Márquez Grima](https://www.worldcubeassociation.org/persons/2025GRIM01) |
 | 1.14 | 42 | 37 | [Alberto Romero Fernández](https://www.worldcubeassociation.org/persons/2015ROME03) |
-| 0.64 | 9 | 14 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) |
+| 0.67 | 10 | 15 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) |
 | 0.50 | 2 | 4 | [Pau Carbonell](https://www.worldcubeassociation.org/persons/2021CARB01) |
 | 0.50 | 1 | 2 | [Jaione Bengoetxea Azurmendi](https://www.worldcubeassociation.org/persons/2023AZUR01) |
 | 0.10 | 1 | 10 | [Daniel Peñalver Mares](https://www.worldcubeassociation.org/persons/2022MARE04) |
