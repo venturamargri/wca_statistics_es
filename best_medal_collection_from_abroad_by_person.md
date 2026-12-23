@@ -1,7 +1,7 @@
 ## Mejor medallero en el extranjero por persona
 
 *Nota: Solo se tienen en cuenta las medallas conseguidas fuera de España.*
-*Actualizado el 22 de diciembre de 2026*
+*Actualizado el 23 de diciembre de 2026*
 
 | Persona | Oro | Plata | Bronce | Total |
 | :--- | :--: | :--: | :--: | :--: |

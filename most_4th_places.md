@@ -1,7 +1,7 @@
 ## Más cuartos puestos
 
 *Nota: Solo se tienen en cuenta finales.*
-*Actualizado el 22 de diciembre de 2026*
+*Actualizado el 23 de diciembre de 2026*
 
 | Cuartos puestos | Persona |
 | ---: | :--- |

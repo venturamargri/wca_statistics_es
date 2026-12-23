@@ -1,7 +1,7 @@
 ## Más competiciones cada año
 
 *Nota: Muestra los 25 competidores españoles con más competiciones cada año.*
-*Actualizado el 22 de diciembre de 2026*
+*Actualizado el 23 de diciembre de 2026*
 
 
 ### 2026

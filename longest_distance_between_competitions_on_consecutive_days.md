@@ -1,7 +1,7 @@
 ## Mayor distancia entre competiciones en días consecutivos
 
 *Nota: Distancia directa entre dos competiciones con fechas adyacentes o solapadas.*
-*Actualizado el 22 de diciembre de 2026*
+*Actualizado el 23 de diciembre de 2026*
 
 | Persona | Distancia | Desde | Hasta |
 | :--- | ---: | :--- | :--- |

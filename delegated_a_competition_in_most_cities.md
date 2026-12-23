@@ -1,7 +1,7 @@
 ## Delegado en más ciudades
 
 *Nota: Muestra los delegados españoles que han delegado competiciones en más ciudades distintas de España.*
-*Actualizado el 22 de diciembre de 2026*
+*Actualizado el 23 de diciembre de 2026*
 
 | Nombre | Ciudades |
 | :--- | ---: |

@@ -1,6 +1,6 @@
 ## Más competiciones disputadas en una misma semana (único)
 
-*Actualizado el 22 de diciembre de 2026*
+*Actualizado el 23 de diciembre de 2026*
 
 | Competiciones | Persona | Inicio | Fin | Competiciones (lista) |
 | ---: | :--- | :--- | :--- | :--- |
