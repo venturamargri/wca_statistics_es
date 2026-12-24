@@ -1,7 +1,7 @@
 ## Competiciones con menos ausencias (no-shows)
 
 *Nota: Competiciones en España con registro WCA activo ordenadas por menor número de inscritos aceptados que no llegaron a competir.*
-*Actualizado el 23 de diciembre de 2026*
+*Actualizado el 24 de diciembre de 2026*
 
 | Competición | Inscritos | Compitieron | Ausencias |
 | :--- | ---: | ---: | ---: |
@@ -10,12 +10,12 @@
 | [La Perrera Open 2023](https://www.worldcubeassociation.org/competitions/KonektaLaPerreraOpen2023) | 76 | 76 | 0 |
 | [Baztan Open 2024](https://www.worldcubeassociation.org/competitions/BaztanOpen2024) | 60 | 60 | 0 |
 | [Urnieta Open 2026](https://www.worldcubeassociation.org/competitions/UrnietaOpen2026) | 57 | 57 | 0 |
-| [Archena Open 2019](https://www.worldcubeassociation.org/competitions/ArchenaOpen2019) | 50 | 50 | 0 |
-| [Bilbao Urte Berri OpeN 2025](https://www.worldcubeassociation.org/competitions/BilbaoUrteBerriOpeN2025) | 50 | 50 | 0 |
-| [Potablava Open 2022](https://www.worldcubeassociation.org/competitions/PotablavaOpen2022) | 50 | 50 | 0 |
-| [Burjassot 2024](https://www.worldcubeassociation.org/competitions/Burjassot2024) | 50 | 50 | 0 |
-| [El Masnou Open 2024](https://www.worldcubeassociation.org/competitions/ElMasnouOpen2024) | 50 | 50 | 0 |
 | [Basauri Open 2022](https://www.worldcubeassociation.org/competitions/BasauriOpen2022) | 50 | 50 | 0 |
+| [Burjassot 2024](https://www.worldcubeassociation.org/competitions/Burjassot2024) | 50 | 50 | 0 |
+| [Archena Open 2019](https://www.worldcubeassociation.org/competitions/ArchenaOpen2019) | 50 | 50 | 0 |
+| [Potablava Open 2022](https://www.worldcubeassociation.org/competitions/PotablavaOpen2022) | 50 | 50 | 0 |
+| [El Masnou Open 2024](https://www.worldcubeassociation.org/competitions/ElMasnouOpen2024) | 50 | 50 | 0 |
+| [Bilbao Urte Berri OpeN 2025](https://www.worldcubeassociation.org/competitions/BilbaoUrteBerriOpeN2025) | 50 | 50 | 0 |
 | [El Tormes Open 2025](https://www.worldcubeassociation.org/competitions/ElTormesOpen2025) | 49 | 49 | 0 |
 | [Vedruna Balaguer Open 2020](https://www.worldcubeassociation.org/competitions/VedrunaBalaguerOpen2020) | 44 | 44 | 0 |
 | [Corazón de La Axarquía II 2025](https://www.worldcubeassociation.org/competitions/ElCorazondeLaAxarquiaII2025) | 41 | 41 | 0 |

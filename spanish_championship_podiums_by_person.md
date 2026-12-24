@@ -1,6 +1,6 @@
 ## Podios en el Campeonato de España por persona
 
-*Actualizado el 23 de diciembre de 2026*
+*Actualizado el 24 de diciembre de 2026*
 
 | Persona | Oro | Plata | Bronce | Total |
 | :--- | :--: | :--: | :--: | :--: |

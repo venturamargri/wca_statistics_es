@@ -1,7 +1,7 @@
 ## Más semanas consecutivas delegando una competición
 
 *Nota: Solo incluye delegados españoles. Semanas ISO de lunes a domingo.*
-*Actualizado el 23 de diciembre de 2026*
+*Actualizado el 24 de diciembre de 2026*
 
 | Semanas | Persona | Inicio | Fin |
 | ---: | :--- | :--- | :--- |

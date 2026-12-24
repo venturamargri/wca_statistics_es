@@ -1,6 +1,6 @@
 ## Competiciones con menos competidores
 
-*Actualizado el 23 de diciembre de 2026*
+*Actualizado el 24 de diciembre de 2026*
 
 | Competidores | Competición |
 | ---: | :--- |

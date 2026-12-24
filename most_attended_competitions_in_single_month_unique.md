@@ -1,6 +1,6 @@
 ## Más competiciones disputadas en un mismo mes (único)
 
-*Actualizado el 23 de diciembre de 2026*
+*Actualizado el 24 de diciembre de 2026*
 
 | Competiciones | Persona | Mes | Año |
 | :--- | :--- | :--- | :--- |

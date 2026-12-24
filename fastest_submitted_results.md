@@ -1,7 +1,7 @@
 ## Resultados enviados más rápido
 
 *Nota: Solo se incluyen competiciones celebradas en España.*
-*Actualizado el 23 de diciembre de 2026*
+*Actualizado el 24 de diciembre de 2026*
 
 | Competición | Tiempo de envío | Delegados |
 | :--- | ---: | :--- |

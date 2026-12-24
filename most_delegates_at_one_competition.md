@@ -1,7 +1,7 @@
 ## Más delegados en una misma competición
 
 *Nota: Solo competiciones celebradas en España con resultados publicados.*
-*Actualizado el 23 de diciembre de 2026*
+*Actualizado el 24 de diciembre de 2026*
 
 
 ### Solo delegados asignados
