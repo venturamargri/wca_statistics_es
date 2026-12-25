@@ -1,7 +1,7 @@
 ## Más competiciones organizadas en una misma ciudad antes de organizar fuera
 
 *Nota: Cuenta cuántas competiciones organizó un organizador español en su primera ciudad antes de organizar en otra distinta.*
-*Actualizado el 24 de diciembre de 2026*
+*Actualizado el 25 de diciembre de 2026*
 
 | Persona | Ciudad | Competiciones | Terminó en |
 | :--- | :--- | ---: | :--- |

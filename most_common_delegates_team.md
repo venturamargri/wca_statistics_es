@@ -1,7 +1,7 @@
 ## Equipos de delegados más habituales
 
 *Nota: Número de competiciones en España donde coincidió exactamente el mismo equipo de delegados.*
-*Actualizado el 24 de diciembre de 2026*
+*Actualizado el 25 de diciembre de 2026*
 
 | Competiciones | Equipo |
 | :--- | :--- |

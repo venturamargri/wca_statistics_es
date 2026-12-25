@@ -1,7 +1,7 @@
 ## Mejor primer average
 
 *Nota: Mejor average conseguido la primera vez que se participa oficialmente en cada categoría.*
-*Actualizado el 24 de diciembre de 2026*
+*Actualizado el 25 de diciembre de 2026*
 
 
 ### 3x3x3 Cube

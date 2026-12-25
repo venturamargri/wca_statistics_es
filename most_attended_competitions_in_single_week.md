@@ -1,6 +1,6 @@
 ## Más competiciones disputadas en una misma semana
 
-*Actualizado el 24 de diciembre de 2026*
+*Actualizado el 25 de diciembre de 2026*
 
 | Competiciones | Persona | Inicio | Fin | Competiciones (lista) |
 | ---: | :--- | :--- | :--- | :--- |
@@ -39,7 +39,7 @@
 | 2 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 9&nbsp;jun&nbsp;2025 | 15&nbsp;jun&nbsp;2025 | [FMC Argentina-Uruguay-Spain 2025](https://www.worldcubeassociation.org/competitions/FMCArgentinaUruguaySpain2025), [Perdiendo el Tiempo Granada 2025](https://www.worldcubeassociation.org/competitions/PerdiendoelTiempoenGranada2025) |
 | 2 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 13&nbsp;oct&nbsp;2025 | 19&nbsp;oct&nbsp;2025 | [FMC Iberian Championship 2025](https://www.worldcubeassociation.org/competitions/FMCIberianChampionship2025), [Cehegín Mental Breakdown 2025](https://www.worldcubeassociation.org/competitions/CeheginMentalBreakdown2025) |
 | 2 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) | 12&nbsp;oct&nbsp;2026 | 18&nbsp;oct&nbsp;2026 | [FMC Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/FMCSpanishChampionship2026), [Cehegín Callao 2026](https://www.worldcubeassociation.org/competitions/CeheginCallao2026) |
-| 2 | [Álvaro Jiménez Peña](https://www.worldcubeassociation.org/persons/2024PENA02) | 12&nbsp;oct&nbsp;2026 | 18&nbsp;oct&nbsp;2026 | [Carmona Open 2026](https://www.worldcubeassociation.org/competitions/CarmonaOpen2026), [FMC Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/FMCSpanishChampionship2026) |
+| 2 | [Álvaro Jiménez Peña](https://www.worldcubeassociation.org/persons/2024PENA02) | 12&nbsp;oct&nbsp;2026 | 18&nbsp;oct&nbsp;2026 | [FMC Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/FMCSpanishChampionship2026), [Carmona Open 2026](https://www.worldcubeassociation.org/competitions/CarmonaOpen2026) |
 | 2 | [Ander Colmenero Briones](https://www.worldcubeassociation.org/persons/2024BRIO03) | 13&nbsp;oct&nbsp;2025 | 19&nbsp;oct&nbsp;2025 | [FMC Iberian Championship 2025](https://www.worldcubeassociation.org/competitions/FMCIberianChampionship2025), [Basauri Side Events 2025](https://www.worldcubeassociation.org/competitions/BasauriSideEvents2025) |
 | 2 | [Ander Rodríguez Martín](https://www.worldcubeassociation.org/persons/2024MART23) | 13&nbsp;oct&nbsp;2025 | 19&nbsp;oct&nbsp;2025 | [FMC Iberian Championship 2025](https://www.worldcubeassociation.org/competitions/FMCIberianChampionship2025), [Basauri Side Events 2025](https://www.worldcubeassociation.org/competitions/BasauriSideEvents2025) |
 | 2 | [Andoni Colmenero Briones](https://www.worldcubeassociation.org/persons/2024BRIO01) | 13&nbsp;oct&nbsp;2025 | 19&nbsp;oct&nbsp;2025 | [FMC Iberian Championship 2025](https://www.worldcubeassociation.org/competitions/FMCIberianChampionship2025), [Basauri Side Events 2025](https://www.worldcubeassociation.org/competitions/BasauriSideEvents2025) |

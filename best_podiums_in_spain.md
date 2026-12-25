@@ -1,7 +1,7 @@
 ## Mejores podios en competiciones en España
 
 *Nota: Podios en competiciones celebradas en España, independientemente de la nacionalidad de los medallistas.*
-*Actualizado el 24 de diciembre de 2026*
+*Actualizado el 25 de diciembre de 2026*
 
 
 ### 3x3x3 Cube

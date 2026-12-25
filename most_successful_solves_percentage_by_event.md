@@ -1,7 +1,7 @@
 ## Mayor % de resoluciones válidas en cada categoría
 
 *Nota: Intentos individuales válidos frente al total (excluyendo DNS). Mínimo 10 intentos.*
-*Actualizado el 24 de diciembre de 2026*
+*Actualizado el 25 de diciembre de 2026*
 
 
 ### 3x3x3 Cube

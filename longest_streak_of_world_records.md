@@ -1,6 +1,6 @@
 ## Racha más larga de récords mundiales del mismo tipo en una categoría
 
-*Actualizado el 24 de diciembre de 2026*
+*Actualizado el 25 de diciembre de 2026*
 
 | Récords | Categoría | Tipo | Persona | Inicio | Fin | Años |
 | ---: | :--- | :--- | :--- | :--- | :--- | ---: |

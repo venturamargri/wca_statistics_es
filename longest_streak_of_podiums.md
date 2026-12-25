@@ -1,7 +1,7 @@
 ## Racha más larga de podios
 
 *Nota: Solo se tienen en cuenta finales en competiciones que celebraron dicha categoría.*
-*Actualizado el 24 de diciembre de 2026*
+*Actualizado el 25 de diciembre de 2026*
 
 | Podios | Persona | Categoría | Inicio | Fin |
 | ---: | :--- | :--- | :--- | :--- |

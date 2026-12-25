@@ -1,7 +1,7 @@
 ## Racha más larga de competiciones consecutivas
 
 *Nota: La racha termina cuando el competidor falta a una competición celebrada en España.*
-*Actualizado el 24 de diciembre de 2026*
+*Actualizado el 25 de diciembre de 2026*
 
 | Competiciones | Persona | Inicio | Fin |
 | ---: | :--- | :--- | :--- |
