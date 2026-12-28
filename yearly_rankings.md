@@ -1,7 +1,7 @@
 ## Rankings anuales
 
 *Nota: Incluye únicamente resultados del año en curso.*
-*Actualizado el 25 de diciembre de 2026*
+*Actualizado el 28 de diciembre de 2026*
 
 
 ### 3x3x3 Cube - Single
@@ -325,7 +325,7 @@
 | :--- | ---: | :--- | :--- |
 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | **1.30** | [Gasteiz Open 2026](https://www.worldcubeassociation.org/competitions/GasteizOpen2026) | 1.36, 0.98, 1.13, 2.63, 1.40 |
 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | **1.66** | [Couffoul'Events 2026](https://www.worldcubeassociation.org/competitions/CouffoulEvents2026) | 1.64, 1.03, 1.84, 1.73, 1.62 |
-| [Asier Prieto Manzarraga](https://www.worldcubeassociation.org/persons/2023MANZ03) | **1.81** | [Spanish Championship 2026](https://www.worldcubeassociation.org/competitions/SpanishChampionship2026) | 1.69, 3.64, 1.93, 1.81, 1.61 |
+| [Asier Prieto Manzarraga](https://www.worldcubeassociation.org/persons/2023MANZ03) | **1.81** | [Barakaldo Miniopen ABK 2026](https://www.worldcubeassociation.org/competitions/BarakaldoMiniopenABK2026) | 3.17, 1.92, 1.44, 1.77, 1.74 |
 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | **1.91** | [Granada Open 2026](https://www.worldcubeassociation.org/competitions/GranadaOpen2026) | 2.19, 1.64, 3.27, 1.79, 1.76 |
 | [Oriol Mas Alarcón](https://www.worldcubeassociation.org/persons/2023ALAR04) | **2.03** | [Santpedor Open 2026](https://www.worldcubeassociation.org/competitions/SantpedorOpen2026) | 1.65, 2.46, 1.68, 4.48, 1.96 |
 | [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) | **2.03** | [WCA European Championship 2026](https://www.worldcubeassociation.org/competitions/Euro2026) | 1.16, 1.61, 2.11, 2.37, 2.82 |

@@ -1,6 +1,6 @@
 ## Mejor single que cuenta en un average de 5
 
-*Actualizado el 25 de diciembre de 2026*
+*Actualizado el 28 de diciembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -9,8 +9,8 @@
 | ---: | :--- | :--- |
 | 4.92 | [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | [Granollers Open 2026](https://www.worldcubeassociation.org/competitions/GranollersOpen2026/results/by_person#2015GONZ08) |
 | 5.80 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | [Mejorada Open 2026](https://www.worldcubeassociation.org/competitions/MejoradaOpen2026/results/by_person#2017KRAS05) |
-| 5.83 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | [Albacete Cubea y Vete 2025](https://www.worldcubeassociation.org/competitions/AlbaceteCubeayVete2025/results/by_person#2017KRAS05) |
 | 5.83 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | [Spanish Championship 2025](https://www.worldcubeassociation.org/competitions/SpanishChampionship2025/results/by_person#2017KRAS05) |
+| 5.83 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | [Albacete Cubea y Vete 2025](https://www.worldcubeassociation.org/competitions/AlbaceteCubeayVete2025/results/by_person#2017KRAS05) |
 | 5.85 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | [Nexta Andorra Championship 2026](https://www.worldcubeassociation.org/competitions/NextaAndorraChampionship2026/results/by_person#2017KRAS05) |
 | 5.86 | [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | [Madrid Norte Open 2025](https://www.worldcubeassociation.org/competitions/MadridNorteOpen2025/results/by_person#2015GONZ08) |
 | 5.87 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | [Madrid Norte Open 2025](https://www.worldcubeassociation.org/competitions/MadridNorteOpen2025/results/by_person#2017KRAS05) |
@@ -30,8 +30,8 @@
 | 0.93 | [Albert Mandicó Sampol](https://www.worldcubeassociation.org/persons/2021SAMP01) | [GAN CubingVic 2026](https://www.worldcubeassociation.org/competitions/GANCubingVic2026/results/by_person#2021SAMP01) |
 | 0.94 | [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) | [Gares Open 2026](https://www.worldcubeassociation.org/competitions/GaresOpen2026/results/by_person#2023LARR09) |
 | 0.95 | [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) | [Basauri Open 2026](https://www.worldcubeassociation.org/competitions/BasauriOpen2026/results/by_person#2023LARR09) |
-| 0.98 | [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) | [Sarriguren Open 2025](https://www.worldcubeassociation.org/competitions/SarrigurenOpen2025/results/by_person#2023LARR09) |
 | 0.98 | [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) | [Portugalete Open 2025](https://www.worldcubeassociation.org/competitions/PortugaleteOpen2025/results/by_person#2023LARR09) |
+| 0.98 | [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) | [Sarriguren Open 2025](https://www.worldcubeassociation.org/competitions/SarrigurenOpen2025/results/by_person#2023LARR09) |
 
 ### 4x4x4 Cube
 

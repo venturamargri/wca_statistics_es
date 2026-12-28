@@ -1,6 +1,6 @@
 ## Más competiciones en el extranjero
 
-*Actualizado el 25 de diciembre de 2026*
+*Actualizado el 28 de diciembre de 2026*
 
 | Competiciones | Persona |
 | ---: | :--- |
@@ -44,8 +44,8 @@
 | 9 | [Ivan Ros Godia](https://www.worldcubeassociation.org/persons/2018GODI01) |
 | 9 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) |
 | 9 | [Jorge Orrite De Alba](https://www.worldcubeassociation.org/persons/2015ORRI01) |
+| 9 | [Antonio Bóveda Pleitéz](https://www.worldcubeassociation.org/persons/2019PLEI02) |
 | 8 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) |
-| 8 | [Antonio Bóveda Pleitéz](https://www.worldcubeassociation.org/persons/2019PLEI02) |
 | 8 | [Leny De Pablo Hosty](https://www.worldcubeassociation.org/persons/2023HOST01) |
 | 8 | [Javier París](https://www.worldcubeassociation.org/persons/2005PARI01) |
 | 8 | [Guillermo Conde Gil](https://www.worldcubeassociation.org/persons/2008COND01) |

@@ -7,7 +7,7 @@
       Here we use α = 0.8, meaning that the average emphasizes last ~5 results
       (weight of results older than 5 is around 1/3 in total and decreases quickly for particular results).
       People with less than 5 averages are ignored (as there's not much data to base on).*
-*Actualizado el 25 de diciembre de 2026*
+*Actualizado el 28 de diciembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -113,8 +113,8 @@
 | 3.32 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) |
 | 3.34 | [Arturo González Medina](https://www.worldcubeassociation.org/persons/2018MEDI10) |
 | 3.35 | [Pablo Cuesta Sierra](https://www.worldcubeassociation.org/persons/2016CUES01) |
-| 3.38 | [Lucía González Garcia-Moya](https://www.worldcubeassociation.org/persons/2024GARC06) |
 | 3.38 | [Álvaro Pérez Moreno](https://www.worldcubeassociation.org/persons/2023MORE35) |
+| 3.38 | [Lucía González Garcia-Moya](https://www.worldcubeassociation.org/persons/2024GARC06) |
 | 3.38 | [Pedro Sanz Rodriguez](https://www.worldcubeassociation.org/persons/2019RODR39) |
 | 3.40 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) |
 | 3.41 | [Diego Serrano Martínez](https://www.worldcubeassociation.org/persons/2016MART91) |

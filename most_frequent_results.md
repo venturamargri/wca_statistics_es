@@ -1,6 +1,6 @@
 ## Resultados más frecuentes
 
-*Actualizado el 25 de diciembre de 2026*
+*Actualizado el 28 de diciembre de 2026*
 
 
 ### 3x3x3 Cube
@@ -132,11 +132,11 @@
 | 43 | 19.72 |
 | 43 | 19.05 |
 | 43 | 20.52 |
-| 41 | 20.46 |
 | 41 | 20.72 |
 | 41 | 24.34 |
+| 41 | 20.46 |
 | 40 | 21.63 |
-| 39 | 21.30 |
+| 39 | 21.56 |
 
 ### Megaminx
 
