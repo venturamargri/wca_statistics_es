@@ -1,6 +1,6 @@
 ## Número de récords mundiales por persona
 
-*Actualizado el 28 de diciembre de 2026*
+*Actualizado el 31 de diciembre de 2026*
 
 | WRs | Persona |
 | ---: | :--- |

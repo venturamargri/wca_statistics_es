@@ -1,7 +1,7 @@
 ## Tiempo acumulado siendo Récord Nacional (NR)
 
 *Nota: Días acumulados ostentando el Récord Nacional de España vigente en cada una de las 17 categorías actuales (Single y Average). En caso de empate exacto del NR, ambos competidores suman días; los récords actuales cuentan hasta hoy.*
-*Actualizado el 28 de diciembre de 2026*
+*Actualizado el 31 de diciembre de 2026*
 
 
 ### 3x3x3 Cube - Single
@@ -15,7 +15,7 @@
 | 650 | 1.78 | [David Calvo Vivas](https://www.worldcubeassociation.org/persons/2005CALV02) |  |
 | 399 | 1.09 | [Ernesto Fernández Regueira](https://www.worldcubeassociation.org/persons/2004FERN01) |  |
 | 357 | 0.98 | [José Manuel Peralta Romera](https://www.worldcubeassociation.org/persons/2004MANU01) |  |
-| 228 | 0.62 | [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | Sí |
+| 229 | 0.63 | [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) | Sí |
 | 223 | 0.61 | [Rodrigo Septién Rodríguez](https://www.worldcubeassociation.org/persons/2008SEPT01) |  |
 | 131 | 0.36 | [Ting Sheng Bao Yang](https://www.worldcubeassociation.org/persons/2008BAOY01) |  |
 
@@ -28,7 +28,7 @@
 | 1072 | 2.93 | [Biel Salmons Gonzalez](https://www.worldcubeassociation.org/persons/2015GONZ08) |  |
 | 1021 | 2.80 | [David Calvo Vivas](https://www.worldcubeassociation.org/persons/2005CALV02) |  |
 | 716 | 1.96 | [Alejandro Aguado Barahona](https://www.worldcubeassociation.org/persons/2007AGUA01) |  |
-| 473 | 1.30 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | Sí |
+| 474 | 1.30 | [Lorenzo Escobar Kraskouskaya](https://www.worldcubeassociation.org/persons/2017KRAS05) | Sí |
 | 385 | 1.05 | [Ernesto Fernández Regueira](https://www.worldcubeassociation.org/persons/2004FERN01) |  |
 | 167 | 0.46 | [Alejandro Riveiro Rodríguez](https://www.worldcubeassociation.org/persons/2008RODR01) |  |
 | 14 | 0.04 | [Ignacio Soto Bustos](https://www.worldcubeassociation.org/persons/2008SOTO01) |  |
@@ -40,7 +40,7 @@
 | 2191 | 6.00 | [Miguel Ángel González-Herrero García](https://www.worldcubeassociation.org/persons/2016GARC47) |  |
 | 2101 | 5.75 | [Jorge Castillo Matas](https://www.worldcubeassociation.org/persons/2011MATA01) |  |
 | 1386 | 3.79 | [Javier París](https://www.worldcubeassociation.org/persons/2005PARI01) |  |
-| 704 | 1.93 | [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) | Sí |
+| 705 | 1.93 | [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) | Sí |
 | 475 | 1.30 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) |  |
 | 294 | 0.80 | [David Calvo Vivas](https://www.worldcubeassociation.org/persons/2005CALV02) |  |
 | 198 | 0.54 | [Rómulo Guillén López](https://www.worldcubeassociation.org/persons/2007GUIL02) |  |
@@ -53,7 +53,7 @@
 | Días | Años | Persona | ¿Actual? |
 | ---: | ---: | :--- | :--: |
 | 4234 | 11.59 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) |  |
-| 704 | 1.93 | [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) | Sí |
+| 705 | 1.93 | [Aitor Ibañez Larrea](https://www.worldcubeassociation.org/persons/2023LARR09) | Sí |
 | 610 | 1.67 | [Julen Simón Iriarte](https://www.worldcubeassociation.org/persons/2014IRIA01) |  |
 | 541 | 1.48 | [Alejandro Aguado Barahona](https://www.worldcubeassociation.org/persons/2007AGUA01) |  |
 | 447 | 1.22 | [Manuel López Sheriff](https://www.worldcubeassociation.org/persons/2007LOPE01) |  |
@@ -71,7 +71,7 @@
 | 1693 | 4.64 | [Rodrigo Septién Rodríguez](https://www.worldcubeassociation.org/persons/2008SEPT01) |  |
 | 1197 | 3.28 | [David Calvo Vivas](https://www.worldcubeassociation.org/persons/2005CALV02) |  |
 | 182 | 0.50 | [Alejandro Riveiro Rodríguez](https://www.worldcubeassociation.org/persons/2008RODR01) |  |
-| 109 | 0.30 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | Sí |
+| 110 | 0.30 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | Sí |
 | 48 | 0.13 | [Antonio Gallego Zambrano](https://www.worldcubeassociation.org/persons/2004GALL01) |  |
 | 28 | 0.08 | [Ernesto Fernández Regueira](https://www.worldcubeassociation.org/persons/2004FERN01) |  |
 
@@ -80,7 +80,7 @@
 | Días | Años | Persona | ¿Actual? |
 | ---: | ---: | :--- | :--: |
 | 3584 | 9.81 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) |  |
-| 1545 | 4.23 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | Sí |
+| 1546 | 4.23 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | Sí |
 | 1183 | 3.24 | [David Calvo Vivas](https://www.worldcubeassociation.org/persons/2005CALV02) |  |
 | 994 | 2.72 | [Rodrigo Septién Rodríguez](https://www.worldcubeassociation.org/persons/2008SEPT01) |  |
 | 231 | 0.63 | [Alejandro Riveiro Rodríguez](https://www.worldcubeassociation.org/persons/2008RODR01) |  |
@@ -92,7 +92,7 @@
 
 | Días | Años | Persona | ¿Actual? |
 | ---: | ---: | :--- | :--: |
-| 2601 | 7.12 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | Sí |
+| 2602 | 7.12 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | Sí |
 | 2135 | 5.85 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) |  |
 | 616 | 1.69 | [Rodrigo Septién Rodríguez](https://www.worldcubeassociation.org/persons/2008SEPT01) |  |
 | 525 | 1.44 | [Nico Kupfer](https://www.worldcubeassociation.org/persons/2007KUPF01) |  |
@@ -106,7 +106,7 @@
 | Días | Años | Persona | ¿Actual? |
 | ---: | ---: | :--- | :--: |
 | 2997 | 8.21 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) |  |
-| 1859 | 5.09 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | Sí |
+| 1860 | 5.09 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | Sí |
 | 748 | 2.05 | [Rodrigo Septién Rodríguez](https://www.worldcubeassociation.org/persons/2008SEPT01) |  |
 | 387 | 1.06 | [Guillermo Conde Gil](https://www.worldcubeassociation.org/persons/2008COND01) |  |
 | 370 | 1.01 | [Nico Kupfer](https://www.worldcubeassociation.org/persons/2007KUPF01) |  |
@@ -121,7 +121,7 @@
 | 1835 | 5.02 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) |  |
 | 1596 | 4.37 | [Pablo Aguilar Dominguez](https://www.worldcubeassociation.org/persons/2010AGUI04) |  |
 | 1294 | 3.54 | [Carlos Tapp](https://www.worldcubeassociation.org/persons/2013TAPP01) |  |
-| 851 | 2.33 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | Sí |
+| 852 | 2.33 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | Sí |
 | 519 | 1.42 | [Guillermo Conde Gil](https://www.worldcubeassociation.org/persons/2008COND01) |  |
 | 258 | 0.71 | [Alejandro Riveiro Rodríguez](https://www.worldcubeassociation.org/persons/2008RODR01) |  |
 | 147 | 0.40 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) |  |
@@ -132,7 +132,7 @@
 | ---: | ---: | :--- | :--: |
 | 2775 | 7.60 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) |  |
 | 1113 | 3.05 | [Pablo Aguilar Dominguez](https://www.worldcubeassociation.org/persons/2010AGUI04) |  |
-| 689 | 1.89 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | Sí |
+| 690 | 1.89 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) | Sí |
 | 636 | 1.74 | [Carlos Tapp](https://www.worldcubeassociation.org/persons/2013TAPP01) |  |
 | 510 | 1.40 | [Jorge Castillo Matas](https://www.worldcubeassociation.org/persons/2011MATA01) |  |
 | 413 | 1.13 | [Guillermo Conde Gil](https://www.worldcubeassociation.org/persons/2008COND01) |  |
@@ -143,7 +143,7 @@
 | Días | Años | Persona | ¿Actual? |
 | ---: | ---: | :--- | :--: |
 | 2143 | 5.87 | [Carlos Tapp](https://www.worldcubeassociation.org/persons/2013TAPP01) |  |
-| 2115 | 5.79 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | Sí |
+| 2116 | 5.79 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | Sí |
 | 1106 | 3.03 | [Guillermo Conde Gil](https://www.worldcubeassociation.org/persons/2008COND01) |  |
 | 916 | 2.51 | [Pablo Aguilar Dominguez](https://www.worldcubeassociation.org/persons/2010AGUI04) |  |
 | 148 | 0.41 | [Jorge Castillo Matas](https://www.worldcubeassociation.org/persons/2011MATA01) |  |
@@ -153,7 +153,7 @@
 
 | Días | Años | Persona | ¿Actual? |
 | ---: | ---: | :--- | :--: |
-| 3743 | 10.25 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | Sí |
+| 3744 | 10.25 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) | Sí |
 | 1015 | 2.78 | [Pablo Aguilar Dominguez](https://www.worldcubeassociation.org/persons/2010AGUI04) |  |
 | 1007 | 2.76 | [Guillermo Conde Gil](https://www.worldcubeassociation.org/persons/2008COND01) |  |
 | 498 | 1.36 | [Jorge Castillo Matas](https://www.worldcubeassociation.org/persons/2011MATA01) |  |
@@ -167,7 +167,7 @@
 | 1903 | 5.21 | [Lucas Benito Rolando](https://www.worldcubeassociation.org/persons/2010BENI02) |  |
 | 932 | 2.55 | [Carlos Angosto Hernández](https://www.worldcubeassociation.org/persons/2005ANGO01) |  |
 | 888 | 2.43 | [Manuel López Sheriff](https://www.worldcubeassociation.org/persons/2007LOPE01) |  |
-| 754 | 2.06 | [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) | Sí |
+| 755 | 2.07 | [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) | Sí |
 | 98 | 0.27 | [Javier Vega Aramburu](https://www.worldcubeassociation.org/persons/2009ARAM01) |  |
 | 56 | 0.15 | [Ángel de Jaén Gotarredona](https://www.worldcubeassociation.org/persons/2007GOTA01) |  |
 
@@ -178,7 +178,7 @@
 | 3226 | 8.83 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) |  |
 | 966 | 2.64 | [Manuel López Sheriff](https://www.worldcubeassociation.org/persons/2007LOPE01) |  |
 | 951 | 2.60 | [Ángel de Jaén Gotarredona](https://www.worldcubeassociation.org/persons/2007GOTA01) |  |
-| 754 | 2.06 | [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) | Sí |
+| 755 | 2.07 | [Iker Carrasco Ruiz](https://www.worldcubeassociation.org/persons/2016RUIZ05) | Sí |
 | 302 | 0.83 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) |  |
 | 225 | 0.62 | [Asier Cardoso Sánchez](https://www.worldcubeassociation.org/persons/2009SANC06) |  |
 | 223 | 0.61 | [Jorge Castillo Matas](https://www.worldcubeassociation.org/persons/2011MATA01) |  |
@@ -189,7 +189,7 @@
 
 | Días | Años | Persona | ¿Actual? |
 | ---: | ---: | :--- | :--: |
-| 2300 | 6.30 | [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) | Sí |
+| 2301 | 6.30 | [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) | Sí |
 | 1989 | 5.45 | [Javier Cabezuelo Sánchez](https://www.worldcubeassociation.org/persons/2007SANC01) |  |
 | 1260 | 3.45 | [Pablo Aguilar Dominguez](https://www.worldcubeassociation.org/persons/2010AGUI04) |  |
 | 1233 | 3.38 | [Manuel López Sheriff](https://www.worldcubeassociation.org/persons/2007LOPE01) |  |
@@ -200,7 +200,7 @@
 
 | Días | Años | Persona | ¿Actual? |
 | ---: | ---: | :--- | :--: |
-| 2300 | 6.30 | [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) | Sí |
+| 2301 | 6.30 | [Mauro Moisés Ortega López](https://www.worldcubeassociation.org/persons/2016LOPE44) | Sí |
 | 2178 | 5.96 | [Javier Cabezuelo Sánchez](https://www.worldcubeassociation.org/persons/2007SANC01) |  |
 | 608 | 1.66 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) |  |
 | 337 | 0.92 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) |  |
@@ -210,7 +210,7 @@
 
 | Días | Años | Persona | ¿Actual? |
 | ---: | ---: | :--- | :--: |
-| 3904 | 10.69 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | Sí |
+| 3905 | 10.69 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | Sí |
 | 1091 | 2.99 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) |  |
 | 854 | 2.34 | [David Calvo Vivas](https://www.worldcubeassociation.org/persons/2005CALV02) |  |
 | 831 | 2.28 | [Alejandro Aguado Barahona](https://www.worldcubeassociation.org/persons/2007AGUA01) |  |
@@ -229,7 +229,7 @@
 | 840 | 2.30 | [Jorge Morata Carrasco](https://www.worldcubeassociation.org/persons/2008MORA02) |  |
 | 700 | 1.92 | [Nico Kupfer](https://www.worldcubeassociation.org/persons/2007KUPF01) |  |
 | 343 | 0.94 | [Álvaro González Vizuete](https://www.worldcubeassociation.org/persons/2018VIZU01) |  |
-| 116 | 0.32 | [Mikel Manterola Zarraga](https://www.worldcubeassociation.org/persons/2024ZARR01) | Sí |
+| 117 | 0.32 | [Mikel Manterola Zarraga](https://www.worldcubeassociation.org/persons/2024ZARR01) | Sí |
 | 113 | 0.31 | [Alejandro Aguado Barahona](https://www.worldcubeassociation.org/persons/2007AGUA01) |  |
 
 ### Clock - Single
@@ -240,7 +240,7 @@
 | 1862 | 5.10 | [Ernesto Fernández Regueira](https://www.worldcubeassociation.org/persons/2004FERN01) |  |
 | 987 | 2.70 | [Jaime Calzado Gomez](https://www.worldcubeassociation.org/persons/2018GOME06) |  |
 | 840 | 2.30 | [Raúl Serrano Martínez](https://www.worldcubeassociation.org/persons/2017MART16) |  |
-| 584 | 1.60 | [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) | Sí |
+| 585 | 1.60 | [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) | Sí |
 | 113 | 0.31 | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) |  |
 | 48 | 0.13 | [Antonio Gallego Zambrano](https://www.worldcubeassociation.org/persons/2004GALL01) |  |
 
@@ -251,7 +251,7 @@
 | 3626 | 9.93 | [Javier Tirado Ortiz](https://www.worldcubeassociation.org/persons/2009TIRA01) |  |
 | 1575 | 4.31 | [Ernesto Fernández Regueira](https://www.worldcubeassociation.org/persons/2004FERN01) |  |
 | 1575 | 4.31 | [Jaime Calzado Gomez](https://www.worldcubeassociation.org/persons/2018GOME06) |  |
-| 522 | 1.43 | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | Sí |
+| 523 | 1.43 | [Asier Adell Díaz](https://www.worldcubeassociation.org/persons/2023DIAZ20) | Sí |
 | 427 | 1.17 | [Sergio Márquez Fernández-Jardón](https://www.worldcubeassociation.org/persons/2023FERN54) |  |
 | 224 | 0.61 | [Miguel Ángel Meza](https://www.worldcubeassociation.org/persons/2023MEZA02) |  |
 | 48 | 0.13 | [Antonio Gallego Zambrano](https://www.worldcubeassociation.org/persons/2004GALL01) |  |
@@ -264,7 +264,7 @@
 | 945 | 2.59 | [Jorge Morata Carrasco](https://www.worldcubeassociation.org/persons/2008MORA02) |  |
 | 735 | 2.01 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) |  |
 | 663 | 1.82 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) |  |
-| 601 | 1.65 | [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | Sí |
+| 602 | 1.65 | [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | Sí |
 | 546 | 1.49 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) |  |
 | 503 | 1.38 | [Pau Vela García](https://www.worldcubeassociation.org/persons/2009GARC04) |  |
 | 476 | 1.30 | [Raúl Martínez Redondo](https://www.worldcubeassociation.org/persons/2017REDO02) |  |
@@ -277,7 +277,7 @@
 | ---: | ---: | :--- | :--: |
 | 1505 | 4.12 | [Eder Olivencia González](https://www.worldcubeassociation.org/persons/2012GONZ10) |  |
 | 762 | 2.09 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) |  |
-| 740 | 2.03 | [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | Sí |
+| 741 | 2.03 | [Pablo Amoraga Velasco](https://www.worldcubeassociation.org/persons/2023VELA19) | Sí |
 | 714 | 1.95 | [Jorge Morata Carrasco](https://www.worldcubeassociation.org/persons/2008MORA02) |  |
 | 707 | 1.94 | [Dario Roa Sánchez](https://www.worldcubeassociation.org/persons/2011SANC02) |  |
 | 547 | 1.50 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |  |
@@ -296,7 +296,7 @@
 | 1022 | 2.80 | [Héctor Haro Guerrero](https://www.worldcubeassociation.org/persons/2018GUER09) |  |
 | 755 | 2.07 | [Antonio Gallego Zambrano](https://www.worldcubeassociation.org/persons/2004GALL01) |  |
 | 511 | 1.40 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |  |
-| 431 | 1.18 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | Sí |
+| 432 | 1.18 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | Sí |
 | 210 | 0.57 | [Luis J. Iáñez](https://www.worldcubeassociation.org/persons/2009PARE02) |  |
 | 175 | 0.48 | [David Calvo Vivas](https://www.worldcubeassociation.org/persons/2005CALV02) |  |
 | 50 | 0.14 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) |  |
@@ -308,7 +308,7 @@
 | 1603 | 4.39 | [Arnau Tous Mateu](https://www.worldcubeassociation.org/persons/2016MATE04) |  |
 | 1456 | 3.99 | [Jorge Castillo Matas](https://www.worldcubeassociation.org/persons/2011MATA01) |  |
 | 1043 | 2.86 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |  |
-| 894 | 2.45 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | Sí |
+| 895 | 2.45 | [Aratz Larruzea](https://www.worldcubeassociation.org/persons/2022LARR02) | Sí |
 | 755 | 2.07 | [Antonio Gallego Zambrano](https://www.worldcubeassociation.org/persons/2004GALL01) |  |
 | 741 | 2.03 | [Alejandro Riveiro Rodríguez](https://www.worldcubeassociation.org/persons/2008RODR01) |  |
 | 485 | 1.33 | [Rodrigo Septién Rodríguez](https://www.worldcubeassociation.org/persons/2008SEPT01) |  |
@@ -326,7 +326,7 @@
 | 251 | 0.69 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) |  |
 | 244 | 0.67 | [Eki Gartzia González](https://www.worldcubeassociation.org/persons/2013GONZ05) |  |
 | 99 | 0.27 | [Gonzalo Orellana Barrasa](https://www.worldcubeassociation.org/persons/2010OREL02) |  |
-| 95 | 0.26 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | Sí |
+| 96 | 0.26 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | Sí |
 | 78 | 0.21 | [Jorge Castillo Matas](https://www.worldcubeassociation.org/persons/2011MATA01) |  |
 | 76 | 0.21 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) |  |
 | 34 | 0.09 | [Francisco José Campos Rocamora](https://www.worldcubeassociation.org/persons/2013ROCA01) |  |
@@ -337,7 +337,7 @@
 | ---: | ---: | :--- | :--: |
 | 2037 | 5.58 | [Manuel Prieto de Antón](https://www.worldcubeassociation.org/persons/2015ANTO04) |  |
 | 937 | 2.57 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) |  |
-| 753 | 2.06 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | Sí |
+| 754 | 2.06 | [Alex Rosado Saez de Langarica](https://www.worldcubeassociation.org/persons/2023LANG03) | Sí |
 | 442 | 1.21 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) |  |
 | 252 | 0.69 | [Julio Perugorria Lorente](https://www.worldcubeassociation.org/persons/2014LORE02) |  |
 | 224 | 0.61 | [Eki Gartzia González](https://www.worldcubeassociation.org/persons/2013GONZ05) |  |
@@ -349,7 +349,7 @@
 | ---: | ---: | :--- | :--: |
 | 2126 | 5.82 | [Daniel Gracia Ortiz](https://www.worldcubeassociation.org/persons/2009ORTI01) |  |
 | 1282 | 3.51 | [Marcos Ameijeiras Moreno](https://www.worldcubeassociation.org/persons/2008MORE01) |  |
-| 980 | 2.68 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | Sí |
+| 981 | 2.69 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) | Sí |
 | 973 | 2.66 | [Alejandro Nicolay](https://www.worldcubeassociation.org/persons/2017NICO01) |  |
 | 750 | 2.05 | [Javier López Fernández](https://www.worldcubeassociation.org/persons/2016FERN07) |  |
 | 370 | 1.01 | [Oscar Sánchez Najarro](https://www.worldcubeassociation.org/persons/2017NAJA02) |  |
@@ -371,13 +371,13 @@
 | 162 | 0.44 | [Lánder Osés Oliveira](https://www.worldcubeassociation.org/persons/2008OSES01) |  |
 | 147 | 0.40 | [Javier París](https://www.worldcubeassociation.org/persons/2005PARI01) |  |
 | 69 | 0.19 | [Ángel David Rodríguez](https://www.worldcubeassociation.org/persons/2007RODR01) |  |
-| 25 | 0.07 | [Samuel María Liñares](https://www.worldcubeassociation.org/persons/2022LINA04) | Sí |
+| 26 | 0.07 | [Samuel María Liñares](https://www.worldcubeassociation.org/persons/2022LINA04) | Sí |
 
 ### 4x4x4 Blindfolded - Single
 
 | Días | Años | Persona | ¿Actual? |
 | ---: | ---: | :--- | :--: |
-| 2012 | 5.51 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | Sí |
+| 2013 | 5.51 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | Sí |
 | 1541 | 4.22 | [Antonio López](https://www.worldcubeassociation.org/persons/2014LOPE04) |  |
 | 1077 | 2.95 | [Javier Vega Aramburu](https://www.worldcubeassociation.org/persons/2009ARAM01) |  |
 | 561 | 1.54 | [Rodrigo Pueblas Núñez](https://www.worldcubeassociation.org/persons/2014NUNE05) |  |
@@ -389,14 +389,14 @@
 
 | Días | Años | Persona | ¿Actual? |
 | ---: | ---: | :--- | :--: |
-| 3679 | 10.07 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | Sí |
+| 3680 | 10.08 | [Berta García Parra](https://www.worldcubeassociation.org/persons/2014PARR02) | Sí |
 
 ### 5x5x5 Blindfolded - Single
 
 | Días | Años | Persona | ¿Actual? |
 | ---: | ---: | :--- | :--: |
 | 2198 | 6.02 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |  |
-| 1243 | 3.40 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | Sí |
+| 1244 | 3.41 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | Sí |
 | 1050 | 2.87 | [Diego Millán Otón](https://www.worldcubeassociation.org/persons/2012OTAN01) |  |
 | 518 | 1.42 | [Rodrigo Pueblas Núñez](https://www.worldcubeassociation.org/persons/2014NUNE05) |  |
 
@@ -404,7 +404,7 @@
 
 | Días | Años | Persona | ¿Actual? |
 | ---: | ---: | :--- | :--: |
-| 888 | 2.43 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | Sí |
+| 889 | 2.43 | [Jordi Lleixà López](https://www.worldcubeassociation.org/persons/2023LOPE09) | Sí |
 | 593 | 1.62 | [Josete Sánchez](https://www.worldcubeassociation.org/persons/2015SANC18) |  |
 | 64 | 0.18 | [Álvaro Aguilar Salobreña](https://www.worldcubeassociation.org/persons/2015SALO01) |  |
 
@@ -418,7 +418,7 @@
 | 384 | 1.05 | [Carlos Méndez García-Barroso](https://www.worldcubeassociation.org/persons/2010GARC02) |  |
 | 378 | 1.03 | [Asier Cardoso Sánchez](https://www.worldcubeassociation.org/persons/2009SANC06) |  |
 | 197 | 0.54 | [Ángel de Jaén Gotarredona](https://www.worldcubeassociation.org/persons/2007GOTA01) |  |
-| 74 | 0.20 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | Sí |
+| 75 | 0.21 | [Andrés Rodríguez Galán](https://www.worldcubeassociation.org/persons/2016GALA04) | Sí |
 | 70 | 0.19 | [Alexander Olleta del Molino](https://www.worldcubeassociation.org/persons/2008OLLE01) |  |
 
 

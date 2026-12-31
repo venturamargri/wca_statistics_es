@@ -1,6 +1,6 @@
 ## Más podios juntos
 
-*Actualizado el 28 de diciembre de 2026*
+*Actualizado el 31 de diciembre de 2026*
 
 
 ### Parejas

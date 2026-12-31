@@ -1,6 +1,6 @@
 ## Más intentos antes de lograr una resolución válida en BLD
 
-*Actualizado el 28 de diciembre de 2026*
+*Actualizado el 31 de diciembre de 2026*
 
 
 ### 3x3x3 Blindfolded

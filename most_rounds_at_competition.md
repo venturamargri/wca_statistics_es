@@ -1,6 +1,6 @@
 ## Más rondas celebradas en una competición
 
-*Actualizado el 28 de diciembre de 2026*
+*Actualizado el 31 de diciembre de 2026*
 
 | Rondas | Competición |
 | ---: | :--- |
