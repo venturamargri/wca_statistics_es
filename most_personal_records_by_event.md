@@ -1,7 +1,7 @@
 ## Más récords personales (PB) por categoría
 
 *Nota: Cuenta cuántas veces cada competidor mejoró su marca personal (single o average) en cada categoría.*
-*Actualizado el 31 de diciembre de 2026*
+*Actualizado el 1 de enero de 2027*
 
 
 ### 3x3x3 Cube

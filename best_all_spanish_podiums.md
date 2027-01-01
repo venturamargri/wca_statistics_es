@@ -1,7 +1,7 @@
 ## Mejores podios íntegramente españoles
 
 *Nota: Podios en cualquier competición donde los tres medallistas representaban a España, ordenados por la suma de sus resultados de clasificación.*
-*Actualizado el 31 de diciembre de 2026*
+*Actualizado el 1 de enero de 2027*
 
 
 ### 3x3x3 Cube

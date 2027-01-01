@@ -1,7 +1,7 @@
 ## Mayor % de rondas disputadas en una competición
 
 *Nota: Competiciones con más de 1 categoría y más de 10 rondas.*
-*Actualizado el 31 de diciembre de 2026*
+*Actualizado el 1 de enero de 2027*
 
 | % | Persona | Competición | Rondas disputadas | Rondas totales |
 | ---: | :--- | :--- | ---: | ---: |

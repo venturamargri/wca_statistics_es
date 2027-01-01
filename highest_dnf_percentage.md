@@ -1,7 +1,7 @@
 ## Mayor porcentaje de DNF en toda la carrera
 
 *Nota: Porcentaje de intentos DNF sobre el total de intentos disputados (excluyendo DNS). Mínimo 100 intentos oficiales.*
-*Actualizado el 31 de diciembre de 2026*
+*Actualizado el 1 de enero de 2027*
 
 | % DNF | DNFs | Intentos | Persona |
 | ---: | ---: | ---: | :--- |

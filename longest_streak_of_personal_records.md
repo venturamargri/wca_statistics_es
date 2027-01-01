@@ -1,6 +1,6 @@
 ## Racha más larga de competiciones logrando al menos un récord personal (PB)
 
-*Actualizado el 31 de diciembre de 2026*
+*Actualizado el 1 de enero de 2027*
 
 | Competiciones | Persona | Inicio | Fin |
 | ---: | :--- | :--- | :--- |

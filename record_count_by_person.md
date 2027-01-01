@@ -1,7 +1,7 @@
 ## Número de récords por persona
 
 *Nota: Cada récord cuenta una sola vez en su nivel más alto (WR > ER > NR).*
-*Actualizado el 31 de diciembre de 2026*
+*Actualizado el 1 de enero de 2027*
 
 | Persona | Total | WR | ER | NR |
 | :--- | ---: | ---: | ---: | ---: |

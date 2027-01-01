@@ -1,6 +1,6 @@
 ## Más países visitados
 
-*Actualizado el 31 de diciembre de 2026*
+*Actualizado el 1 de enero de 2027*
 
 | Países | Persona |
 | ---: | :--- |

@@ -1,7 +1,7 @@
 ## Proporción de medallas por competición
 
 *Nota: Solo se incluyen competidores españoles con una media superior a 2 medallas por competición.*
-*Actualizado el 31 de diciembre de 2026*
+*Actualizado el 1 de enero de 2027*
 
 | Persona | Medallas | Competiciones | Media |
 | :--- | ---: | ---: | ---: |

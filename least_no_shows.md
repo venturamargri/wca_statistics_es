@@ -1,7 +1,7 @@
 ## Competiciones con menos ausencias (no-shows)
 
 *Nota: Competiciones en España con registro WCA activo ordenadas por menor número de inscritos aceptados que no llegaron a competir.*
-*Actualizado el 31 de diciembre de 2026*
+*Actualizado el 1 de enero de 2027*
 
 | Competición | Inscritos | Compitieron | Ausencias |
 | :--- | ---: | ---: | ---: |

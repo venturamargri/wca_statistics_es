@@ -1,7 +1,7 @@
 ## Mayor distancia recorrida entre competiciones en una misma semana (único)
 
 *Nota: Suma de distancias entre competiciones en la misma semana (lunes-domingo). Cada persona aparece como máximo una vez.*
-*Actualizado el 31 de diciembre de 2026*
+*Actualizado el 1 de enero de 2027*
 
 | Distancia | Persona | Inicio | Fin | Competiciones |
 | ---: | :--- | :--- | :--- | :--- |

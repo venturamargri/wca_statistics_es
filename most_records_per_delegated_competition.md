@@ -1,7 +1,7 @@
 ## Más récords por competición delegada
 
 *Nota: Solo incluye delegados españoles.*
-*Actualizado el 31 de diciembre de 2026*
+*Actualizado el 1 de enero de 2027*
 
 | Media | Récords | Competiciones | Delegado |
 | ---: | ---: | ---: | :--- |

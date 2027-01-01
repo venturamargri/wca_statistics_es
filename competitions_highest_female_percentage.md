@@ -1,7 +1,7 @@
 ## Competiciones con mayor porcentaje de participación femenina
 
 *Nota: Top 30 de competiciones celebradas en España (mínimo 15 competidores de cualquier nacionalidad) con mayor porcentaje de participación femenina sobre el total de asistentes.*
-*Actualizado el 31 de diciembre de 2026*
+*Actualizado el 1 de enero de 2027*
 
 | % | Mujeres | Total | Competición |
 | ---: | ---: | ---: | :--- |

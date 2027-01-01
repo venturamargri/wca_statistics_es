@@ -1,7 +1,7 @@
 ## Media de resoluciones válidas por competición
 
 *Nota: Cuenta intentos individuales válidos (valor > 0). Se excluyen DNS e intentos vacíos. Mínimo 20 competiciones.*
-*Actualizado el 31 de diciembre de 2026*
+*Actualizado el 1 de enero de 2027*
 
 | Persona | Media válidas | Total válidas | Competiciones |
 | :--- | ---: | ---: | ---: |

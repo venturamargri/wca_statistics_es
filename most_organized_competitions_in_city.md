@@ -1,7 +1,7 @@
 ## Más competiciones organizadas en una ciudad
 
 *Nota: Solo se incluyen organizadores españoles y competiciones celebradas en España.*
-*Actualizado el 31 de diciembre de 2026*
+*Actualizado el 1 de enero de 2027*
 
 
 ### Madrid

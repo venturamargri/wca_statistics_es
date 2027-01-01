@@ -1,7 +1,7 @@
 ## Más competiciones disputadas antes de organizar una
 
 *Nota: Solo se cuentan las competiciones que comenzaron antes de la primera organizada.*
-*Actualizado el 31 de diciembre de 2026*
+*Actualizado el 1 de enero de 2027*
 
 | Competiciones | Persona | Primera competición | Primera organizada |
 | ---: | :--- | :--- | :--- |

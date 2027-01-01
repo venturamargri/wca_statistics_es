@@ -1,7 +1,7 @@
 ## Cuota media de inscripción por ciudad
 
 *Nota: Solo se incluyen competiciones en EUR con al menos 2 ediciones en el mismo año.*
-*Actualizado el 31 de diciembre de 2026*
+*Actualizado el 1 de enero de 2027*
 
 
 ### 2026

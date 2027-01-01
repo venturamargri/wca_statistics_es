@@ -1,6 +1,6 @@
 ## Proporción de competiciones delegadas respecto a asistidas por año
 
-*Actualizado el 31 de diciembre de 2026*
+*Actualizado el 1 de enero de 2027*
 
 
 ### 2026

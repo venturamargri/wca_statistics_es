@@ -1,7 +1,7 @@
 ## Menor diferencia entre single y average
 
 *Nota: Se excluye FMC porque sus resultados son enteros.*
-*Actualizado el 31 de diciembre de 2026*
+*Actualizado el 1 de enero de 2027*
 
 
 ### 3x3x3 Cube

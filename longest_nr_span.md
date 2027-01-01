@@ -1,7 +1,7 @@
 ## Mayor tiempo entre el primer y el último Récord Nacional (NR)
 
 *Nota: Tiempo transcurrido entre el primer y el último récord (NR, ER o WR) conseguido representando a España.*
-*Actualizado el 31 de diciembre de 2026*
+*Actualizado el 1 de enero de 2027*
 
 | Años | Días | Persona | Primer NR | Último NR | Total NRs |
 | ---: | ---: | :--- | :--- | :--- | ---: |

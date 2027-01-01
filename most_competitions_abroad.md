@@ -1,6 +1,6 @@
 ## Más competiciones en el extranjero
 
-*Actualizado el 31 de diciembre de 2026*
+*Actualizado el 1 de enero de 2027*
 
 | Competiciones | Persona |
 | ---: | :--- |

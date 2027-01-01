@@ -1,7 +1,7 @@
 ## Mayor media de personas nuevas conocidas por competición
 
 *Nota: Divide el total de competidores únicos con los que se ha coincidido a lo largo de la carrera entre el número de competiciones disputadas. Mínimo 20 competiciones.*
-*Actualizado el 31 de diciembre de 2026*
+*Actualizado el 1 de enero de 2027*
 
 | Media nuevas personas | Personas únicas | Competiciones | Persona |
 | ---: | ---: | ---: | :--- |

@@ -1,6 +1,6 @@
 ## Más fechas distintas del año en las que se ha competido
 
-*Actualizado el 31 de diciembre de 2026*
+*Actualizado el 1 de enero de 2027*
 
 | Fechas | Persona | Desglose por mes |
 | ---: | :--- | :--- |

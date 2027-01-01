@@ -1,7 +1,7 @@
 ## Más campeonatos disputados
 
 *Nota: Solo incluye participaciones representando a España. Los campeonatos elegibles son Mundiales, Europeos y Campeonatos de España.*
-*Actualizado el 31 de diciembre de 2026*
+*Actualizado el 1 de enero de 2027*
 
 
 ### Todos los campeonatos
